@@ -1,0 +1,90 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        gov: {
+          navy: '#123B63',
+          'navy-dark': '#0C2C4A',
+          'navy-deeper': '#071A2C',
+          'navy-light': '#1B5E91',
+          blue: '#1B5E91',
+          'blue-light': '#2672A8',
+          'blue-pale': '#E3EEF8',
+          saffron: '#F28C28',
+          'saffron-dark': '#D97320',
+          'saffron-light': '#F5A74E',
+          green: '#138808',
+          'green-light': '#16A00A',
+          'green-pale': '#E8F5E9',
+          bg: '#F5F7FA',
+          'bg-alt': '#EEF2F7',
+          white: '#FFFFFF',
+          text: '#243447',
+          'text-dark': '#172B3A',
+          muted: '#64748B',
+          'muted-dark': '#4A5568',
+          border: '#DCE3EA',
+          'border-dark': '#B0C0CC',
+          success: '#138808',
+          'success-pale': '#E8F5E9',
+          warning: '#D97320',
+          'warning-pale': '#FEF3E7',
+          error: '#C0392B',
+          'error-pale': '#FEECEC',
+          'light-blue': '#EAF3FA',
+          'light-saffron': '#FEF3E7',
+          'light-green': '#E8F5E9',
+          'table-stripe': '#F8FAFB',
+          'info-banner': '#EAF3FA',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'sans-serif'],
+      },
+      boxShadow: {
+        card: '0 1px 4px 0 rgba(18, 59, 99, 0.08)',
+        'card-hover': '0 4px 16px -4px rgba(18, 59, 99, 0.16)',
+        'card-active': '0 2px 8px 0 rgba(18, 59, 99, 0.12)',
+        header: '0 2px 10px 0 rgba(18, 59, 99, 0.14)',
+        nav: '0 1px 0 0 rgba(18, 59, 99, 0.15)',
+        input: '0 0 0 3px rgba(27, 94, 145, 0.12)',
+        'saffron-glow': '0 2px 8px 0 rgba(242, 140, 40, 0.25)',
+      },
+      borderRadius: {
+        gov: '4px',
+        'gov-lg': '6px',
+        'gov-xl': '8px',
+      },
+      backgroundImage: {
+        'tricolor-gradient': 'linear-gradient(to right, #F28C28 33.33%, #FFFFFF 33.33%, #FFFFFF 66.66%, #138808 66.66%)',
+        'hero-pattern': "url(\"data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E\")",
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.3s ease-out',
+        'slide-down': 'slideDown 0.25s ease-out',
+        'pulse-soft': 'pulseSoft 2s ease-in-out infinite',
+      },
+      keyframes: {
+        fadeIn: {
+          from: { opacity: '0', transform: 'translateY(8px)' },
+          to: { opacity: '1', transform: 'translateY(0)' },
+        },
+        slideDown: {
+          from: { opacity: '0', transform: 'translateY(-8px)' },
+          to: { opacity: '1', transform: 'translateY(0)' },
+        },
+        pulseSoft: {
+          '0%, 100%': { opacity: '1' },
+          '50%': { opacity: '0.7' },
+        },
+      },
+      transitionProperty: {
+        height: 'height',
+        spacing: 'margin, padding',
+      },
+    },
+  },
+  plugins: [],
+};
