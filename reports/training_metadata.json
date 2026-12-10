@@ -1,0 +1,144 @@
+{
+  "trained_on": "2026-12-10 13:59:17",
+  "status": "ok",
+  "label_source": "rule_derived_synthetic (see data/training/README.md)",
+  "n_schemes": 30,
+  "n_profiles": 200,
+  "n_pairs": 6000,
+  "split_sizes": {
+    "train": 3600,
+    "validation": 1200,
+    "test": 1200
+  },
+  "split_profiles": {
+    "train": 120,
+    "validation": 40,
+    "test": 40
+  },
+  "positive_rate": {
+    "train": 0.1894,
+    "validation": 0.1875,
+    "test": 0.1625
+  },
+  "features": [
+    "sector_explicit_match",
+    "sector_open",
+    "stage_explicit_match",
+    "stage_open",
+    "age_pass",
+    "state_pass",
+    "income_pass",
+    "category_pass",
+    "gender_pass",
+    "registration_pass",
+    "turnover_pass",
+    "funding_fit_pass",
+    "n_mandatory_fail",
+    "n_mandatory_unknown",
+    "tfidf_similarity"
+  ],
+  "excluded_rubric_features": [
+    "purpose_pass",
+    "special_benefit_applies"
+  ],
+  "hyperparameters": {
+    "model": "LogisticRegression",
+    "C": 1.0,
+    "class_weight": "balanced",
+    "penalty": "l2",
+    "solver": "lbfgs",
+    "max_iter": 2000,
+    "scaler": "StandardScaler",
+    "C_grid": [
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0
+    ],
+    "selection_metric": "validation F1"
+  },
+  "validation_grid": [
+    {
+      "C": 0.01,
+      "val_f1": 0.8268,
+      "val_precision": 0.7115,
+      "val_recall": 0.9867,
+      "val_auc": 0.9847
+    },
+    {
+      "C": 0.03,
+      "val_f1": 0.8333,
+      "val_precision": 0.7261,
+      "val_recall": 0.9778,
+      "val_auc": 0.9866
+    },
+    {
+      "C": 0.1,
+      "val_f1": 0.8397,
+      "val_precision": 0.7358,
+      "val_recall": 0.9778,
+      "val_auc": 0.9874
+    },
+    {
+      "C": 0.3,
+      "val_f1": 0.8611,
+      "val_precision": 0.7692,
+      "val_recall": 0.9778,
+      "val_auc": 0.988
+    },
+    {
+      "C": 1.0,
+      "val_f1": 0.8785,
+      "val_precision": 0.8067,
+      "val_recall": 0.9644,
+      "val_auc": 0.9884
+    },
+    {
+      "C": 3.0,
+      "val_f1": 0.8763,
+      "val_precision": 0.806,
+      "val_recall": 0.96,
+      "val_auc": 0.9886
+    },
+    {
+      "C": 10.0,
+      "val_f1": 0.8763,
+      "val_precision": 0.806,
+      "val_recall": 0.96,
+      "val_auc": 0.9887
+    }
+  ],
+  "coefficients_standardised": {
+    "sector_explicit_match": 2.2092,
+    "sector_open": 1.3057,
+    "stage_explicit_match": 1.5699,
+    "stage_open": 0.4411,
+    "age_pass": -0.4382,
+    "state_pass": 0.0,
+    "income_pass": 0.2982,
+    "category_pass": 0.5978,
+    "gender_pass": 0.0,
+    "registration_pass": 0.8432,
+    "turnover_pass": -0.9431,
+    "funding_fit_pass": 1.3921,
+    "n_mandatory_fail": -7.0076,
+    "n_mandatory_unknown": 0.2075,
+    "tfidf_similarity": 0.4688
+  },
+  "tfidf_params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 1,
+    "max_df": 0.95,
+    "sublinear_tf": true,
+    "stop_words": "english",
+    "vocabulary_size": 8160
+  },
+  "train_seconds": 0.58,
+  "random_seed": 42
+}
