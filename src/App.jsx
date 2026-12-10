@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { Component, useEffect } from 'react';
 import { BrowserRouter, Link, Route, Routes, useLocation } from 'react-router-dom';
 import { AppProvider } from './context/AppContext';
 import FloatingAssistant from './components/FloatingAssistant';
@@ -55,27 +55,70 @@ function NotFoundPage() {
   );
 }
 
+class ErrorBoundary extends Component {
+  constructor(props) {
+    super(props);
+    this.state = { hasError: false };
+  }
+
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+
+  render() {
+    if (this.state.hasError) {
+      return (
+        <div className="flex min-h-screen flex-col items-center justify-center bg-[#F5F7FA] px-4 text-center">
+          <div className="gov-card max-w-md border-t-4 border-t-[#123B63] p-8">
+            <h1 className="text-xl font-bold text-[#123B63]">Something went wrong</h1>
+            <p className="mt-2 text-sm text-[#64748B]">
+              A rendering error occurred. Resetting your browser session data usually resolves this.
+            </p>
+            <button
+              type="button"
+              onClick={() => {
+                try {
+                  localStorage.removeItem('schemesetu_demo_state_v1');
+                } catch {
+                  // ignore
+                }
+                window.location.href = '/';
+              }}
+              className="btn-gov-primary mt-5"
+            >
+              Reset Session &amp; Reload
+            </button>
+          </div>
+        </div>
+      );
+    }
+    return this.props.children;
+  }
+}
+
 export default function App() {
   return (
-    <AppProvider>
-      <BrowserRouter>
-        <ScrollToTop />
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/login" element={<Login />} />
-          <Route path="/register" element={<Register />} />
-          <Route path="/profile" element={<Profile />} />
-          <Route path="/dashboard" element={<Dashboard />} />
-          <Route path="/recommendations" element={<Recommendations />} />
-          <Route path="/schemes/:id" element={<SchemeDetails />} />
-          <Route path="/saved" element={<SavedSchemes />} />
-          <Route path="/assistant" element={<Assistant />} />
-          <Route path="/settings" element={<Settings />} />
-          <Route path="*" element={<NotFoundPage />} />
-        </Routes>
-        <FloatingAssistant />
-        <ToastContainer />
-      </BrowserRouter>
-    </AppProvider>
+    <ErrorBoundary>
+      <AppProvider>
+        <BrowserRouter>
+          <ScrollToTop />
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/login" element={<Login />} />
+            <Route path="/register" element={<Register />} />
+            <Route path="/profile" element={<Profile />} />
+            <Route path="/dashboard" element={<Dashboard />} />
+            <Route path="/recommendations" element={<Recommendations />} />
+            <Route path="/schemes/:id" element={<SchemeDetails />} />
+            <Route path="/saved" element={<SavedSchemes />} />
+            <Route path="/assistant" element={<Assistant />} />
+            <Route path="/settings" element={<Settings />} />
+            <Route path="*" element={<NotFoundPage />} />
+          </Routes>
+          <FloatingAssistant />
+          <ToastContainer />
+        </BrowserRouter>
+      </AppProvider>
+    </ErrorBoundary>
   );
 }
