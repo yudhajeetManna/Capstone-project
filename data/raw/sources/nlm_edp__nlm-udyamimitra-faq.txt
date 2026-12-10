@@ -1,0 +1,979 @@
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ National Livestock Mission 
+
+
+
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+ var ProjectTitle = 'National Livestock Mission';
+ var currPageNo = "1";
+ var maxPageNo = "0";
+ var ServerPath = 'https://nlm.udyamimitra.in/';
+ var AllowedFiles = [{"AllowedFileId":1,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":2,"MinSize":0},{"AllowedFileId":2,"FileType":"pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":10,"MinSize":0},{"AllowedFileId":3,"FileType":"doc","MIMEType":"application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"doc,docx","Size":10,"MinSize":0},{"AllowedFileId":4,"FileType":"xls","MIMEType":"text/csv,application/excel,application/x-excel,application/x-msexcel","Extensions":"xls,xlsx,csv","Size":10,"MinSize":0},{"AllowedFileId":5,"FileType":"cshtml","MIMEType":"application/octet-stream","Extensions":"cshtml","Size":1,"MinSize":0},{"AllowedFileId":6,"FileType":"all","MIMEType":"application/x-zip-compressed,application/octet-stream,application/x-tar","Extensions":"zip,rar,tar,pdf,doc,docx,xls,xlsx,csv,png,jpg,jpeg,bmp","Size":10,"MinSize":0},{"AllowedFileId":7,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":5,"MinSize":0},{"AllowedFileId":8,"FileType":"pdf/doc","MIMEType":"application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx","Size":10,"MinSize":0},{"AllowedFileId":9,"FileType":"bigimage","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":13,"MinSize":1},{"AllowedFileId":10,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":0.25,"MinSize":0},{"AllowedFileId":11,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":0.25,"MinSize":0},{"AllowedFileId":12,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":10,"MinSize":0},{"AllowedFileId":13,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/pjpeg","Extensions":"png,jpg,jpeg,pdf","Size":1,"MinSize":0},{"AllowedFileId":14,"FileType":"xml","MIMEType":"text/octet-stream","Extensions":"application/xml,text/xml","Size":1,"MinSize":0},{"AllowedFileId":15,"FileType":"scf/pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":25,"MinSize":0},{"AllowedFileId":16,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":5,"MinSize":0},{"AllowedFileId":17,"FileType":"pdf/doc/image/ppt","MIMEType":"officedocument.presentationml.presentation","Extensions":"pdf,doc,docx,jpg,ppt,pptx","Size":10,"MinSize":0}];
+ 
+
+ 
+ 
+ 
+ .layout-container-full {
+ max-width: 100% !important;
+ }
+ .layout-navbar-display {
+ display: -webkit-box;
+ }
+ .layout-nav-row {
+ background-color: #FFFFFF;
+ border-top: 1px solid #CCCCCC;
+ }
+ .layout-nav-justify {
+ justify-content: space-between !important;
+ }
+ .layout-scheme-nowrap {
+ white-space: nowrap;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Navbar -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+
+ 
+ 
+ <a class="nav-link dropdown-toggle scheme-toggle layout-scheme-nowrap" href="#" id="navbarDropdown"
+ role="button" data-bs-toggle="dropdown" aria-haspopup="true"
+ aria-expanded="false">Schemes Instructions 
+ 
+ Scheme Details 
+ Operational Guidelines 
+ Detailed guidelines for Sub-Mission 
+
+ List of Suppliers for various Inputs 
+ 
+ Application Steps
+ 
+ 
+ Document Formats 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PAC Minutes 
+ 
+ 
+ Lender Instructions 
+ 
+
+ 
+ FAQ 
+ 
+ 
+ What's New 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+
+
+
+
+ 
+
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+ 
+ .mainheader {
+ font-size: 18px;
+ background-color: #F3ECE5;
+ color: #333333;
+ }
+ .FAQ .collapsed {
+ background: #F3ECE5;
+ }
+ .paddingnone {
+ padding: 0px !important;
+ }
+ .subheader {
+ color: #8C4200 !important;
+ font-size: 16px !important;
+ font-family: SF-Pro-Text !important;
+ font-weight: bold !important;
+ }
+
+ .downarrow {
+ content: url('../../images/downaerrow.png');
+ }
+
+ .Uparrow {
+ content: url('../../images/UpArrow.png');
+ }
+
+ .FAQ .accordion .arrow-header:after {
+ font-family: 'FontAwesome';
+ content: "\f068";
+ float: right;
+ padding-top: 6px;
+ /* background: #8C4200;
+ color: #FFFFFF;*/
+ }
+
+ .FAQ .accordion .arrow-header.collapsed:after {
+ /* symbol for "collapsed" panels */
+ content: "\f067";
+ padding-top: 6px;
+ }
+ 
+ 
+ 
+ 
+ 
+
+ 
+ .faq-side-nav-list {
+ margin: 0;
+ padding: 0;
+ }
+ 
+ 
+ FAQâ€™s 
+ 
+ 
+ 
+ General FAQ
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ $(function () {
+ var x = window.location + '';
+ x = x.replace(ServerPath, '/');
+ $('div.faq-side-nav a[href="' + x + '"]').addClass('active-link');
+ var text = $('div.faq-side-nav a[href="' + x + '"]').html();
+ $('div.faq-side-nav a[href="' + x + '"]').html(' ' + text);
+ });
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ General FAQ
+ Download FAQ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 1. What is NLM Entrepreneurship Scheme?
+ 
+ 
+
+ 
+ 
+ 
+ It is a new scheme launched by Dept. of Animal Husbandry & Dairying, Govt. of India
+ to support entrepreneurship development for rural poultry, sheep and goat, piggery and
+ feed and fodder sector.
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 2. What is the main objective of NLM Entrepreneurship Scheme?
+ 
+ 
+
+ 
+ 
+ 
+ The main objectives of NLM Entrepreneurship Scheme are as follows:
+
+ 
+ 
+ i. Promotion of entrepreneurship in the field of rural poultry, sheep, goat, pig & fodder
+
+ 
+ 
+ ii. Establishment of forward and backward linkages
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 3. Who can apply in NLM Entrepreneurship Scheme?
+ 
+ 
+
+ 
+ 
+ 
+ Any individual, Farmers Producer Organizations (FPOs), Self Help Group (SHGs),
+ Farmer Cooperative Organisations (FCOs), Joint Liability Group (JLG), Section 8
+ companies can apply in NLM Entrepreneurship Scheme.
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 4. What benefits are available in NLM Entrepreneurship Scheme?
+ 
+ 
+
+ 
+ 
+ 
+ In NLM Entrepreneurship Scheme 50% capital subsidy is provided for establishment of
+ rural poultry farms including Hatchery and brooder cum mother unit, sheep/goat
+ breeding farm, pig breeding farm, fodder value addition (i.e. Hay/Silage/Total Mixed
+ Ration (TMR)/ Fodder Block) unit and storage unit . The maximum subsidy ceiling for
+ different components varies from Rs. 25.00 lakh to Rs. 50.00 lakh.
+ 
+ 
+ Subsidy cap for various projects are as follows:
+ 
+ 
+ Poultry Project- Rs. 25 lakh
+ 
+ 
+ Sheep & Goat- Rs. 50 lakh
+ 
+ 
+ Pig- Rs. 30 lakh
+ 
+ 
+ Fodder-Rs.50 lakh
+ 
+ 
+ No subsidy will be provided for purchase of land lease/rent/Purchase of car for personal use/Office setting etc.
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 5. How the remaining amount of the project will be funded?
+ 
+ 
+ 
+ 
+ 
+ Remaining amount of the project cost to be arranged by the applicant either through
+ bank loan or loan from the Financial Institute like NCDC etc or by self-finance
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 6. Are there any eligibility criteria for obtaining subsidy in NLM Entrepreneurship Scheme?
+
+ 
+ 
+ 
+ 
+ 
+ Remaining amount of the project cost to be arranged by the applicant either through
+ bank loan or loan from the Financial Institute like NCDC etc or by self-finance
+ 
+ 
+ i. The applicants either have obtained training or have trained experts or have sufficient
+ experience or have technical experts with sufficient experience in the relevant field of
+ managing and running the project
+ 
+ 
+ ii. The applicants have got the sanction loan for project by the bank/financial institutions
+ OR in case of self-financed projects the applicant need to furnish bank guarantee from
+ scheduled bank along with appraisal of project for its validity by bank where it is holding
+ the account.
+ 
+ 
+ iii. The applicant should have own land or lease land where the project will be
+ established.
+ 
+ 
+ iv. The applicant should have all the relevant documents for KYC
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 7. How to apply for NLM Entrepreneurship Scheme?
+ 
+ 
+
+ 
+ 
+
+ 
+ Any interested applicant can apply for NLM Entrepreneurship Scheme through NLM
+ portal www.nlm.udyamimitra.in 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 8. Is there any need of submitting documents physically for applying in NLM Entrepreneurship Scheme?
+ 
+ 
+
+ 
+ 
+ 
+ There is no need of physical document submission all the documents need to be
+ uploaded through portal
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 9. After submission of the application, how I can know the status of my application?
+ 
+ 
+
+ 
+ 
+ 
+ The status of the application can be tracked from TRACK STATUS tab available in the
+ upper right corner of the portal
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 10. For applying do I need to register in the portal?
+ 
+ 
+
+ 
+ 
+ 
+ Yes, for application you need to register in the portal with your mobile number. Once
+ the mobile number is given, an OTP is received in the registered mobile number (RMN).
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 11. What documents need to be uploaded during application?
+ 
+ 
+
+ 
+ 
+
+ 
+ The following documents need to be uploaded during application:
+ 
+ 
+ i. Proof of applicant's share in the project 
+ ii. List of farmer's attached in the project 
+ iii. Address Proof of applicant 
+ iv. Las 3 years audited financial statement (in case of company) 
+ v. Last 3 years Income Tax Return 
+ vi. Bank Statement for last 6 months 
+ vii. Pan/Aadhar card of Chief Promoter 
+ viii. Caste certificate (if applicable) 
+ ix. Training certificate 
+ x. Experience certificate 
+ xi. Scanned Photo 
+ xii. Scanned signature 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 12. Which banks can be approached for loan?
+ 
+ 
+
+ 
+ 
+
+ 
+ Loan can be obtained from any scheduled bank or financial institutions. The applicant
+ will be able to choose his/her preferred bank from a drop down list during application
+ process in the portal.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 13. Once applied, what will happen to my application?
+ 
+ 
+
+ 
+ 
+
+ 
+ The application will be routed through State Implementing Agency (SIA), lending
+ institutions (Bank etc.) and DAHD, GoI before approval
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 14. How the subsidy will be released?
+ 
+ 
+
+ 
+ 
+
+ 
+ The subsidy amount will be released in two equal installments. First installment will be
+ released at the beginning of the project and the second installment will be released after
+ completion of the project and duly verified by the State Implementing Agency.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 15. What collateral need to be submitted to the Bank?
+ 
+ 
+
+ 
+ 
+
+ 
+ This depends on the respective banks which collateral documents are required.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 16. What will be the interest rates?
+ 
+ 
+
+ 
+ 
+ 
+ The rate of interest depends on the respective banks
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 17. What are the different eligible projects under NLM Entrepreneurship Scheme?
+ 
+ 
+
+ 
+ 
+ 
+ Subsidy can be availed under NLM Entrepreneurship Scheme in following activities:
+ 
+ 
+ i. Establishment of Parent Farm, Hatchery, brooder cum mother unit of Rural
+ poultry birds with minimum 1000 parent layers for production of Hatching
+ Eggs and Chicks 
+ ii. Establishment of sheep and goat breeding farm with minimum 500 female
+ and 25 male 
+ iii. Establishment of Pig breeding farm with minimum 100 sow and 25 boar
+ iv. Establishment of fodder value addition units such as preparation of
+ Hay/Silage/Total Mixed Ration(TMR)/ Fodder Block and storage of fodder 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 18. What items are eligible for availing capital subsidy in Rural Poultry Entrepreneurship scheme?
+ 
+ 
+
+ 
+ 
+
+ 
+ Indicative list of items eligible for funding under Rural Poultry Entrepreneurship for
+ establishment parent layer farm are as follows:
+ 
+ 
+ 1. Construction of shed 
+ 2. Electric Brooder 
+ 3. Chick Feeder 
+ 4. Chick Drinker 
+ 5. Adult Feeder 
+ 6. Adult Drinker 
+ 7. Cost of parents stock 
+ 
+ 
+ Indicative list of items eligible for funding under Rural Poultry Entrepreneurship for
+ establishment of hatchery and mother unit are as follows:
+ 
+
+ 
+ HATCHERY FOR HATCHING 3000 HATCHING EGG / WEEK TO GET
+ 2250 Day Old Chick (DOC)
+ 
+ 
+ 1. Construction of Hatchery building 
+ 2. Incubator 
+ 3. Hatcher 
+ 4. Generator
+ 
+ 
+ MOTHER UNIT FOR BROODING 2000 CHICKS UPTO 4WEEKS
+
+ 
+ 
+ 1. Construction of shed 
+ 2. Electric Brooder 
+ 3. Chicks Feeder 
+ 4. Chicks Drinker 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 19. What items are eligible for availing capital subsidy in Sheep/Goat Entrepreneurship scheme?
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Indicative list of items eligible for funding under Sheep/Goat Entrepreneurship scheme
+ are as follows:
+ 
+ 
+ 1. Construction of housing shed for parent stock 
+ 2. Kid shed & sick pen 
+ 3. Cost of Doe 
+ 4. Cost of Buck 
+ 5. Transportation cost 
+ 6. Fodder cultivation 
+ 7. Chaff cutter 
+ 8. Integrated silage making machine 
+ 9. Equipment 
+ 10. Insurance 
+ 11. Miscellaneous 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 20. What items are eligible for availing capital subsidy in Piggery Entrepreneurship scheme?
+ 
+ 
+
+ 
+ 
+
+ 
+ Indicative list of items eligible for funding under Piggery Entrepreneurship scheme are as
+ follows:
+ 
+
+ 
+ A. Construction of Pig Sty
+ 
+ 
+ 1. Construction of shed for sow 
+ 2. Construction for boar unit 
+ 3. Farrowing pen 
+ 4. Cost of construction of pens for piglets 
+ 5. Store room
+ 
+
+ 
+ B. Cost for Piglets for breeding
+ 
+ 
+ 1. Cost of gilt
+
+ 
+
+ 
+ C. Other cost
+ 
+ 
+ 1. Cost of Equipment 
+ 2. Insurance charges 
+ 3. Veterinary Aid
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 21. What items are eligible for availing capital subsidy in Fodder Entrepreneurship scheme?
+ 
+ 
+
+ 
+ 
+
+ 
+ Indicative components of silage making unit for entrepreneurs
+ 
+
+ 
+ Construction of shed and godown
+ 
+ 
+ 1. Bailing 
+ 2. Harvester 
+ 3. Power operated chaff cutter 
+ 4. Installation cost of plant and machinery 
+ 5. Shed for machinery storage
+ 
+ 
+ Indicative components for fodder block making unit
+ 
+ 
+ 1. LD-HD Cutting with electric motor starter, panel board, V-belt, Pulleys etc. LD
+ Low Density Materials (like paddy straws) 
+ 2. HD-LD Mixer complete with Electric Motor, HD-High Density materials
+ (concentrate Pre-mixes) 
+ 3. Densified TMR block maker with electric motors starter, hydraulic oil, cooling
+ system 
+ 4. Platform electronic Weigh Scale 
+ 5. Main control panel complete with tarter contractors, relays meter, conduits, and
+ fittings, cable trays etc. 
+ 6. Stitching machine double thread 
+ 7. Molasses Storage tank OH molasses tank capacity 
+ 8. Grinding section fitted with an elevator motor connecting piece of magnet. Bin
+ for grindables in M.S. handle operated, Hammer mill half circle with sieve and
+ complete with foundation fitted with motor and drive parts 
+ 9. Mixing section fitted with ground material lifting elevator with discharge with
+ motor and connecting piece of magnet Bin above batch mixture with discharge
+ control. Paddle type batch mixture with MS construction fitted with motor. 
+ 10. Power supply (Gen set) 
+ 11. Shed for machinery 
+ 12. Shed for storing raw materials 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+
+
+
+
+ 
+ .footer-powered-logo {
+ vertical-align: middle;
+ height: 25px;
+ border-style: none;
+ }
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Disclaimer 
+ Privacy policy 
+ 
+ Terms and Conditions 
+ 
+ Visitors Count: 9529339 
+ 
+ 
+ 
+ Powered by : Udyamimitra Portal 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ $(function () {
+
+ HideWait();
+ window.addEventListener("beforeunload", function (e) {
+ //$('#lightbox1, #overlay').show();
+ });
+
+ //for (i = 0; i < history.length; i++);
+ //{
+ // history.pushState({ page: i + 1 }, "title 1", "#NoBack");
+ //}
+
+ //window.onhashchange = function (event) {
+ // window.location.hash = "#NoBack";
+ //};
+
+
+ window.history.forward();
+ function noBack() {
+ window.history.forward();
+ }
+
+ });
+
+
+ function GoBack() {
+ window.location = '/Login/LogOut';
+ }
+
+ //function ChangeLanguage(lang) {
+ // debugger
+ // $.ajax({
+ // url: ServerPath + 'Home/ChangeLanguage',
+ // data: { lang: lang },
+ // async: true,
+ // type: 'POST',
+ // success: function (response) {
+ // if (response.success == true) {
+ // location.reload();
+ // return;
+ // }
+ // }
+ // });
+ //}
+
+ 
+ 
+ 
+ 

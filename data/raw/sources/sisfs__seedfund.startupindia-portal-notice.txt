@@ -1,0 +1,9 @@
+SOURCE_URL: https://seedfund.startupindia.gov.in/static/js/main.762e00de.chunk.js (JS bundle of https://seedfund.startupindia.gov.in/ ; the portal is a client-rendered React app, so visible text was extracted from its JS bundle)
+FETCHED: 2026-12-10
+HTTP: 200
+----
+A startup, recognized by DPIIT, incorporated not more than 2 years ago at the time of application is invited to apply for the scheme. Detailed eligibility criteria can be found at
+A startup, recognized by DPIIT, incorporated not more than 2 years ago at the time of application.
+Final Notice (Extended): Last date for startups to apply under SISFS \u2013 31 May 2026 | Incubators to complete 100% startup selection by \u2013 30 June 2026.
+Kindly note, we are currently not accepting any incubator applications for Startup India Seed Fund Scheme. Experts Advisory Committee has approved almost the entire corpus of funds under the scheme and there are enough applicants for the remaining corpus. Incubator applications may be admitted in the future, depending on the availability of funds. In case you are willing to apply for the scheme, kindly write to  sisfs@investindia.org.in  and  seedfund@investindia.org.in  and we will reach out to you in case of any slots available.              <
+Please note that the last date for submission of startup applications under the Startup India Seed Fund Scheme (SISFS) is 31 May 2026. All eligible startups are advised to complete and submit their applications on the SISFS Portal before the stipulated deadline.

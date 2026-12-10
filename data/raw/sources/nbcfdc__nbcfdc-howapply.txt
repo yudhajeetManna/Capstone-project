@@ -1,0 +1,1927 @@
+##### howapply
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ {
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [{
+ "@type": "ListItem",
+ "position": "1",
+ "name": "Home",
+ "item": "https://nbcfdc.gov.in/nbcfdc/web/en"
+ }]} 
+ 
+ 
+ 
+ 
+ 
+ How &amp; Where to Apply | NBCFDC 
+ 
+ 
+ 
+ 
+			
+			 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ .node-content .field.field--name-body .clearfix {
+ background-color: rgb(255, 255, 255);
+}
+
+.node-content .field.field--name-body .col-md-3.col-sm-6 {
+ background-color: rgb(255, 255, 255);
+ box-sizing: border-box;
+ color: rgb(119, 119, 119);
+ flex: 0 0 33.3333%;
+ float: left;
+ font-family: Roboto, Arial, sans-serif;
+ font-size: 14px;
+ font-style: normal;
+ font-weight: 400;
+ letter-spacing: normal;
+ max-width: 33.3333%;
+ min-height: 1px;
+ padding-left: 15px;
+ padding-right: 15px;
+ position: relative;
+ text-align: justify;
+ white-space: normal;
+ word-spacing: 0px;
+}
+
+.node-content .field.field--name-body .col-md-3.col-sm-6 .campaign-box {
+ background: rgb(255, 255, 255);
+ border-radius: 5px;
+ box-shadow: rgba(0, 0, 0, 0.2) 0px 10px 40px;
+ box-sizing: border-box;
+ float: left;
+ margin-bottom: 40px;
+ overflow: hidden;
+ padding: 5px;
+ width: 300px;
+}
+
+.node-content .field.field--name-body .col-md-3.col-sm-6 .campaign-box .campaign-txt {
+ background: rgb(30, 157, 224);
+ border-radius: 0px !important;
+ color: rgb(255, 255, 255);
+ padding: 8px !important;
+ text-align: center;
+}
+
+.node-content .field.field--name-body .col-md-3.col-sm-6 .campaign-box .campaign-txt a {
+ background-color: transparent;
+ color: rgb(255, 255, 255);
+ font-family: sans-serif;
+ font-size: 18px;
+ text-decoration: none;
+ transition: all 0.5s ease;
+}
+
+.node-content .field.field--name-body h3.pdleft15.form-group {
+ background-color: rgb(255, 255, 255);
+ box-sizing: border-box;
+ color: rgb(51, 51, 51);
+ font-family: Roboto, Arial, sans-serif;
+ font-size: 22px;
+ font-style: normal;
+ letter-spacing: 1px;
+ line-height: 1.1;
+ margin: 0 0 17px;
+ padding-left: 10px;
+ text-align: justify;
+ width: 790px;
+}
+
+.field.field--name-body.field--type-text-with-summary.field--label-hidden.field-item {
+ overflow: auto;
+}
+
+/* HOME Page News Selection Style */
+.mt-4.contextual-region.view.view-news-events .view-content .item-list ul {
+ padding-left: 34px;
+ list-style: disc;
+}
+
+#block-categorymenu-menu.visually-hidden,
+#block-footer-3-menu.visually-hidden,
+label.visually-hidden[for=&quot;edit-lang-dropdown-select&quot;],
+label.visually-hidden[for=&quot;edit-keys&quot;] {
+ color: #fff !important;
+}
+ 
+ 
+ 
+ 
+ Skip to main content
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip To Main Content | 
+ Screen Reader Access | 
+		 Sitemap | 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Switch to color theme 
+ 
+ 
+ 
+ Switch to blue theme 
+ -->
+ 
+ 
+ Switch to high visibility theme 
+ 
+ 
+ 
+ Switch to soft theme 
+ -->
+ 
+ 
+ 
+ 
+ - A
+ Set font size to 100% 
+ 
+ 
+ A
+ Set font size to 125% 
+ 
+ 
+ A+
+ Set font size to 150% 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Select your language 
+ English Hindi 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+		 
+ 
+ 
+ 
+ 
+ -->
+	 
+ -->
+	 
+ 
+	 
+	 	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ X 
+ 
+ 
+ 
+ श्रेणी मेनू 
+ 
+ 
+ 
+ 
+ Home 
+ 
+ 
+ About Us 
+ 
+ 
+ Corporate Profile 
+ 
+ 
+ Vision &amp; Mission 
+ 
+ 
+ Objectives 
+ 
+ 
+ Board of Directors 
+ 
+ 
+ BoD Sub Committee 
+ 
+ 
+ 
+ 
+ 
+ Key Executives 
+ 
+ 
+ Organisation Chart 
+ 
+ 
+ 
+ 
+ 
+ Activities 
+ 
+ 
+ Loans 
+ 
+ 
+ Loan Schemes 
+ 
+ 
+ Individual Loan Scheme 
+ 
+ 
+ Group Loan Scheme 
+ 
+ 
+ 
+ 
+ 
+ Loan Schemes Flyer 
+ 
+ 
+ Loan Flyer 
+ 
+ 
+ 
+ 
+ 
+ How And Where to Apply 
+ 
+ 
+ Pattern Of Finance 
+ 
+ 
+ Channel Partners 
+ 
+ 
+ Evaluation of Loans 
+ 
+ 
+ Overview 
+ 
+ 
+ Evaluation Studies by NBCFDC 
+ 
+ 
+ Success Stories and Photographs 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ VISVAS 
+ 
+ 
+ NF-OBC 
+ 
+ 
+ Marketing Linkages 
+ 
+ 
+ Bharat Tulip 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Reports 
+ 
+ 
+ Annual Report 
+ 
+ 
+ MoU Documents 
+ 
+ 
+ MoU Rating 
+ 
+ 
+ 
+ 
+ 
+ RTI 
+ 
+ 
+ Tenders 
+ 
+ 
+ Contact Us 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+ 
+ Activities 
+ 
+ 
+ Loans 
+ 
+ 
+ How &amp; Where to Apply
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <button onclick="window.print()" style="padding: 9px 10px; background-color: #075E8D; color: white; border: none; border-radius: 4px; cursor: pointer; margin-left: 50px;"
+		tabindex="0"
+aria-label="Print this page">
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ How &amp; Where to Apply HOW TO APPLY : a. Prospective eligible beneficiaries should apply on prescribed form (available with the Channel Partners) to Dist. Office of Channel Partners where he/she normally resides. b . The applicant should clearly mention his/her felt needs and choice of vocation and training requirements, if any, in the application form. c. The applicant should fulfil eligibility criteria (should belong to Backward Class and have an annual family income upto Rs. 3.00 lakh) d. Submit documents as a proof of the same such as Caste and Income Certificate issued by Competent Authority like Tehsildar/Sub Divisional Magistrate/District Collector etc. Now self-certified annual family income certificate duly endorsed by gazetted officers of State Government and or Branch Manager of the Bank giving the loans are admissible. WHERE TO APPLY : a. Eligible persons desirous of obtaining financial assistance under NBCFDC schemes should contact the Distt. Collector or Distt. Manager/Officer/Branch Manager of respective Channel Partners (CPs) in their respective States/Distt. b. Eligible persons desirous of obtaining financial assistance under NBCFDC schemes can apply online at registration portal on NBCFDC website. Requests received will be forwarded to concerned Channel Partners (SCAs/Banks) under intimation to the applicant. c. For more details please contact concerned Channel Partner (State Channelizing Agency/RRB/PSB). Click here for list of State Channelizing Agencies Click here for list of Partner Banks 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Important-Link 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ &nbsp; Achievements 
+ 
+ 
+ &nbsp; Artisan Product 
+ 
+ 
+ &nbsp; Aspirational District 
+ 
+ 
+ &nbsp; Awareness Program 
+ 
+ 
+ &nbsp; Backlog Vacancies Reserved For SC/ST/OBCs 
+ 
+ 
+ &nbsp; Bank 
+ 
+ 
+ &nbsp; Code of Business Conduct Ethics 
+ 
+ 
+ &nbsp; Certifications 
+ 
+ 
+ &nbsp; CSR 
+ 
+ 
+ &nbsp; Donate to Us 
+ 
+ 
+ &nbsp; Employee Corner 
+ 
+ 
+ &nbsp; FAQ 
+ 
+ 
+ &nbsp; Field Visit 
+ 
+ 
+ &nbsp; Leap Software 
+ 
+ 
+ &nbsp; MoA &amp; AoA 
+ 
+ 
+ &nbsp; NBCFDC Dashboard 
+ 
+ 
+ &nbsp; Notice 
+ 
+ 
+ &nbsp; NF-OBC 
+ 
+ 
+ &nbsp; Other Scheme 
+ 
+ 
+ &nbsp; Pattern of Finance 
+ 
+ 
+ &nbsp; Photo Gallery 
+ 
+ 
+ &nbsp; Purchase Plan 
+ 
+ 
+ &nbsp; Policies 
+ 
+ 
+ &nbsp; Register for Skill Training Under PM DAKSH 
+ 
+ 
+ &nbsp; Recruitment Notice 
+ 
+ 
+ &nbsp; Rajbhasha 
+ 
+ 
+ &nbsp; RTI 
+ 
+ 
+ &nbsp; Success Stories 
+ 
+ 
+ &nbsp; SCAs 
+ 
+ 
+ &nbsp; Social Stock Exchange 
+ 
+ 
+ &nbsp; Tenders 
+ 
+ 
+ &nbsp; VISVAS FAQ 
+ 
+ 
+ &nbsp; Visvas Portal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Previous 
+ Next 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Footer 
+ 
+ 
+ 
+ 
+ Contact us 
+ 
+ 
+ Help 
+ 
+ 
+ Feedback 
+ 
+ 
+ Certifications 
+ 
+ 
+ Terms &amp; Conditions 
+ 
+ 
+ Web Information Manager 
+ 
+ 
+ Website Policies 
+ 
+ 
+ Archives 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  CIN: U74899DL1992NPL047146  |  GSTIN: 07AABCN8953B1ZI 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Last Update: 27/11/2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Total Visitors: 5897705 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Website Content Managed by National Backward Classes Finance and Development Corporation
+ &copy; 2026 All Rights Reserved 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+jQuery(document).ready(function(){
+ jQuery("#edit-field-name-0-value").addClass("alphaSpcDotDash");
+ jQuery("#edit-message-0-value").addClass("alphaSpcDotDash");
+jQuery('.alphaSpcDotDash').keypress(function(e) {
+ var keycode = e.which;
+ var fieldid = $(this).attr('id');
+ if (!((keycode == 45 || keycode == 46 || keycode == 8 || keycode == 32 || (keycode >= 65 && keycode = 97 && keycode <= 122)))) {
+ jQuery('span.err-' + fieldid).remove();
+ jQuery('.error-' + fieldid).append(' Only alphabets, dash(-), space and dot(.) allowed. ');
+ e.preventDefault();
+ } else {
+ jQuery('span.err-' + fieldid).remove();
+ }
+});
+jQuery('.alphaSpcDotDash').change(function(e) {
+ var keycode = e.which;
+ var fieldid = jQuery(this).attr('id');
+ var fielval = jQuery('#' + fieldid).val();
+ var regEx = /^[a-zA-Z.\-\s]+$/;
+ if (!fielval.match(regEx)) {
+ jQuery('span.err-' + fieldid).remove();
+ jQuery('.error-' + fieldid).append(' Only alphabets, dash(-), space and dot(.) allowed. ');
+ e.preventDefault();
+ } else {
+ jQuery('span.err-' + fieldid).remove();
+ }
+ jQuery('#' + fieldid).val(fielval.replace(/[^a-zA-Z.\-\s]/gi, ''));
+ setTimeout(function() {
+ jQuery('span.err-' + fieldid).remove();
+ }, 5000);
+});
+});
+ 
+ 
+document.addEventListener('DOMContentLoaded', function () {
+ const exportButton = document.getElementById('export-btn');
+ // Function to export table to Excel
+ exportButton.addEventListener('click', function () {
+ const table = document.querySelector('table');
+ const wb = XLSX.utils.table_to_book(table); // Convert table to sheet
+ XLSX.writeFile(wb, 'exported_data.xlsx'); // Trigger download
+ });
+});
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+document.addEventListener('DOMContentLoaded', function () {
+ let usingMouse = false;
+ // Detect mouse usage (any mouse movement)
+ window.addEventListener('mousemove', function() {
+ usingMouse = true;
+ });
+ // Detect when the user starts tabbing (keyboard navigation)
+ window.addEventListener('keydown', function(e) {
+ if (e.key === 'Tab') {
+ usingMouse = false; // Disable mouse-based highlighting when tabbing
+ }
+ });
+ // Apply visual highlighting only for keyboard navigation (not mouse)
+ document.addEventListener('focusin', function(e) {
+ if (!usingMouse) {
+ e.target.classList.add('keyboard-focused'); // Add highlight class on focus
+ }
+ });
+ // Remove the highlight when focus leaves the element
+ document.addEventListener('focusout', function(e) {
+ if (!usingMouse) {
+ e.target.classList.remove('keyboard-focused'); // Remove highlight class
+ }
+ });
+ // Ensure focusable elements have tabindex and are in the tab order
+ function applyTabindex() {
+ const focusableElements = document.querySelectorAll(
+ 'a, input, textarea, select, button, [tabindex]:not([tabindex="-1"])'
+ );
+ focusableElements.forEach(el => {
+ // Skip anything inside an aria-hidden container (e.g. inactive slick slides)
+ if (el.closest('[aria-hidden="true"]')) {
+ return;
+ }
+ if (!el.hasAttribute('tabindex')) {
+ el.setAttribute('tabindex', '0'); // Add tabindex 0 if not present
+ }
+ });
+ }
+ applyTabindex();
+ // Re-run whenever slick carousels change slides, since aria-hidden
+ // gets reassigned to different slides dynamically
+ if (typeof jQuery !== 'undefined') {
+ jQuery(document).on('afterChange init', '.slick__slider, .slick-slider', function () {
+ applyTabindex();
+ });
+ }
+});
+ 
+ 
+ ##### faq
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ {
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [{
+ "@type": "ListItem",
+ "position": "1",
+ "name": "Home",
+ "item": "https://nbcfdc.gov.in/nbcfdc/web/en"
+ }]} 
+ 
+ 
+ 
+ 
+ 
+ FAQ | NBCFDC 
+ 
+ 
+ 
+ 
+			
+			 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ .node-content .field.field--name-body .clearfix {
+ background-color: rgb(255, 255, 255);
+}
+
+.node-content .field.field--name-body .col-md-3.col-sm-6 {
+ background-color: rgb(255, 255, 255);
+ box-sizing: border-box;
+ color: rgb(119, 119, 119);
+ flex: 0 0 33.3333%;
+ float: left;
+ font-family: Roboto, Arial, sans-serif;
+ font-size: 14px;
+ font-style: normal;
+ font-weight: 400;
+ letter-spacing: normal;
+ max-width: 33.3333%;
+ min-height: 1px;
+ padding-left: 15px;
+ padding-right: 15px;
+ position: relative;
+ text-align: justify;
+ white-space: normal;
+ word-spacing: 0px;
+}
+
+.node-content .field.field--name-body .col-md-3.col-sm-6 .campaign-box {
+ background: rgb(255, 255, 255);
+ border-radius: 5px;
+ box-shadow: rgba(0, 0, 0, 0.2) 0px 10px 40px;
+ box-sizing: border-box;
+ float: left;
+ margin-bottom: 40px;
+ overflow: hidden;
+ padding: 5px;
+ width: 300px;
+}
+
+.node-content .field.field--name-body .col-md-3.col-sm-6 .campaign-box .campaign-txt {
+ background: rgb(30, 157, 224);
+ border-radius: 0px !important;
+ color: rgb(255, 255, 255);
+ padding: 8px !important;
+ text-align: center;
+}
+
+.node-content .field.field--name-body .col-md-3.col-sm-6 .campaign-box .campaign-txt a {
+ background-color: transparent;
+ color: rgb(255, 255, 255);
+ font-family: sans-serif;
+ font-size: 18px;
+ text-decoration: none;
+ transition: all 0.5s ease;
+}
+
+.node-content .field.field--name-body h3.pdleft15.form-group {
+ background-color: rgb(255, 255, 255);
+ box-sizing: border-box;
+ color: rgb(51, 51, 51);
+ font-family: Roboto, Arial, sans-serif;
+ font-size: 22px;
+ font-style: normal;
+ letter-spacing: 1px;
+ line-height: 1.1;
+ margin: 0 0 17px;
+ padding-left: 10px;
+ text-align: justify;
+ width: 790px;
+}
+
+.field.field--name-body.field--type-text-with-summary.field--label-hidden.field-item {
+ overflow: auto;
+}
+
+/* HOME Page News Selection Style */
+.mt-4.contextual-region.view.view-news-events .view-content .item-list ul {
+ padding-left: 34px;
+ list-style: disc;
+}
+
+#block-categorymenu-menu.visually-hidden,
+#block-footer-3-menu.visually-hidden,
+label.visually-hidden[for=&quot;edit-lang-dropdown-select&quot;],
+label.visually-hidden[for=&quot;edit-keys&quot;] {
+ color: #fff !important;
+}
+ 
+ 
+ 
+ 
+ Skip to main content
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip To Main Content | 
+ Screen Reader Access | 
+		 Sitemap | 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Switch to color theme 
+ 
+ 
+ 
+ Switch to blue theme 
+ -->
+ 
+ 
+ Switch to high visibility theme 
+ 
+ 
+ 
+ Switch to soft theme 
+ -->
+ 
+ 
+ 
+ 
+ - A
+ Set font size to 100% 
+ 
+ 
+ A
+ Set font size to 125% 
+ 
+ 
+ A+
+ Set font size to 150% 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Select your language 
+ English Hindi 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+		 
+ 
+ 
+ 
+ 
+ -->
+	 
+ -->
+	 
+ 
+	 
+	 	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ X 
+ 
+ 
+ 
+ श्रेणी मेनू 
+ 
+ 
+ 
+ 
+ Home 
+ 
+ 
+ About Us 
+ 
+ 
+ Corporate Profile 
+ 
+ 
+ Vision &amp; Mission 
+ 
+ 
+ Objectives 
+ 
+ 
+ Board of Directors 
+ 
+ 
+ BoD Sub Committee 
+ 
+ 
+ 
+ 
+ 
+ Key Executives 
+ 
+ 
+ Organisation Chart 
+ 
+ 
+ 
+ 
+ 
+ Activities 
+ 
+ 
+ Loans 
+ 
+ 
+ Loan Schemes 
+ 
+ 
+ Individual Loan Scheme 
+ 
+ 
+ Group Loan Scheme 
+ 
+ 
+ 
+ 
+ 
+ Loan Schemes Flyer 
+ 
+ 
+ Loan Flyer 
+ 
+ 
+ 
+ 
+ 
+ How And Where to Apply 
+ 
+ 
+ Pattern Of Finance 
+ 
+ 
+ Channel Partners 
+ 
+ 
+ Evaluation of Loans 
+ 
+ 
+ Overview 
+ 
+ 
+ Evaluation Studies by NBCFDC 
+ 
+ 
+ Success Stories and Photographs 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ VISVAS 
+ 
+ 
+ NF-OBC 
+ 
+ 
+ Marketing Linkages 
+ 
+ 
+ Bharat Tulip 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Reports 
+ 
+ 
+ Annual Report 
+ 
+ 
+ MoU Documents 
+ 
+ 
+ MoU Rating 
+ 
+ 
+ 
+ 
+ 
+ RTI 
+ 
+ 
+ Tenders 
+ 
+ 
+ Contact Us 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+ 
+ FAQ
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <button onclick="window.print()" style="padding: 9px 10px; background-color: #075E8D; color: white; border: none; border-radius: 4px; cursor: pointer; margin-left: 50px;"
+		tabindex="0"
+aria-label="Print this page">
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ FAQs Name Description FAQ | Download (English) (205 KB) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Important-Link 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ &nbsp; Achievements 
+ 
+ 
+ &nbsp; Artisan Product 
+ 
+ 
+ &nbsp; Aspirational District 
+ 
+ 
+ &nbsp; Awareness Program 
+ 
+ 
+ &nbsp; Backlog Vacancies Reserved For SC/ST/OBCs 
+ 
+ 
+ &nbsp; Bank 
+ 
+ 
+ &nbsp; Code of Business Conduct Ethics 
+ 
+ 
+ &nbsp; Certifications 
+ 
+ 
+ &nbsp; CSR 
+ 
+ 
+ &nbsp; Donate to Us 
+ 
+ 
+ &nbsp; Employee Corner 
+ 
+ 
+ &nbsp; FAQ 
+ 
+ 
+ &nbsp; Field Visit 
+ 
+ 
+ &nbsp; Leap Software 
+ 
+ 
+ &nbsp; MoA &amp; AoA 
+ 
+ 
+ &nbsp; NBCFDC Dashboard 
+ 
+ 
+ &nbsp; Notice 
+ 
+ 
+ &nbsp; NF-OBC 
+ 
+ 
+ &nbsp; Other Scheme 
+ 
+ 
+ &nbsp; Pattern of Finance 
+ 
+ 
+ &nbsp; Photo Gallery 
+ 
+ 
+ &nbsp; Purchase Plan 
+ 
+ 
+ &nbsp; Policies 
+ 
+ 
+ &nbsp; Register for Skill Training Under PM DAKSH 
+ 
+ 
+ &nbsp; Recruitment Notice 
+ 
+ 
+ &nbsp; Rajbhasha 
+ 
+ 
+ &nbsp; RTI 
+ 
+ 
+ &nbsp; Success Stories 
+ 
+ 
+ &nbsp; SCAs 
+ 
+ 
+ &nbsp; Social Stock Exchange 
+ 
+ 
+ &nbsp; Tenders 
+ 
+ 
+ &nbsp; VISVAS FAQ 
+ 
+ 
+ &nbsp; Visvas Portal 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Previous 
+ Next 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Footer 
+ 
+ 
+ 
+ 
+ Contact us 
+ 
+ 
+ Help 
+ 
+ 
+ Feedback 
+ 
+ 
+ Certifications 
+ 
+ 
+ Terms &amp; Conditions 
+ 
+ 
+ Web Information Manager 
+ 
+ 
+ Website Policies 
+ 
+ 
+ Archives 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  CIN: U74899DL1992NPL047146  |  GSTIN: 07AABCN8953B1ZI 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Last Update: 27/11/2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Total Visitors: 5897705 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Website Content Managed by National Backward Classes Finance and Development Corporation
+ &copy; 2026 All Rights Reserved 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+jQuery(document).ready(function(){
+ jQuery("#edit-field-name-0-value").addClass("alphaSpcDotDash");
+ jQuery("#edit-message-0-value").addClass("alphaSpcDotDash");
+jQuery('.alphaSpcDotDash').keypress(function(e) {
+ var keycode = e.which;
+ var fieldid = $(this).attr('id');
+ if (!((keycode == 45 || keycode == 46 || keycode == 8 || keycode == 32 || (keycode >= 65 && keycode = 97 && keycode <= 122)))) {
+ jQuery('span.err-' + fieldid).remove();
+ jQuery('.error-' + fieldid).append(' Only alphabets, dash(-), space and dot(.) allowed. ');
+ e.preventDefault();
+ } else {
+ jQuery('span.err-' + fieldid).remove();
+ }
+});
+jQuery('.alphaSpcDotDash').change(function(e) {
+ var keycode = e.which;
+ var fieldid = jQuery(this).attr('id');
+ var fielval = jQuery('#' + fieldid).val();
+ var regEx = /^[a-zA-Z.\-\s]+$/;
+ if (!fielval.match(regEx)) {
+ jQuery('span.err-' + fieldid).remove();
+ jQuery('.error-' + fieldid).append(' Only alphabets, dash(-), space and dot(.) allowed. ');
+ e.preventDefault();
+ } else {
+ jQuery('span.err-' + fieldid).remove();
+ }
+ jQuery('#' + fieldid).val(fielval.replace(/[^a-zA-Z.\-\s]/gi, ''));
+ setTimeout(function() {
+ jQuery('span.err-' + fieldid).remove();
+ }, 5000);
+});
+});
+ 
+ 
+document.addEventListener('DOMContentLoaded', function () {
+ const exportButton = document.getElementById('export-btn');
+ // Function to export table to Excel
+ exportButton.addEventListener('click', function () {
+ const table = document.querySelector('table');
+ const wb = XLSX.utils.table_to_book(table); // Convert table to sheet
+ XLSX.writeFile(wb, 'exported_data.xlsx'); // Trigger download
+ });
+});
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+document.addEventListener('DOMContentLoaded', function () {
+ let usingMouse = false;
+ // Detect mouse usage (any mouse movement)
+ window.addEventListener('mousemove', function() {
+ usingMouse = true;
+ });
+ // Detect when the user starts tabbing (keyboard navigation)
+ window.addEventListener('keydown', function(e) {
+ if (e.key === 'Tab') {
+ usingMouse = false; // Disable mouse-based highlighting when tabbing
+ }
+ });
+ // Apply visual highlighting only for keyboard navigation (not mouse)
+ document.addEventListener('focusin', function(e) {
+ if (!usingMouse) {
+ e.target.classList.add('keyboard-focused'); // Add highlight class on focus
+ }
+ });
+ // Remove the highlight when focus leaves the element
+ document.addEventListener('focusout', function(e) {
+ if (!usingMouse) {
+ e.target.classList.remove('keyboard-focused'); // Remove highlight class
+ }
+ });
+ // Ensure focusable elements have tabindex and are in the tab order
+ function applyTabindex() {
+ const focusableElements = document.querySelectorAll(
+ 'a, input, textarea, select, button, [tabindex]:not([tabindex="-1"])'
+ );
+ focusableElements.forEach(el => {
+ // Skip anything inside an aria-hidden container (e.g. inactive slick slides)
+ if (el.closest('[aria-hidden="true"]')) {
+ return;
+ }
+ if (!el.hasAttribute('tabindex')) {
+ el.setAttribute('tabindex', '0'); // Add tabindex 0 if not present
+ }
+ });
+ }
+ applyTabindex();
+ // Re-run whenever slick carousels change slides, since aria-hidden
+ // gets reassigned to different slides dynamically
+ if (typeof jQuery !== 'undefined') {
+ jQuery(document).on('afterChange init', '.slick__slider, .slick-slider', function () {
+ applyTabindex();
+ });
+ }
+});
+ 
+ 
+ 

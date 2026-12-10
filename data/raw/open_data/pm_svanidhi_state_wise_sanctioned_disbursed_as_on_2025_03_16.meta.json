@@ -1,0 +1,46 @@
+{
+  "title": "State/UT-wise Details of Application Sanctioned, Amount Sanctioned and Disbursed under PM SVANidhi Scheme as on 16-03-2025",
+  "resource_url": "https://www.data.gov.in/resource/stateut-wise-details-application-sanctioned-amount-sanctioned-and-disbursed-under-pm",
+  "resource_uuid": "f2c4c136-2a85-45cf-8181-dba83891ec61",
+  "catalog_title": "Answers Data of Rajya Sabha Questions for Session 267",
+  "catalog_url": "https://www.data.gov.in/catalog/answers-data-rajya-sabha-questions-session-267",
+  "catalog_uuid": "e3b19e4d-e287-4d32-b53d-70e9617c7770",
+  "publisher_ministry": "Not shown on page as a ministry field; catalog is 'Answers Data of Rajya Sabha Questions' (data published by Rajya Sabha Secretariat on data.gov.in); scheme-level source stated in note",
+  "source_note_as_shown": "Source - RAJYA SABHA SESSION - 267 UNSTARRED QUESTION No. 1993 ANSWERED ON, 18TH MARCH 2025. Source - PM SVANidhi Portal. PM SVANidhi - PM Street Vendor's AtmaNirbhar Nidhi.",
+  "reference_url": "https://sansad.in/rs/questions/questions-and-answers",
+  "published_date_as_shown": {
+    "resource_published_epoch": "1753079472",
+    "resource_published_iso": "2025-07-21",
+    "catalog_published_epoch": "1746791008",
+    "catalog_published_iso": "2025-05-09",
+    "updated_date_resource": "21/07/2025",
+    "updated_date_catalog": "31/07/2025"
+  },
+  "frequency": "Quarterly",
+  "granularity": "Quarterly",
+  "sector": "Finance",
+  "jurisdiction": "All India",
+  "file_format": "text/csv",
+  "file_size_bytes_as_shown": "1655",
+  "api_available_flag": "1",
+  "direct_file_url_as_shown_in_page": "https://www.data.gov.in/files/ogd20/ogdpv2dms/s3fs-public/RS_Session_267_AU_1993_B_and_C.4.csv",
+  "api_download_url_pattern": "https://api.data.gov.in/resource/f2c4c136-2a85-45cf-8181-dba83891ec61?api-key=<YOUR_KEY>&format=csv&offset=0&limit=all",
+  "licence": {
+    "name": "Government Open Data License - India (GODL-India)",
+    "url": "https://data.gov.in/government-open-data-license-india",
+    "gazette_pdf": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "local_copy": "GODL_India_Gazette_Notification.pdf",
+    "attribution_template": "Published under Government Open Data License - India: https://data.gov.in/government-open-data-license-india"
+  },
+  "columns": [
+    "Sl. No.",
+    "State/UT",
+    "Applications Sanctioned (In Number)",
+    "Sanctioned Amount (Rs. In Crore)",
+    "Disbursed out of Sanctioned (In Number)",
+    "Disbursed Amount (Rs. in Crore)"
+  ],
+  "download_status": "NOT DOWNLOADED. The resource page lists a direct file URL (www.data.gov.in/files/ogd20/.../*.csv) which returned HTTP 403 to an anonymous client, and the data.gov.in download/API route (api.data.gov.in) requires an api-key. The sample key quoted in the task brief (579b...ac571b) was NOT found on any current data.gov.in page (help pages that used to document it now return 'Page Not Found'), so it was not used. Re-run the api_download_url_pattern with a key obtained by registering at data.gov.in (the official route per the platform) to obtain the CSV. Metadata here was read from the public resource page (server-side-rendered __NUXT__ state).",
+  "row_count": null,
+  "retrieved_on": "2026-12-10"
+}

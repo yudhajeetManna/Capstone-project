@@ -1,0 +1,2787 @@
+##### eligibility
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+	 Eligibility- IFCI VENTURE 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to Main Content 
+
+ 
+ 
+ 
+ 
+ HOME 
+ CONTACT US 
+ BLOGS 
+ FEEDBACK 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ VENTURE CAPITAL FUND FOR SCHEDULED CASTES 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ VCFBC 
+ ASIIM 
+ 
+
+ 
+ 
+ 
+ 
+ function googleTranslateElementInit() {
+ new google.translate.TranslateElement({
+ pageLanguage: 'en',
+ includedLanguages: 'en,hi',
+ layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+ }, 'google_translate_element');
+ }
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ /* Skip link: visible only on focus */
+ .skip-link {
+ position: absolute;
+ top: -40px;
+ left: 0;
+ background: #000;
+ color: #fff;
+ padding: 8px 16px;
+ z-index: 100;
+ text-decoration: none;
+ }
+ .skip-link:focus {
+ top: 0;
+ }
+
+ /* Ensure visible focus indicator for all links */
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+.navbar {
+ border-radius: 0px;
+ background: #2D7B09;
+}
+.navbar-nav > li button {
+	font-size: 13.5px !important;
+	text-transform: unset;
+}
+
+ 
+
+
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home 
+
+ 
+ 
+ 
+ Fund Details 
+ 
+ 
+ About the Fund 
+ Fund Structure 
+ Fund Objectives 
+ Fund Features 
+ About Investment Manager 
+ 
+ 
+
+ Eligibility 
+ Present Status 
+ Investment Process 
+ Beneficiary Companies 
+
+ 
+ 
+ 
+ Apply Online 
+ 
+ 
+ Apply Online 
+ FAQ 
+ 
+ 
+
+ 
+ 
+ 
+ Gallery 
+ 
+ 
+ Gallery 
+ Meets and Conferences 
+ Advertisements Published 
+ List of Advertisements 
+ 
+ 
+
+ 
+ 
+ Grievance 
+ 
+ 
+ Grievance Redressal Form 
+ Grievance Redressal Policy 
+ 
+ 
+ Events & News 
+ Contact Us 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ a:focus, button:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+
+ /* Skip link visible on focus */
+ .skip-link:focus {
+ position: static;
+ width: auto;
+ height: auto;
+ background: #000;
+ color: #fff;
+ padding: 8px 12px;
+ z-index: 999;
+ }
+.status h1 {
+	font-size: 26px;
+}
+.status h2 {
+	font-size: 20px;
+}
+ 
+ 
+
+ 
+ .left {
+ padding: 0px 10px;
+ font-size: 20px;
+ color: #222;
+ margin-bottom: 14px;
+ line-height: 23px;
+	}
+ 
+ 
+ 
+ 
+ 
+ ELIGIBILITY CRITERIA 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ The projects/units being set up in manufacturing, services and allied sector, including start-ups and units being incubated in the technology business incubators, ensuring asset creation out of the funds deployed in the unit shall be considered. 
+
+ For Companies applying for assistance up to Rs. 50 lakh: Companies having: 
+ a. at least 51% shareholding by Scheduled Castes entrepreneurs for the past 6 months with management control OR; 
+ b. a new Company provided that the new Company is a successor entity of a Proprietary Firm or Partnership Firm or One Person Company (OPC) or Limited Liability Partnership (LLP) or any other establishment incorporated under any law in force with sound business model which has been in operation for over 6 months, and the predecessor entity had at least 51% shareholding of the Scheduled Castes entrepreneurs with management control. 
+ 
+
+ For Companies applying for assistance above Rs. 50 lakh: Companies having: 
+ a. at least 51% shareholding by Scheduled Castes entrepreneurs for the past 12 months with management control OR; 
+ b. a new Company provided that the new Company is a successor entity of a Proprietary Firm or Partnership Firm or One Person Company (OPC) or Limited Liability Partnership (LLP) or any other establishment incorporated under any law in force with sound business model which has been in operation for over 12 months, and the predecessor entity had at least 51% shareholding of the Scheduled Castes entrepreneurs with management control. 
+ 
+
+ For technology oriented innovative projects: 
+ A. Innovative ideas selected by Technology Business Incubators (TBIs) for incubation funding to cover the cost of operation and maintenance subject to a ceiling of Rs. 10 lakhs on an average per year for a period of three years subject to satisfactory progress. 
+ B. New Companies having at least 51% shareholding by first time Scheduled Caste entrepreneurs who have been working in technology oriented innovative projects:
+ 
+ i. with the support of incubation centers at IITs, NITs, Premier Business Schools, Universities, Institutions, Medical Colleges, NSTEDB under Department of Science & Technology (DST) or supported by corporate, with good potential of commercialization and project is at implementation stage; and/or; 
+ ii. without the support of Incubations centers but are having patent/copyrights with good potential of commercialization and project is at implementation stage. 
+ iii. Projects sanctioned by departments of Government of India after due appraisal. 
+
+ • Documentary proofs of being SC will have to be submitted by the Entrepreneur at the time of submitting the proposals. 
+ • Documentary proofs / certificate from the incubation centers/corporates or documents w.r.t patent/ copyrights in the name of SC entrepreneur need to be submitted at the time of submitting the proposal. 
+ • Sanction letter of department of Government of India. 
+ • E-documents will also be accepted.
+ 
+
+ For Companies with sanctioned assistance of above Rs. 5 crore, the money released by the Trust/Fund Manager would be in proportion to the loan tranche released by Bank/department of Govt of India, except in the cases being supported under Innovative ideas category selected by Technology Business Incubators (TBIs) as mentioned at point A above.
+ 
+
+ 
+ 
+ *For considering a company owned by a SC women entrepreneur, the SC women entrepreneur should hold at least 51% of the shareholding in the company and should be the Managing Director of the Company; 
+ ** In the case of disabled entrepreneurs, guidelines issued by the Department of Empowerment of Persons with Disabilities for qualifying as disabled would be followed.
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Social Media 
+ 
+ 
+ <a href="https://www.facebook.com/IFCIVCF/posts/pfbid02gN45btNNVczAeLsfuA7H9fiQRUDcCQvY2hBAngdj9tzJ85DBLUt3yxntV8dZAzbzl" 
+ target="_blank" 
+ aria-label="Facebook opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://twitter.com/ifcivcf/status/1783100235163607045" 
+ target="_blank" 
+ aria-label="Twitter opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.linkedin.com/feed/update/urn:li:activity:7188865826286977024/" 
+ target="_blank" 
+ aria-label="LinkedIn opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.instagram.com/p/C6JJ7_SRqYp/?utm_source=ig_web_copy_link" 
+ target="_blank" 
+ aria-label="Instagram opens a new window">
+ 
+ 
+ 
+ 
+
+ <a href="http://www.narendramodi.in/mann-ki-baat" 
+ target="_blank" 
+ aria-label="Mann Ki Baat opens a new window">
+ 
+ 
+
+ <a href="https://www.mygov.in/" 
+ target="_blank" 
+ aria-label="My Government opens a new window">
+ 
+ 
+
+ 
+ <img src="https://hitwebcounter.com/counter/counter.php?page=7695774&style=0002&nbdigits=5&type=page&initCount=0" 
+ title="Total Website Hits" 
+ style="width:88px; display:inherit;" 
+ alt="Web Hits Counter"/>
+ 
+
+ 
+ 
+ Link Info 
+ 
+ Home 
+ About the fund 
+ Eligibility 
+ Investment Process 
+ Beneficiaries 
+ Apply Online 
+ Gallery 
+ Contact 
+ 
+ 
+
+ 
+ 
+ Contact Us 
+ 
+ 16th Floor, IFCI Tower, 61, Nehru Place, New Delhi – 110019 
+ Phone No:- 011 - 4173 2518/09/67/76/70/81/90/82/07, 011 - 26453359
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ &copy; 2017 IFCI Venture 
+ 
+ 
+ 
+ Newsletter 
+ Disclaimer 
+ Sitemap 
+ RTI 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ /* Touch target size (ensures at least 24x24px clickable area) */
+ a img {
+ min-width: 40px;
+ min-height: 40px;
+ }
+
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+
+ .list-inline li {
+ margin: 5px; /* Adds spacing between icons for easy tapping */
+ }
+ 
+	
+ 
+ 
+ 
+
+
+ 
+ $(document).ready(function() {
+ $('.js-activated').dropdownHover().dropdown();
+ });
+ 
+ 
+ ##### fund-features
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ IFCI VENTURE 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to Main Content 
+
+ 
+ 
+ 
+ 
+ HOME 
+ CONTACT US 
+ BLOGS 
+ FEEDBACK 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ VENTURE CAPITAL FUND FOR SCHEDULED CASTES 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ VCFBC 
+ ASIIM 
+ 
+
+ 
+ 
+ 
+ 
+ function googleTranslateElementInit() {
+ new google.translate.TranslateElement({
+ pageLanguage: 'en',
+ includedLanguages: 'en,hi',
+ layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+ }, 'google_translate_element');
+ }
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ /* Skip link: visible only on focus */
+ .skip-link {
+ position: absolute;
+ top: -40px;
+ left: 0;
+ background: #000;
+ color: #fff;
+ padding: 8px 16px;
+ z-index: 100;
+ text-decoration: none;
+ }
+ .skip-link:focus {
+ top: 0;
+ }
+
+ /* Ensure visible focus indicator for all links */
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+.navbar {
+ border-radius: 0px;
+ background: #2D7B09;
+}
+.navbar-nav > li button {
+	font-size: 13.5px !important;
+	text-transform: unset;
+}
+.gallery h2 {
+	font-size: 21px;
+	text-align: center;
+}
+.gls h1 {
+	font-size: 27px;
+}
+ 
+
+
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home 
+
+ 
+ 
+ 
+ Fund Details 
+ 
+ 
+ About the Fund 
+ Fund Structure 
+ Fund Objectives 
+ Fund Features 
+ About Investment Manager 
+ 
+ 
+
+ Eligibility 
+ Present Status 
+ Investment Process 
+ Beneficiary Companies 
+
+ 
+ 
+ 
+ Apply Online 
+ 
+ 
+ Apply Online 
+ FAQ 
+ 
+ 
+
+ 
+ 
+ 
+ Gallery 
+ 
+ 
+ Gallery 
+ Meets and Conferences 
+ Advertisements Published 
+ List of Advertisements 
+ 
+ 
+
+ 
+ 
+ Grievance 
+ 
+ 
+ Grievance Redressal Form 
+ Grievance Redressal Policy 
+ 
+ 
+ Events & News 
+ Contact Us 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ a:focus, button:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+
+ /* Skip link visible on focus */
+ .skip-link:focus {
+ position: static;
+ width: auto;
+ height: auto;
+ background: #000;
+ color: #fff;
+ padding: 8px 12px;
+ z-index: 999;
+ }
+ 
+ 
+ 
+
+ 	 
+ 		 Fund Features 
+ 		
+ 	 
+ 	 
+ 
+ 	 
+ 		 
+ 		 
+ 	 
+ 
+ 
+ Particulars 
+ Details 
+ 
+ 
+ 
+
+ Size of financial assistance 
+ Rs. 10 lakhs to Rs. 15 Crore. 
+Aggregate assistance not more than two times the current net worth of the Company. 
+ 
+ 
+ 
+ 
+
+ Tenure of financial assistance 
+ Up to 10 years including moratorium period in case of debentures. 
+In case of equity, decision for exit would be taken on case-to-case basis with maximum tenure up to 10 years. 
+ 
+ 
+ 
+
+ Instruments for investment 
+ 
+	 
+ 
+ A. Shares (CCPS) (maximum up to 25% of the corpus) can be invested subject to thefollowing:
+		 
+			 i. Such investment may be limited to innovative Technology-oriented projects/start-ups fulfilling the conditions mentioned under Eligibility Criteria; 
+			 ii. The maximum equity investment in a company can be 49%, subject to maximum investment of Rs.5 crore; 
+			 iii. Such investment shall be at face value of shares in every company, subject to applicablelaws; 
+			 iv. In every investment under the Fund, minimum 25% investment shall be in the form of debentures. 
+		 
+	 
+	
+	 
+ B. Compulsorily Convertible Debentures (CCDs), Optionally Convertible Debentures (OCDs), Non-Convertible Debentures (NCDs), etc. These instruments shall be considered for all companies who are not falling underthe category A above.
+	 
+	
+	 
+ C. Out of total financial assistance maximum 20% of assistance should be earmarked for working capital gap funding for next 10 years:
+		 
+			 a. Such assistance shall not be of revolving nature. Quantum of such assistance shall be approved by Investment Committee as per the requirement of the project, on case-to-case basis. 
+			 b. Such assistance may also be extended to the existing beneficiaries under the Fund subject to the following conditions: 
+			i. The account should be standard. 
+			ii. The beneficiary company should have applied to nationalized/ private / cooperative Banks for working capital assistance and the assistance sanctioned is either less than the required as per the project cash flow estimates or such banks have denied the assistance on any ground other than the feasibility. This assistance shall be within the overall funding pattern of the Fund. 
+		 
+	 
+	
+ 
+ 
+ 
+ 
+
+ Funding Pattern 
+ Investment under the fund will be categorized as follows:
+ 
+ 
+		 •	Financial assistance upto Rs.5 Crore - Investment under this category shall be funded maximum upto 75% of the project cost and the balance 25% of the project cost will be funded by the promoters or through Govt subsidy under various schemes of central or stateGovt.; 
+		 •	Financial assistance above Rs. 5 Crore – Investment under this category shall be funded maximum upto 50% of the project cost. At least 25% of the project cost shall be funded by promoters or through Govt subsidy under various schemes of central or state Govt., and balance 25% of the project cost can be funded either by promoters or by the bank or any other Financial Institutions asthe case may be. 
+		 •	In cases where Govt. subsidy is available, the promoters will have to contribute at least 15% of the project cost 
+
+ 
+ 
+ 
+ 
+
+ Moratorium period for redemption of principal 
+ In case of debentures, on case to case basis but not more than 36 months from the date of investment. Interest payment shall commence from date of investment in the Company at a regular interval as determined by the Investment Committee 
+ 
+ 
+ 
+
+ Moratorium period for redemption of principal 
+ On case to case basis but not more than 36 months from the date of investment in the Company. However, interest/ coupon payment shall commence from date of investment in the Company at a regular interval as determined by the Investment Committee of the fund. 
+ 
+ 
+
+ Returns/ Coupons/ Interest for financial assistance 
+ 
+ a. In Equity investment, return at the time of exit by way of buyback / strategic investment / IPO shallbe 4% p.a. or as per the valuation whichever is higher. 
+b. Debt/Convertible Instruments - 4% p.a. (For women*/disabled** entrepreneurs - 3.75% p.a.) 
+[*For considering a company owned by a SC women entrepreneur, the SC women entrepreneur should hold at least 51% of the shareholding in the company and should be the Managing Director of theCompany; 
+**In the case of disabled entrepreneurs, guidelines issued by the Department of Divyang Welfare for qualifying as disabled would be followed.]
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Exit Mechanism 
+ •	Exit through payments out of operations, buyback/ redemptions by promoters/ companies, strategic investments, listing on stock exchanges or any other exitprocess. 
+•	Exit process shall be determined on case to case basis depending on the nature of financial assistance and performance ofthe company.
+ 
+ 
+ 
+ 
+ 
+
+ Security 
+ 
+ The following securities may be envisaged during the investment:
+	 
+ a.	The assets of the project being funded/ assisted under the scheme shall be charged for security. The project assets will include land, building, plant & machinery and rights on licenses/patents. 
+ b.	Pari-pasu charge on assets with the Banks/FIs in case of the companies applying for loan with banks/ FIs on case to casebasis. 
+ c.	2nd charge of the assets created out of the investment where the 1st charge in held by the Bank/FIs. 
+ d.	Pledge of Shares held by promoters and forming atleast 26% stake and upto 51% of the Issued and Paid up capital shall betaken. 
+However, the percentage of pledged shares would be decided on case to case basis. 
+ e.	In addition to the charge on assets, Post-dated Cheques (PDCs)/ Electronic Clearing Service (ECS) and promissory notes shall betaken. 
+ f.	Personal guarantees of the promoters along with buyback agreement shall beentered. 
+ g.	In case no mortgage in the form of project land is available, the borrower may arrangecollateral securities. 
+
+ 
+	 
+ 
+ 
+ 	
+ 	 
+ 		 Download Brochure of "Venture Capital Fund For Scheduled Castes" 
+ Download in English 
+ Download in Hindi 
+ 		
+ 	 -->
+ 	
+ 	 
+ 	 
+	
+ 	
+ 	 		
+
+ 		
+ 	 
+ 	 
+ 	
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Social Media 
+ 
+ 
+ <a href="https://www.facebook.com/IFCIVCF/posts/pfbid02gN45btNNVczAeLsfuA7H9fiQRUDcCQvY2hBAngdj9tzJ85DBLUt3yxntV8dZAzbzl" 
+ target="_blank" 
+ aria-label="Facebook opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://twitter.com/ifcivcf/status/1783100235163607045" 
+ target="_blank" 
+ aria-label="Twitter opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.linkedin.com/feed/update/urn:li:activity:7188865826286977024/" 
+ target="_blank" 
+ aria-label="LinkedIn opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.instagram.com/p/C6JJ7_SRqYp/?utm_source=ig_web_copy_link" 
+ target="_blank" 
+ aria-label="Instagram opens a new window">
+ 
+ 
+ 
+ 
+
+ <a href="http://www.narendramodi.in/mann-ki-baat" 
+ target="_blank" 
+ aria-label="Mann Ki Baat opens a new window">
+ 
+ 
+
+ <a href="https://www.mygov.in/" 
+ target="_blank" 
+ aria-label="My Government opens a new window">
+ 
+ 
+
+ 
+ <img src="https://hitwebcounter.com/counter/counter.php?page=7695774&style=0002&nbdigits=5&type=page&initCount=0" 
+ title="Total Website Hits" 
+ style="width:88px; display:inherit;" 
+ alt="Web Hits Counter"/>
+ 
+
+ 
+ 
+ Link Info 
+ 
+ Home 
+ About the fund 
+ Eligibility 
+ Investment Process 
+ Beneficiaries 
+ Apply Online 
+ Gallery 
+ Contact 
+ 
+ 
+
+ 
+ 
+ Contact Us 
+ 
+ 16th Floor, IFCI Tower, 61, Nehru Place, New Delhi – 110019 
+ Phone No:- 011 - 4173 2518/09/67/76/70/81/90/82/07, 011 - 26453359
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ &copy; 2017 IFCI Venture 
+ 
+ 
+ 
+ Newsletter 
+ Disclaimer 
+ Sitemap 
+ RTI 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ /* Touch target size (ensures at least 24x24px clickable area) */
+ a img {
+ min-width: 40px;
+ min-height: 40px;
+ }
+
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+
+ .list-inline li {
+ margin: 5px; /* Adds spacing between icons for easy tapping */
+ }
+
+ 
+ 
+ 
+ 
+
+
+ 
+ $(document).ready(function() {
+ $('.js-activated').dropdownHover().dropdown();
+ });
+ 
+ 
+ ##### present-status
+﻿ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Particulars (Status as on 21 September 2022)- IFCI VENTURE 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to Main Content 
+
+ 
+ 
+ 
+ 
+ HOME 
+ CONTACT US 
+ BLOGS 
+ FEEDBACK 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ VENTURE CAPITAL FUND FOR SCHEDULED CASTES 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ VCFBC 
+ ASIIM 
+ 
+
+ 
+ 
+ 
+ 
+ function googleTranslateElementInit() {
+ new google.translate.TranslateElement({
+ pageLanguage: 'en',
+ includedLanguages: 'en,hi',
+ layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+ }, 'google_translate_element');
+ }
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ /* Skip link: visible only on focus */
+ .skip-link {
+ position: absolute;
+ top: -40px;
+ left: 0;
+ background: #000;
+ color: #fff;
+ padding: 8px 16px;
+ z-index: 100;
+ text-decoration: none;
+ }
+ .skip-link:focus {
+ top: 0;
+ }
+
+ /* Ensure visible focus indicator for all links */
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+.navbar {
+ border-radius: 0px;
+ background: #2D7B09;
+}
+.navbar-nav > li button {
+	font-size: 13.5px !important;
+	text-transform: unset;
+}
+
+ 
+
+
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home 
+
+ 
+ 
+ 
+ Fund Details 
+ 
+ 
+ About the Fund 
+ Fund Structure 
+ Fund Objectives 
+ Fund Features 
+ About Investment Manager 
+ 
+ 
+
+ Eligibility 
+ Present Status 
+ Investment Process 
+ Beneficiary Companies 
+
+ 
+ 
+ 
+ Apply Online 
+ 
+ 
+ Apply Online 
+ FAQ 
+ 
+ 
+
+ 
+ 
+ 
+ Gallery 
+ 
+ 
+ Gallery 
+ Meets and Conferences 
+ Advertisements Published 
+ List of Advertisements 
+ 
+ 
+
+ 
+ 
+ Grievance 
+ 
+ 
+ Grievance Redressal Form 
+ Grievance Redressal Policy 
+ 
+ 
+ Events & News 
+ Contact Us 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ a:focus, button:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+
+ /* Skip link visible on focus */
+ .skip-link:focus {
+ position: static;
+ width: auto;
+ height: auto;
+ background: #000;
+ color: #fff;
+ padding: 8px 12px;
+ z-index: 999;
+ }
+.status h1 {
+	font-size: 26px;
+}
+.status h2 {
+	font-size: 20px;
+}
+.about_the_fund h1 {
+	text-align: center;
+	font-size: 28px;
+	font-weight: 600;
+}
+ 
+ 
+ 
+ 
+ 
+ Particulars (As on 31st March 2026) 
+ 
+ 
+ 
+ 
+ 
+ 
+ Particulars 
+ Status (As on 31st March 2026) 
+ 
+ 
+ Total Sanctions 
+ Rs.613.02 Crore 
+ 
+ 
+ No. of Sanctioned Cases 
+ 145 Companies 
+ 
+ 
+ Total Disbursements 
+ Rs.432.88 Crore 
+ 
+ 
+ No. of Disbursed Cases 
+ 122 Companies 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Promotional Efforts Under VCF-SC 
+ 
+ 
+ Download 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ Social Media 
+ 
+ 
+ <a href="https://www.facebook.com/IFCIVCF/posts/pfbid02gN45btNNVczAeLsfuA7H9fiQRUDcCQvY2hBAngdj9tzJ85DBLUt3yxntV8dZAzbzl" 
+ target="_blank" 
+ aria-label="Facebook opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://twitter.com/ifcivcf/status/1783100235163607045" 
+ target="_blank" 
+ aria-label="Twitter opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.linkedin.com/feed/update/urn:li:activity:7188865826286977024/" 
+ target="_blank" 
+ aria-label="LinkedIn opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.instagram.com/p/C6JJ7_SRqYp/?utm_source=ig_web_copy_link" 
+ target="_blank" 
+ aria-label="Instagram opens a new window">
+ 
+ 
+ 
+ 
+
+ <a href="http://www.narendramodi.in/mann-ki-baat" 
+ target="_blank" 
+ aria-label="Mann Ki Baat opens a new window">
+ 
+ 
+
+ <a href="https://www.mygov.in/" 
+ target="_blank" 
+ aria-label="My Government opens a new window">
+ 
+ 
+
+ 
+ <img src="https://hitwebcounter.com/counter/counter.php?page=7695774&style=0002&nbdigits=5&type=page&initCount=0" 
+ title="Total Website Hits" 
+ style="width:88px; display:inherit;" 
+ alt="Web Hits Counter"/>
+ 
+
+ 
+ 
+ Link Info 
+ 
+ Home 
+ About the fund 
+ Eligibility 
+ Investment Process 
+ Beneficiaries 
+ Apply Online 
+ Gallery 
+ Contact 
+ 
+ 
+
+ 
+ 
+ Contact Us 
+ 
+ 16th Floor, IFCI Tower, 61, Nehru Place, New Delhi – 110019 
+ Phone No:- 011 - 4173 2518/09/67/76/70/81/90/82/07, 011 - 26453359
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ &copy; 2017 IFCI Venture 
+ 
+ 
+ 
+ Newsletter 
+ Disclaimer 
+ Sitemap 
+ RTI 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ /* Touch target size (ensures at least 24x24px clickable area) */
+ a img {
+ min-width: 40px;
+ min-height: 40px;
+ }
+
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+
+ .list-inline li {
+ margin: 5px; /* Adds spacing between icons for easy tapping */
+ }
+ 
+ 
+	
+ 
+ 
+ 
+
+
+ 
+ $(document).ready(function() {
+ $('.js-activated').dropdownHover().dropdown();
+ });
+ 
+ 
+ ##### apply-online
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Apply Online- IFCI VENTURE 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to Main Content 
+
+ 
+ 
+ 
+ 
+ HOME 
+ CONTACT US 
+ BLOGS 
+ FEEDBACK 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ VENTURE CAPITAL FUND FOR SCHEDULED CASTES 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ VCFBC 
+ ASIIM 
+ 
+
+ 
+ 
+ 
+ 
+ function googleTranslateElementInit() {
+ new google.translate.TranslateElement({
+ pageLanguage: 'en',
+ includedLanguages: 'en,hi',
+ layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+ }, 'google_translate_element');
+ }
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ /* Skip link: visible only on focus */
+ .skip-link {
+ position: absolute;
+ top: -40px;
+ left: 0;
+ background: #000;
+ color: #fff;
+ padding: 8px 16px;
+ z-index: 100;
+ text-decoration: none;
+ }
+ .skip-link:focus {
+ top: 0;
+ }
+
+ /* Ensure visible focus indicator for all links */
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+.navbar {
+ border-radius: 0px;
+ background: #2D7B09;
+}
+.navbar-nav > li button {
+	font-size: 13.5px !important;
+	text-transform: unset;
+}
+.gallery h2 {
+	font-size: 21px;
+	text-align: center;
+}
+.gls h1 {
+	font-size: 27px;
+}
+ 
+
+
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home 
+
+ 
+ 
+ 
+ Fund Details 
+ 
+ 
+ About the Fund 
+ Fund Structure 
+ Fund Objectives 
+ Fund Features 
+ About Investment Manager 
+ 
+ 
+
+ Eligibility 
+ Present Status 
+ Investment Process 
+ Beneficiary Companies 
+
+ 
+ 
+ 
+ Apply Online 
+ 
+ 
+ Apply Online 
+ FAQ 
+ 
+ 
+
+ 
+ 
+ 
+ Gallery 
+ 
+ 
+ Gallery 
+ Meets and Conferences 
+ Advertisements Published 
+ List of Advertisements 
+ 
+ 
+
+ 
+ 
+ Grievance 
+ 
+ 
+ Grievance Redressal Form 
+ Grievance Redressal Policy 
+ 
+ 
+ Events & News 
+ Contact Us 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ a:focus, button:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+
+ /* Skip link visible on focus */
+ .skip-link:focus {
+ position: static;
+ width: auto;
+ height: auto;
+ background: #000;
+ color: #fff;
+ padding: 8px 12px;
+ z-index: 999;
+ }
+ 
+ 
+ 
+ 
+ Apply Online 
+ 
+ 
+ For assistance under Venture Capital Fund for Scheduled Castes 
+ <a href="Venture-Capital-Fund-for-Scheduled-Castes.aspx"
+ class="btn btn-primary"
+ aria-label="Apply Online link for assistance under Venture Capital Fund for Scheduled Castes">
+ Apply Online
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ <!--
+ <a href="pdf/Download-Application-Form.pdf"
+ target="_blank"
+ class="btn btn-primary"
+ aria-label="Download Application Form for Venture Capital Fund for Scheduled Castes">
+ Download Application Form
+ 
+ -->
+ 
+
+ 
+ You may send the completed application form at email id:
+ funds@ifciventure.com 
+ 
+ 
+
+ 
+ 
+ Download Brochure of "Venture Capital Fund For Scheduled Castes"
+ 
+ <a href="pdf/Download-in-English.pdf"
+ target="_blank"
+ class="btn btn-success"
+ aria-label="Venture Capital Fund For Scheduled Castes Download in English link">
+ Download in English
+ 
+ <a href="pdf/Download-in-Hindi.pdf"
+ target="_blank"
+ class="btn btn-success"
+ aria-label="Venture Capital Fund For Scheduled Castes Download in Hindi link">
+ Download in Hindi
+ 
+ 
+
+ 
+ <!-- Optional FAQ links kept commented out
+ Frequently Asked Questions (FAQs) under Venture Capital Fund for Scheduled Castes - English
+ <a href="pdf/Frequently-Asked-Questions-VCF-SC.pdf"
+ target="_blank"
+ class="btn btn-success"
+ aria-label="Download Frequently Asked Questions in English for Venture Capital Fund for Scheduled Castes">
+ Download
+ 
+ 
+ Frequently Asked Questions (FAQs) under Venture Capital Fund for Scheduled Castes - Hindi
+ <a href="pdf/Frequently-Asked-Questions-VCF-SC-HINDI.pdf"
+ target="_blank"
+ class="btn btn-success"
+ aria-label="Download Frequently Asked Questions in Hindi for Venture Capital Fund for Scheduled Castes">
+ Download
+ 
+ 
+ -->
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ Social Media 
+ 
+ 
+ <a href="https://www.facebook.com/IFCIVCF/posts/pfbid02gN45btNNVczAeLsfuA7H9fiQRUDcCQvY2hBAngdj9tzJ85DBLUt3yxntV8dZAzbzl" 
+ target="_blank" 
+ aria-label="Facebook opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://twitter.com/ifcivcf/status/1783100235163607045" 
+ target="_blank" 
+ aria-label="Twitter opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.linkedin.com/feed/update/urn:li:activity:7188865826286977024/" 
+ target="_blank" 
+ aria-label="LinkedIn opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.instagram.com/p/C6JJ7_SRqYp/?utm_source=ig_web_copy_link" 
+ target="_blank" 
+ aria-label="Instagram opens a new window">
+ 
+ 
+ 
+ 
+
+ <a href="http://www.narendramodi.in/mann-ki-baat" 
+ target="_blank" 
+ aria-label="Mann Ki Baat opens a new window">
+ 
+ 
+
+ <a href="https://www.mygov.in/" 
+ target="_blank" 
+ aria-label="My Government opens a new window">
+ 
+ 
+
+ 
+ <img src="https://hitwebcounter.com/counter/counter.php?page=7695774&style=0002&nbdigits=5&type=page&initCount=0" 
+ title="Total Website Hits" 
+ style="width:88px; display:inherit;" 
+ alt="Web Hits Counter"/>
+ 
+
+ 
+ 
+ Link Info 
+ 
+ Home 
+ About the fund 
+ Eligibility 
+ Investment Process 
+ Beneficiaries 
+ Apply Online 
+ Gallery 
+ Contact 
+ 
+ 
+
+ 
+ 
+ Contact Us 
+ 
+ 16th Floor, IFCI Tower, 61, Nehru Place, New Delhi – 110019 
+ Phone No:- 011 - 4173 2518/09/67/76/70/81/90/82/07, 011 - 26453359
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ &copy; 2017 IFCI Venture 
+ 
+ 
+ 
+ Newsletter 
+ Disclaimer 
+ Sitemap 
+ RTI 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ /* Touch target size (ensures at least 24x24px clickable area) */
+ a img {
+ min-width: 40px;
+ min-height: 40px;
+ }
+
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+
+ .list-inline li {
+ margin: 5px; /* Adds spacing between icons for easy tapping */
+ }
+ 
+ 
+	
+ 
+ 
+
+
+
+ 
+ $(document).ready(function() {
+ $('.js-activated').dropdownHover().dropdown();
+ });
+ 
+ 
+ ##### investment-process
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ INVESTMENT PROCESS- IFCI VENTURE 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to Main Content 
+
+ 
+ 
+ 
+ 
+ HOME 
+ CONTACT US 
+ BLOGS 
+ FEEDBACK 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ VENTURE CAPITAL FUND FOR SCHEDULED CASTES 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ VCFBC 
+ ASIIM 
+ 
+
+ 
+ 
+ 
+ 
+ function googleTranslateElementInit() {
+ new google.translate.TranslateElement({
+ pageLanguage: 'en',
+ includedLanguages: 'en,hi',
+ layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+ }, 'google_translate_element');
+ }
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ /* Skip link: visible only on focus */
+ .skip-link {
+ position: absolute;
+ top: -40px;
+ left: 0;
+ background: #000;
+ color: #fff;
+ padding: 8px 16px;
+ z-index: 100;
+ text-decoration: none;
+ }
+ .skip-link:focus {
+ top: 0;
+ }
+
+ /* Ensure visible focus indicator for all links */
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+.navbar {
+ border-radius: 0px;
+ background: #2D7B09;
+}
+.navbar-nav > li button {
+	font-size: 13.5px !important;
+	text-transform: unset;
+}
+
+ 
+
+
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home 
+
+ 
+ 
+ 
+ Fund Details 
+ 
+ 
+ About the Fund 
+ Fund Structure 
+ Fund Objectives 
+ Fund Features 
+ About Investment Manager 
+ 
+ 
+
+ Eligibility 
+ Present Status 
+ Investment Process 
+ Beneficiary Companies 
+
+ 
+ 
+ 
+ Apply Online 
+ 
+ 
+ Apply Online 
+ FAQ 
+ 
+ 
+
+ 
+ 
+ 
+ Gallery 
+ 
+ 
+ Gallery 
+ Meets and Conferences 
+ Advertisements Published 
+ List of Advertisements 
+ 
+ 
+
+ 
+ 
+ Grievance 
+ 
+ 
+ Grievance Redressal Form 
+ Grievance Redressal Policy 
+ 
+ 
+ Events & News 
+ Contact Us 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ a:focus, button:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+
+ /* Skip link visible on focus */
+ .skip-link:focus {
+ position: static;
+ width: auto;
+ height: auto;
+ background: #000;
+ color: #fff;
+ padding: 8px 12px;
+ z-index: 999;
+ }
+.status h1 {
+	font-size: 26px;
+}
+.status h2 {
+	font-size: 20px;
+}
+.about_the_fund h1 {
+	text-align: center;
+	font-size: 28px;
+	font-weight: 600;
+}
+ 
+ 
+ 
+ 
+ 	 
+ 		 INVESTMENT PROCESS 
+ 		
+ 	 
+ 	 
+ 
+ 	 
+ 		 
+ 		 
+ 		 
+ 		 
+ Any Proposal under the Scheme shall pass through two Committees and four stages: 
+
+ Screening Committee (Preliminary Stage): The proposals shall be put up before the screening committee for initial analysis to see whether the proposals are meeting the Eligibility Criteria & Preliminary Appraisal Parameters. After the clearance by the screening committee, the proposal shall be taken up for detailed appraisal, negotiations and structuring. 
+ 
+ Investment Committee (Final Stage): 
+
+ The detailed proposal prepared by the AMC shall be considered by the Investment Committee for sanction in case of eligible proposals. 
+ The proposals appraised by the financing Bankers/FIs may also submit their appraised proposal for references to AMC. 
+
+ The quantum of assistance shall be decided by this committee. 
+
+ Legal Documentation Stage: After the sanction by the Investment Committee, Letter of Intent along with the terms and conditions of sanction shall be issued to the investee company. The necessary legal documentations shall be prepared and executed by the AMC. 
+ 
+ Disbursement Stage: After the completion of above process the disbursement shall be made as per the terms and conditions of the sanction. The disbursement to the investee companies would be in tranches.
+  
+ The Screening Committee shall meet on monthly/regular basis to analyse the proposals received. 
+ 
+ 		
+ 		 
+	
+ 	
+ 	 		
+
+ 		
+ 	 
+ 	 
+ 	
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Social Media 
+ 
+ 
+ <a href="https://www.facebook.com/IFCIVCF/posts/pfbid02gN45btNNVczAeLsfuA7H9fiQRUDcCQvY2hBAngdj9tzJ85DBLUt3yxntV8dZAzbzl" 
+ target="_blank" 
+ aria-label="Facebook opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://twitter.com/ifcivcf/status/1783100235163607045" 
+ target="_blank" 
+ aria-label="Twitter opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.linkedin.com/feed/update/urn:li:activity:7188865826286977024/" 
+ target="_blank" 
+ aria-label="LinkedIn opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.instagram.com/p/C6JJ7_SRqYp/?utm_source=ig_web_copy_link" 
+ target="_blank" 
+ aria-label="Instagram opens a new window">
+ 
+ 
+ 
+ 
+
+ <a href="http://www.narendramodi.in/mann-ki-baat" 
+ target="_blank" 
+ aria-label="Mann Ki Baat opens a new window">
+ 
+ 
+
+ <a href="https://www.mygov.in/" 
+ target="_blank" 
+ aria-label="My Government opens a new window">
+ 
+ 
+
+ 
+ <img src="https://hitwebcounter.com/counter/counter.php?page=7695774&style=0002&nbdigits=5&type=page&initCount=0" 
+ title="Total Website Hits" 
+ style="width:88px; display:inherit;" 
+ alt="Web Hits Counter"/>
+ 
+
+ 
+ 
+ Link Info 
+ 
+ Home 
+ About the fund 
+ Eligibility 
+ Investment Process 
+ Beneficiaries 
+ Apply Online 
+ Gallery 
+ Contact 
+ 
+ 
+
+ 
+ 
+ Contact Us 
+ 
+ 16th Floor, IFCI Tower, 61, Nehru Place, New Delhi – 110019 
+ Phone No:- 011 - 4173 2518/09/67/76/70/81/90/82/07, 011 - 26453359
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ &copy; 2017 IFCI Venture 
+ 
+ 
+ 
+ Newsletter 
+ Disclaimer 
+ Sitemap 
+ RTI 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ /* Touch target size (ensures at least 24x24px clickable area) */
+ a img {
+ min-width: 40px;
+ min-height: 40px;
+ }
+
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+
+ .list-inline li {
+ margin: 5px; /* Adds spacing between icons for easy tapping */
+ }
+ 
+ 
+ 
+
+
+ 
+ $(document).ready(function() {
+ $('.js-activated').dropdownHover().dropdown();
+ });
+ 
+ 
+ ##### about-the-fund
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ About the Fund | VENTURE CAPITAL FUND FOR SCHEDULED CASTES 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to Main Content 
+
+ 
+ 
+ 
+ 
+ HOME 
+ CONTACT US 
+ BLOGS 
+ FEEDBACK 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ VENTURE CAPITAL FUND FOR SCHEDULED CASTES 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ VCFBC 
+ ASIIM 
+ 
+
+ 
+ 
+ 
+ 
+ function googleTranslateElementInit() {
+ new google.translate.TranslateElement({
+ pageLanguage: 'en',
+ includedLanguages: 'en,hi',
+ layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+ }, 'google_translate_element');
+ }
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ /* Skip link: visible only on focus */
+ .skip-link {
+ position: absolute;
+ top: -40px;
+ left: 0;
+ background: #000;
+ color: #fff;
+ padding: 8px 16px;
+ z-index: 100;
+ text-decoration: none;
+ }
+ .skip-link:focus {
+ top: 0;
+ }
+
+ /* Ensure visible focus indicator for all links */
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+.navbar {
+ border-radius: 0px;
+ background: #2D7B09;
+}
+.navbar-nav > li button {
+	font-size: 13.5px !important;
+	text-transform: unset;
+}
+.gallery h2 {
+	font-size: 21px;
+	text-align: center;
+}
+.gls h1 {
+	font-size: 27px;
+}
+ 
+
+
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home 
+
+ 
+ 
+ 
+ Fund Details 
+ 
+ 
+ About the Fund 
+ Fund Structure 
+ Fund Objectives 
+ Fund Features 
+ About Investment Manager 
+ 
+ 
+
+ Eligibility 
+ Present Status 
+ Investment Process 
+ Beneficiary Companies 
+
+ 
+ 
+ 
+ Apply Online 
+ 
+ 
+ Apply Online 
+ FAQ 
+ 
+ 
+
+ 
+ 
+ 
+ Gallery 
+ 
+ 
+ Gallery 
+ Meets and Conferences 
+ Advertisements Published 
+ List of Advertisements 
+ 
+ 
+
+ 
+ 
+ Grievance 
+ 
+ 
+ Grievance Redressal Form 
+ Grievance Redressal Policy 
+ 
+ 
+ Events & News 
+ Contact Us 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ a:focus, button:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+
+ /* Skip link visible on focus */
+ .skip-link:focus {
+ position: static;
+ width: auto;
+ height: auto;
+ background: #000;
+ color: #fff;
+ padding: 8px 12px;
+ z-index: 999;
+ }
+ 
+
+ 
+ 
+ 
+ 
+ 
+ About the Fund 
+ 
+
+ 
+ 
+ 
+ 
+ <img src="img/about_the_fund1.png" width="100%" height="auto"
+ alt="Illustration representing the Venture Capital Fund for Scheduled Castes">
+ 
+
+ 
+ 
+ A first-of-its-kind Venture Capital Fund launched by the Ministry of Social Justice and Empowerment,
+ Government of India, to promote entrepreneurship among Scheduled Castes by providing concessional finance to them.
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Download Brochure of “Venture Capital Fund For Scheduled Castes” 
+ 
+
+ 
+ 
+ <a href="/VCF-SC Brochure.pdf"
+ target="_blank"
+ class="btn btn-success"
+ style="background-color:#2E7D32; color:#ffffff;"
+ aria-label="Download in English External website that opens in a new tab">
+ Download in English
+ 
+
+ <a href="pdf/Download-in-Hindi.pdf"
+ target="_blank"
+ class="btn btn-success"
+ style="background-color:#2E7D32; color:#ffffff; margin-left:10px;"
+ aria-label="Download in Hindi External website that opens in a new tab">
+ Download in Hindi
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Social Media 
+ 
+ 
+ <a href="https://www.facebook.com/IFCIVCF/posts/pfbid02gN45btNNVczAeLsfuA7H9fiQRUDcCQvY2hBAngdj9tzJ85DBLUt3yxntV8dZAzbzl" 
+ target="_blank" 
+ aria-label="Facebook opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://twitter.com/ifcivcf/status/1783100235163607045" 
+ target="_blank" 
+ aria-label="Twitter opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.linkedin.com/feed/update/urn:li:activity:7188865826286977024/" 
+ target="_blank" 
+ aria-label="LinkedIn opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.instagram.com/p/C6JJ7_SRqYp/?utm_source=ig_web_copy_link" 
+ target="_blank" 
+ aria-label="Instagram opens a new window">
+ 
+ 
+ 
+ 
+
+ <a href="http://www.narendramodi.in/mann-ki-baat" 
+ target="_blank" 
+ aria-label="Mann Ki Baat opens a new window">
+ 
+ 
+
+ <a href="https://www.mygov.in/" 
+ target="_blank" 
+ aria-label="My Government opens a new window">
+ 
+ 
+
+ 
+ <img src="https://hitwebcounter.com/counter/counter.php?page=7695774&style=0002&nbdigits=5&type=page&initCount=0" 
+ title="Total Website Hits" 
+ style="width:88px; display:inherit;" 
+ alt="Web Hits Counter"/>
+ 
+
+ 
+ 
+ Link Info 
+ 
+ Home 
+ About the fund 
+ Eligibility 
+ Investment Process 
+ Beneficiaries 
+ Apply Online 
+ Gallery 
+ Contact 
+ 
+ 
+
+ 
+ 
+ Contact Us 
+ 
+ 16th Floor, IFCI Tower, 61, Nehru Place, New Delhi – 110019 
+ Phone No:- 011 - 4173 2518/09/67/76/70/81/90/82/07, 011 - 26453359
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ &copy; 2017 IFCI Venture 
+ 
+ 
+ 
+ Newsletter 
+ Disclaimer 
+ Sitemap 
+ RTI 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ /* Touch target size (ensures at least 24x24px clickable area) */
+ a img {
+ min-width: 40px;
+ min-height: 40px;
+ }
+
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+
+ .list-inline li {
+ margin: 5px; /* Adds spacing between icons for easy tapping */
+ }
+
+ 
+	
+ 
+ 
+ 
+
+
+ 
+ $(document).ready(function() {
+ $('.js-activated').dropdownHover().dropdown();
+ });
+ 
+ 
+ 

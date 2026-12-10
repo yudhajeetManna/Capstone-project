@@ -1,0 +1,208 @@
+=============== PAGE 03
+Table of Contents
+
+Chapter I - Banking Sector ....
+
+Covers Public Sector Banks (PSBs), Private Banks, Regional Rural
+Banks (RRBs), Cooperative Banks, and Digital Payments.
+Includes indicators such as deposit mobilization, credit growth,
+NPAs, profitability, capital adequacy, and financial inclusion
+through ATMsand rural outreach.
+
+Chapter II - Insurance Sector
+
+Provides insights into the life and non-life segments, penetration
+and density levels, performance of Public Sector Insurance
+Companies (PSICs), and their role in risk mitigation and long-
+term savings mobilization.
+
+Chapter [1] -Fimancial Inclusion — ssscccesssssssessvesevessneennesnneeneesnees
+
+Focuses on flagship schemes including Pradhan Mantri Mudra
+Yojana (PMMY), Stand-Up India, Pradhan Mantri Jan Dhan
+Yojana (PMJDY), PMSBY, PMJJBY, and PM SVANidhi. It
+highlights progress in account ownership, credit access and
+insurance penetration.
+
+Chapter IV - Development Financial Institutions (DFIs)
+
+28-40
+
+Profiles institutions such as NaBFID, EXIM Bank, IFCL, IFCI,
+NHB, SIDBI, and NABARD. Presents their financial
+performance, role in infrastructure and MSME financing, and
+contribution to long-term development.
+
+Chapter V - Pension Sector30
+
+PFRDA, NPS, NPS-Vatsalya, Atal Pension Yojana and Unified
+Pension Scheme.
+
+Abbreviations ‘
+
+=============== PAGE 26
+Pradhan Mantri Mudra Yojana (PMMY)
+
+Launched in April 2015 to facilitate easy access to collateral-free credit for
+Micro and Small Enterprises engaged in non-farm income-generating
+activities. Loans under the scheme are extended through banks, NBFCs, and
+microfinance institutions across three categories—Shishu (up to 50,000),
+Kishore (250,001 to %5 lakh), and Tarun (%5 lakh to %10 lakh) — with the recent
+introduction of Tarun Plus (upto % 20 Lakh), The scheme has significantly
+contributed to promoting self-employment, fostering first-time
+entrepreneurship, and supporting women-led enterprises. Salient data in
+respect of the scheme are as follows:
+
+bes Description 2020- | ao21.22 | 2022-23 | 2023-24 | 702+ aes
+A | Mudra Sanctioned Accounts (in crore) | 29.55 | 34,93 41.16 ATB4 53.31 53.85
+B | Sanctioned Amount (in € Lakh crore) | 15.52 18.91 23.48 28.89 34.42 35.13
+C | Sanction for Women (in? Lakh crore) 6.75 841 10.58 12.84 14.92 15.13
+Sanction for New Entrepreneurs
+D 5.2 5.93 7.26 8.88 10.54 10.80
+(in = Lakh crore)
+Credit Guarantee from CGFMU
+E (in & Lakh crore) 121 154 2415 3.18 448 491
+The above figures are cumulative,
+F PMMY - Number of Loans breakup (%)
+Shishu 87% 86% 83% 80% 11% 1%
+Kishore u% 12% 15% 18% 21% 21%
+Tarun 2% 2% 2% 2% 2% 2%
+‘Tarun Plus NA 0.01% | 0.01%
+G PMMY - Amount Sanctioned breakup (%)
+Shishu B% 42% 40% 38% 35% 4%
+Kishore 33% 35% 36% 38% 41% MA
+Tarun 24% 23% 24% 24% 24% 25%
+‘Tarun Plus NA 0.12% | 0.14%
+
+Source: Mudra Portal & NCGTC Lid
+
+=============== PAGE 27
+Mudra Sanctioned Accounts (in % crores)
+
+=============== PAGE 28
+Stand-up India
+
+Facilitates bank loans between %10 Lakh and 21 Crore to at least one
+Schedule Caste (SC) or Schedule Tribe (ST) borrower and at least one-
+woman borrower per bank branch for setting up a greenfield enterprise.
+The enterprise may be in manufacturing, services or the trading sector. In
+case of non-individual enterprises at least 51% of the shareholding and
+controlling stake should be held by either an SC/ST or woman
+entrepreneur, The scheme was operational till 31.03.2025. Salient data in
+respect of the scheme are as follows:
+
+2 Description 2020-21 2021-22 2022-23 2023-24 2024-25
+A| Number of Accounts 1,27,403 | 1,46,770 1,85,748 2,28,127 2,75,291
+Sanction since inception
+B tates) 28,811.38 | 33,198.14 | 41,868.03 | 51,571.62 | 62,791.93
+No. of Accounts for
+5.
+c SESS 103510 118051 148482 177374 205399
+Sanctioned amount for
+D Women 23,865.10 | 27,196.97 | 33,954.60 | 40,771.74 48,010.73
+(in % crore)
+No. of Accounts of
+E SC/ST 23893 28719 37266 50753 69892
+Sanctioned amount for
+x SC/ST 4946.28 6001.18 7913.43 10799.88 14781.20
+(in % crore)
+Increase over previous
+G year (%) No. of A/Cs 13.72% 15.20% 26.55% 22.81% 20.67%
+Source: SIDBI
+
+*Except figures at Sl. No. 'G', all above figures are cumulative:
+
+=============== PAGE 29
+Stand Up India (SUP!) - Sanctioned amount (in Rs. crore)
+70,000.00 62,791.93
+60,000.00 51,571.62
+48,010.73
+$ 50,00000 41,868.03 771.74
+5
+33,198.14
+% anp0000 ~ apenas 33,954.60
+27,196.97
+
+30,000.00 23,865.10
+
+20,000.00
+
+10,000.00
+
+0.00
+2020-21 2021-22 2022-23 2023-24 202425
+Sanction since inception ‘jm Sanction for Women
+
+=============== PAGE 50
+List of Abbreviation used in the book
+
+Abbreviation Description
+
+AICL Agriculture Insurance Company of India Ltd.
+APY Atal Pension Yojana
+
+AUM Assets Under Management
+
+BC Business Correspondent
+
+CASA Current Account and Saving Account
+
+CGFMU Credit Guarantee Fund for Micro Units
+
+CRAR Capital to Risk (Weighted) Assets Ratio
+
+DCCB District Central Cooperative Banks
+
+EXIM Export-Import Bank of India
+
+GIc General Insurance Corporation of India
+
+IFCI Industrial Finance Corporation of India
+
+ECL, India Infrastructure Finance Company Limited
+IPPB India Post Payments Bank
+
+Kec Kisan Credit Card
+
+Lic Life Insurance Corporation of India
+
+MSME Micro, Small and Medium Enterprises
+NABARD National Bank for Agriculture and Rural Development
+NaBFID National Bank for Financing Infrastructure and Development
+NCGTC National Credit Guarantee Trustee Company
+NHB National Housing Bank
+
+NIACL The New India Assurance Co, Ltd.
+
+NICL. National Insurance Co. Ltd.
+
+NIM Net Interest Margin
+
+NPA Non Performing Asset
+
+NPS National Pension System
+
+OICL The Oriental Insurance Co. Ltd.
+
+PFRDA Pension Fund Regulatory and Development Authority
+PM SVANidhi PM Street Vendor's AtmaNirbhar Nidhi
+PMJDY Pradhan Mantri Jan Dhan Yojana
+
+PMJJBY Pradhan Mantri Jeevan Jyoti Bhima Yojana
+PMMY Pradhan Mantri Mudra Yojana
+
+PMSBY Pradhan Mantri Suraksha Bhima Yojana
+
+PSB Public Sector Bank
+
+PVB Private Bank
+
+RRB Regional Rural Bank
+
+ScB State Cooperative Banks
+
+SIDBI ‘Small Industries Development Bank of India
+SuPI Stand-up India
+
+UNCL United India Insurance Co. Ltd.
+

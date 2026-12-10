@@ -1,0 +1,123 @@
+{
+  "generated_on": "2026-12-10",
+  "raw_files": [
+    {
+      "file": "batch_a_msme_credit.json",
+      "records": 10,
+      "collected_on": "2026-12-10"
+    },
+    {
+      "file": "batch_b_startup_innovation.json",
+      "records": 10,
+      "collected_on": "2026-12-10"
+    },
+    {
+      "file": "batch_c_agri_social.json",
+      "records": 10,
+      "collected_on": "2026-12-10"
+    }
+  ],
+  "raw_records": 30,
+  "processed_records": 30,
+  "dropped": [],
+  "needs_manual_review": [],
+  "status_counts": {
+    "active": 19,
+    "unclear": 8,
+    "closed": 3
+  },
+  "category_counts": {
+    "grant": 6,
+    "interest_subvention": 2,
+    "training": 2,
+    "credit_guarantee": 3,
+    "subsidy": 6,
+    "tax_benefit": 1,
+    "equity": 2,
+    "credit": 6,
+    "market_access": 1,
+    "certification": 1
+  },
+  "ministry_counts": {
+    "NITI Aayog - Atal Innovation Mission (AIM)": 1,
+    "Ministry of Agriculture & Farmers Welfare (Department of Agriculture & Farmers Welfare)": 1,
+    "Ministry of Micro, Small and Medium Enterprises (ARI Division)": 2,
+    "Ministry of Social Justice & Empowerment": 4,
+    "Ministry of Commerce and Industry - Department for Promotion of Industry and Internal Trade (DPIIT)": 3,
+    "Ministry of Micro, Small and Medium Enterprises": 8,
+    "Ministry of Housing and Urban Affairs": 2,
+    "Ministry of Commerce and Industry - Department for Promotion of Industry and Internal Trade (DPIIT); tax exemption administered with the Inter-Ministerial Board of Certification and the Income-tax Department": 1,
+    "Ministry of Micro, Small and Medium Enterprises - Office of the Development Commissioner (MSME)": 2,
+    "Ministry of Fisheries, Animal Husbandry & Dairying (Department of Animal Husbandry & Dairying)": 1,
+    "Ministry of Micro, Small and Medium Enterprises (nodal), jointly with Ministry of Skill Development and Entrepreneurship and Department of Financial Services, Ministry of Finance": 1,
+    "Ministry of Food Processing Industries": 2,
+    "Ministry of Finance (Department of Financial Services)": 2
+  },
+  "sector_coverage": {
+    "all": 15,
+    "agriculture": 5,
+    "food_processing": 7,
+    "manufacturing": 10,
+    "handicrafts": 4,
+    "services": 8,
+    "other": 5,
+    "retail": 4,
+    "tourism": 1
+  },
+  "null_field_counts": {
+    "max_age": 30,
+    "max_annual_family_income_inr": 28,
+    "social_category_conditions": 24,
+    "gender_conditions": 30,
+    "state_restrictions": 30,
+    "urban_rural_restriction": 29,
+    "requires_dpiit_recognition": 21,
+    "max_years_since_incorporation": 26,
+    "max_annual_turnover_inr": 26,
+    "max_loan_amount_inr": 19,
+    "required_documents": 14,
+    "min_age": 23,
+    "income_conditions": 25,
+    "requires_udyam_registration": 22,
+    "registration_requirements": 4,
+    "max_project_cost_inr": 25,
+    "special_category_benefits": 9,
+    "unverified_fields": 5,
+    "application_url": 1,
+    "subsidy_percent_text": 5,
+    "enterprise_size_conditions": 6
+  },
+  "official_sources": [
+    "https://agriinfra.dac.gov.in/",
+    "https://aim.gov.in/atal-incubation-centres.php",
+    "https://aspire.msme.gov.in/",
+    "https://dcmsme.gov.in/CLCS_TUS_Scheme/CLCS/Scheme_Guidelines.aspx",
+    "https://dcmsme.gov.in/CLCS_TUS_Scheme/ESDP/Scheme_Guidelines.aspx",
+    "https://dcmsme.gov.in/CLCS_TUS_Scheme/PMS/Scheme_Guidelines.aspx",
+    "https://innovative.msme.gov.in/Documents/FinalGuidelines_MSME_Innovative.pdf",
+    "https://nbcfdc.gov.in/nbcfdc/web/en/individual-loan-scheme",
+    "https://nlm.udyamimitra.in/Home/SchemePage",
+    "https://nsfdc.nic.in/scheme",
+    "https://nulm.gov.in/PDF/NULM_Mission/SEP_Guidelines.pdf",
+    "https://pmegp.msme.gov.in/",
+    "https://pmsvanidhi.mohua.gov.in/Default/ViewFile/?id=Scheme+Guidelines.pdf&path=MiscFiles",
+    "https://pmvishwakarma.gov.in/Home/FAQ",
+    "https://ramp.msme.gov.in/ramp/about-us/about-ramp",
+    "https://sfurti.msme.gov.in/",
+    "https://www.cgtmse.in/Default/ViewFile/?id=1743176302611_CGTMSE%20-%20Scheme%20Document%20CGS%20I_updated%20as%20on%20Apr%201%202025.pdf&path=Page",
+    "https://www.mofpi.gov.in/schemes/creation-expansion-of-food-processing-preservation-capacities-unit-scheme",
+    "https://www.mofpi.gov.in/schemes/pmfme",
+    "https://www.mudra.org.in/Offerings",
+    "https://www.myscheme.gov.in/schemes/cegssc",
+    "https://www.myscheme.gov.in/schemes/cuy",
+    "https://www.scsthub.in/content/special-credit-linked-capital-subsidy-scheme",
+    "https://www.standupmitra.in/Home/SUISchemes",
+    "https://www.startupindia.gov.in/content/dam/invest-india/Templates/public/Guidelines%20for%20Startup%20India%20Seed%20Fund%20Scheme.pdf",
+    "https://www.startupindia.gov.in/content/dam/startupindia/Startup-India-Fund-of-Funds-2.0-Scheme.pdf",
+    "https://www.startupindia.gov.in/content/sih/en/credit-guarantee-scheme-for-startups.html",
+    "https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html",
+    "https://www.vcfsc.in/default.html",
+    "https://zed.msme.gov.in/eligibility"
+  ],
+  "note": "All records were checked against the listed official sources on the last_verified_date. Fields that the official source does not specify are null and are shown to users as 'not specified'."
+}

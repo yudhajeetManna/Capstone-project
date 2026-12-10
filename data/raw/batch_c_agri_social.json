@@ -1,0 +1,733 @@
+{
+  "batch": "C",
+  "collected_on": "2026-12-10",
+  "collector_note": "Batch C (agriculture/social-sector) collected 2026-12-10 from official Government of India sources fetched with curl (text saved under data/raw/sources/). myscheme.gov.in pages could only be read via a rendered browser fetch (direct curl returns an SPA shell, WebFetch returns HTTP 403); their text was saved manually. Blocked/unreachable official hosts on this date: coirboard.gov.in / coirboard.nic.in (connection timeout), socialjustice.gov.in (HTTP 503), ifcicegssc.in (unreachable), ifciltd.com scheme page (HTTP 401), dahd.gov.in extension-order PDFs (HTTP 404). Several scanned PDFs (CEFPPC guidelines/EoI, SCLCSS SOP, NULM SEP 2020 amendment) had no text layer; the CEFPPC guidelines were OCR'd with tesseract. Status fields are 'unclear' wherever the scheme period in the official guidelines ended on 31.03.2026 and no official continuation order could be found; VCF-SC is 'closed' per its own website. No values were inferred from third-party sites.",
+  "schemes": [
+    {
+      "scheme_id": "aif",
+      "scheme_name": "Agriculture Infrastructure Fund (Central Sector Scheme of Financing Facility under Agriculture Infrastructure Fund)",
+      "short_name": "AIF",
+      "description": "AIF is a medium-to-long-term debt financing facility of Rs 1 lakh crore for investment in viable post-harvest management infrastructure and community farming assets. Loans sanctioned by participating banks/FIs carry a 3% per annum interest subvention on loans up to Rs 2 crore per project (for up to 7 years) and CGTMSE credit-guarantee coverage for loans up to Rs 2 crore with the guarantee fee paid by Government. The scheme is operational from 2020-21 to 2032-33; the guidelines on the portal state loan disbursement was to be completed by the end of FY 2025-26.",
+      "ministry": "Ministry of Agriculture & Farmers Welfare (Department of Agriculture & Farmers Welfare)",
+      "implementing_agency": "DA&FW through participating lending institutions (scheduled commercial/cooperative banks, RRBs, SFBs, NBFCs, NCDC) with NABARD; PMU: Farmers Welfare Programme Implementation Society",
+      "scheme_category": "interest_subvention",
+      "target_beneficiaries": "Farmers, Agri-entrepreneurs, Start-ups, PACS, Marketing Cooperative Societies, Multipurpose Cooperative Societies, FPOs and their federations, SHGs and their federations, JLGs, APMCs, State Agencies, National/State Federations of Cooperatives, Central/State/Local-body sponsored PPP projects",
+      "eligible_sectors": [
+        "agriculture",
+        "food_processing"
+      ],
+      "eligible_business_stages": [
+        "idea",
+        "pre_startup",
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "urban_rural_restriction": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": "Register as beneficiary on agriinfra.dac.gov.in (Aadhaar e-KYC). Document checklist asks for proof of constitution: Articles of Association (company), Certificate of Registration (partnership), DIC registration / Udyog Aadhaar copy (MSMEs), GST certificate if applicable.",
+      "enterprise_size_conditions": null,
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": null,
+      "subsidy_percent_text": "3% p.a. interest subvention on loan amount up to Rs 2 crore per project (max 7 years); interest subvention limited to Rs 2 crore for larger loans. CGTMSE credit guarantee fee paid by Government for loans up to Rs 2 crore. No capital or margin subsidy under AIF.",
+      "funding_details": "Bank/FI term loan for eligible infrastructure (working capital not eligible). Minimum 10% promoter contribution of fixed project cost; capital subsidies from converged schemes (MIDH, PMFME, SMAM, PMEGP, PM-KUSUM etc.) count as promoter contribution. Repayment up to 7 years including moratorium of 6 months to 2 years. Private entities (farmer, agri-entrepreneur, start-up) may take up to 25 projects in different LGD locations, each eligible for loan benefit up to Rs 2 crore; no project limit for state agencies, cooperatives, FPOs, SHGs and their federations. Lending rate capped via MoU between DA&FW/NABARD and lenders.",
+      "loan_or_subsidy_type": "Interest subvention plus credit guarantee on bank term loan",
+      "application_procedure": "Register as a beneficiary on the AIF portal (agriinfra.dac.gov.in) with Aadhaar e-KYC, prepare a DPR (model DPRs available), choose a participating lending institution and submit the loan application online; the bank appraises and sanctions as per its own policy, then claims interest subvention and CGTMSE fee from the Ministry, which is credited to the borrower's loan account.",
+      "application_url": "https://agriinfra.dac.gov.in/Home/Registration",
+      "official_source_url": "https://agriinfra.dac.gov.in/",
+      "additional_source_urls": [
+        "https://agriinfra.dac.gov.in/Content/DocAttachment/FINALSchemeGuidelinesAIF.pdf",
+        "https://agriinfra.dac.gov.in/Home/WhoCanApply",
+        "https://agriinfra.dac.gov.in/Home/EligibleProjects",
+        "https://agriinfra.dac.gov.in/Home/FAQs",
+        "https://agriinfra.dac.gov.in/Home/CheckList"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "unclear",
+      "eligibility_conditions": [
+        "Applicant must be one of the eligible entity types: farmer, agri-entrepreneur, start-up, FPO/federation of FPOs, SHG/federation of SHGs, JLG, PACS, marketing/multipurpose cooperative society, national/state federation of cooperatives, APMC, state agency, or Central/State/local-body sponsored PPP project",
+        "Project must be an eligible post-harvest management project (cold stores/cold chain, warehouses, silos, packaging, assaying, sorting/grading, farm-waste management, primary processing, integrated primary+secondary processing) or viable farming asset (organic inputs, bio-stimulants, smart/precision agriculture, seed processing, spirulina, sericulture, honey processing, plant quarantine, supply-chain infrastructure for crop clusters)",
+        "Standalone secondary processing infrastructure is not eligible",
+        "Working capital loans are not eligible",
+        "Minimum promoter contribution of 10% of fixed project cost",
+        "Interest subvention benefit applies to loan up to Rs 2 crore per project per location (distinct LGD code); private entities limited to 25 such projects",
+        "Lending institution decides borrower selection as per its own credit policy and project viability",
+        "PSUs not directly eligible (only PPP projects sponsored by them)"
+      ],
+      "required_documents": [
+        "Bank loan application form / customer request letter for AIF loan",
+        "Identity proof (Voter ID/PAN/Aadhaar/Driving licence)",
+        "Residence address proof",
+        "Business/registered office address proof (electricity bill, property tax receipt, certificate of incorporation/registration)",
+        "Proof of registration (AoA for company; Registrar of Firms certificate for partnership; DIC registration/Udyog Aadhaar for MSMEs)",
+        "GST certificate if applicable",
+        "Land ownership / lease records",
+        "ROC search report (company)",
+        "KYC documents of promoter/firm/company",
+        "Bank statement for last one year (if available)",
+        "Repayment track record of existing loans",
+        "Net worth statement of promoter",
+        "Detailed Project Report (DPR)"
+      ],
+      "special_category_benefits": null,
+      "verification_notes": "All fields taken from the official AIF portal (agriinfra.dac.gov.in, 'Last updated 24 Oct 2026') and its scheme guidelines PDF. Status marked 'unclear': the guidelines state loan disbursement under the facility 'will complete in six years, i.e. by the end of Financial Year 2025-26', which has passed; the portal remains live and still offers beneficiary registration, and news reports claim an extension to 31 March 2027, but no official (PIB/DA&FW) document confirming the extension was found. No age, income, caste, gender or Udyam conditions are stated in the guidelines.",
+      "unverified_fields": [
+        "scheme_status",
+        "requires_udyam_registration"
+      ]
+    },
+    {
+      "scheme_id": "pmksy_cefppc",
+      "scheme_name": "Pradhan Mantri Kisan SAMPADA Yojana - Scheme for Creation/Expansion of Food Processing & Preservation Capacities (Unit Scheme)",
+      "short_name": "PMKSY-CEFPPC",
+      "description": "CEFPPC is a component scheme of PMKSY (MoFPI) that gives grants-in-aid for setting up new food processing/preservation units and for modernisation/expansion of existing units, to raise processing levels and reduce wastage. Grant is 35% of eligible project cost (plant & machinery and technical civil work) in general areas and 50% in North-East/Himalayan/ITDP/Island 'difficult areas' and for SC/ST, FPO and SHG projects, capped at Rs 5 crore per project. Proposals are invited only through periodic Expressions of Interest on the SAMPADA portal.",
+      "ministry": "Ministry of Food Processing Industries",
+      "implementing_agency": "Ministry of Food Processing Industries (CEFPPC Division) via SAMPADA portal; Programme Management Agency; term loan from Scheduled Commercial Bank/NABARD/SIDBI/NEDFi",
+      "scheme_category": "grant",
+      "target_beneficiaries": "Any individual, Central & State PSU, Joint Venture, NGO, Cooperative, SHG, FPO/FPC, public & private companies, LLP, partnership firm, proprietorship firm engaged in or planning creation/expansion of food processing and preservation capacities",
+      "eligible_sectors": [
+        "food_processing"
+      ],
+      "eligible_business_stages": [
+        "pre_startup",
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "urban_rural_restriction": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": "Documents to upload include certificate of incorporation/registration, MoA/AoA or bye-laws/partnership deed, PAN, TAN, SC/ST caste certificate (if applicable) and IEM registration / Entrepreneur's Memorandum / Udyog Aadhaar registration.",
+      "enterprise_size_conditions": "Minimum eligible project cost Rs 3 crore in General Areas and Rs 1 crore for proposals from Difficult Areas and SC/ST proposals. Combined net worth of applicant at least 1.5 times the grant sought (at least equal to grant sought for Difficult Areas, SC/ST, FPOs, SHGs; no net worth criterion for Central/State Government entities).",
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": null,
+      "subsidy_percent_text": "Grants-in-aid @35% of eligible project cost (General Areas) and @50% (Difficult Areas: NE States incl. Sikkim, Uttarakhand, Himachal Pradesh, J&K, Ladakh, State-notified ITDP areas, Islands; and SC/ST, FPO, SHG projects), maximum Rs 5 crore per project. Eligible components: plant & machinery and technical civil works; utilities capped at 25% of total project cost.",
+      "funding_details": "Grant released in two equal instalments of 50% (first after 50% utilisation of term loan and promoter contribution; second on commencement of commercial production after 100% utilisation). Mandatory bank term loan of at least 20% of total project cost (10% for Difficult Areas/SC/ST/FPO/SHG) and promoter equity of at least 20% (10% for the same categories). Non-refundable application fee Rs 20,000 (Rs 15,000 for SC/ST); performance security bank guarantee of 5% of grant.",
+      "loan_or_subsidy_type": "Capital grant-in-aid (credit-linked; bank term loan mandatory)",
+      "application_procedure": "Apply only online on the SAMPADA portal (sampada-mofpi.gov.in) in response to an Expression of Interest issued by MoFPI (term-loan sanction letter must be dated after the EoI). Upload DPR, CA net-worth certificate, final term-loan sanction letter and detailed bank appraisal note, constitution documents, land documents etc. Proposals are screened for eligibility, scored by a Technical Committee (minimum 50% marks; 45% for SC/ST etc.) and approved by the Project Approval Committee; approval letter followed by performance security.",
+      "application_url": "https://sampada-mofpi.gov.in/",
+      "official_source_url": "https://www.mofpi.gov.in/schemes/creation-expansion-of-food-processing-preservation-capacities-unit-scheme",
+      "additional_source_urls": [
+        "https://www.mofpi.gov.in/schemes/pmksy",
+        "https://www.mofpi.gov.in/storage/schemes/docs/227f3a7b977c19235670555ee68fe7b1.pdf",
+        "https://www.mofpi.gov.in/storage/schemes/docs/65e986761c5f2036927289e6f7e12f12.pdf"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "unclear",
+      "eligibility_conditions": [
+        "Project must be in an eligible segment: fruits & vegetables, milk, meat/poultry/fish, ready-to-eat/ready-to-cook/bakery/snacks/nutritional foods, grains/pulses/oilseed milling with modern technology, other agri-horti products including spices and condiments",
+        "Farming activities (dairy farming, poultry farming, mushroom farming, hatcheries etc.) are not eligible",
+        "Combined net worth of applicant at least 1.5 times grant sought (1x for Difficult Areas, SC/ST, FPOs, SHGs); for SC/ST proposals the SC/ST members' net worth must be at least 10% of combined net worth",
+        "Final term loan sanction letter from a Scheduled Commercial Bank/NABARD/SIDBI/NEDFi dated after the EoI, plus a detailed bank appraisal note",
+        "Term loan of at least 20% of total project cost (10% for Difficult Areas/SC/ST/FPO/SHG)",
+        "Equity infusion of at least 20% of total project cost (10% for Difficult Areas/SC/ST/FPO/SHG); land value and unsecured loans not counted",
+        "Minimum eligible project cost Rs 3 crore (General Areas) or Rs 1 crore (Difficult Areas and SC/ST)",
+        "Only one application per entity per EoI (except approved MFP/APC promoters setting up units inside their parks)",
+        "Entities that availed PMKSY assistance earlier are eligible only two years after commercial operation of the previous project; maximum two projects per entity/promoter in 10 years under PMKSY",
+        "SC/ST category treated only if SC/ST promoters hold at least 51% stake; stake must not fall below 51% during implementation",
+        "Land must be owned or on registered lease of at least 15 years in the applicant's name"
+      ],
+      "required_documents": [
+        "Online application on SAMPADA portal",
+        "Detailed Project Report",
+        "CA/Statutory Auditor net-worth certificate (Appendix-I)",
+        "Final term loan sanction letter (SCB/NABARD/SIDBI/NEDFi)",
+        "Detailed bank Appraisal Note specific to the scheme",
+        "Certificate of incorporation/registration, MoA & AoA / bye-laws / partnership deed, PAN, TAN, SC/ST caste certificate (if applicable)",
+        "IEM registration / Entrepreneur's Memorandum / Udyog Aadhaar registration",
+        "Bio-data/experience of entity and promoters",
+        "Annual reports, audited financial statements and ITRs for last two years (if applicable)",
+        "Land ownership / registered lease deed (min 15 years) documents",
+        "Application fee DD Rs 20,000 (Rs 15,000 for SC/ST)"
+      ],
+      "special_category_benefits": "50% grant (instead of 35%) for SC/ST, FPO and SHG projects and for projects in Difficult Areas; lower minimum project cost (Rs 1 crore), lower term-loan and equity thresholds (10%), relaxed net worth norm, lower application fee (Rs 15,000) and lower qualifying marks (45%) for SC/ST.",
+      "verification_notes": "Pattern of assistance, eligible entities and components verified from the official CEFPPC page on mofpi.gov.in (content last updated 30.11.2026) and from the OCR'd text of the Operational Guidelines dated 22.01.2025 downloaded from mofpi.gov.in (scanned PDF; OCR via tesseract, minor character errors possible). Application window: the official page lists an EoI dated 27.01.2025 and an extension notice dated 28.03.2025 as the most recent CEFPPC EoI documents; the only live 2026 EoI on mofpi.gov.in (extended to 30.09.2026) is for the Cold Chain scheme's irradiation units, not CEFPPC. PMKSY itself was approved 'till 31.03.2026 coterminous with the 15th Finance Commission cycle' per the official PMKSY page; no official continuation order beyond that date was found, hence status 'unclear' and no CEFPPC application window verified as open on 2026-12-10. No age or income conditions are stated.",
+      "unverified_fields": [
+        "scheme_status",
+        "requires_udyam_registration"
+      ]
+    },
+    {
+      "scheme_id": "nlm_edp",
+      "scheme_name": "National Livestock Mission - Entrepreneurship Development Programme (Sub-Mission on Breed Development of Livestock and Poultry / Feed and Fodder Development)",
+      "short_name": "NLM-EDP",
+      "description": "Under the realigned National Livestock Mission (from FY 2021-22), the Department of Animal Husbandry & Dairying provides a 50% back-ended capital subsidy to individuals, FPOs, FCOs, JLGs, SHGs and Section 8 companies for setting up rural poultry parent farms/hatcheries, sheep and goat breeding farms, pig breeding farms and fodder value-addition (hay/silage/TMR/fodder block) and storage units. The balance project cost is met through a bank/NCDC loan or self-finance backed by a bank guarantee; subsidy is routed through SIDBI in two equal instalments. Applications are filed online on the NLM portal and routed through the State Implementing Agency, the lender and the DAHD Project Approval Committee.",
+      "ministry": "Ministry of Fisheries, Animal Husbandry & Dairying (Department of Animal Husbandry & Dairying)",
+      "implementing_agency": "DAHD through State Implementing Agencies (State Animal Husbandry Departments); subsidy channelised by SIDBI; portal operated with Udyamimitra (SIDBI)",
+      "scheme_category": "subsidy",
+      "target_beneficiaries": "Individuals, Farmer Producer Organisations (FPOs), Farmer Cooperative Organisations (FCOs), Joint Liability Groups (JLGs), Self Help Groups (SHGs), Section 8 companies setting up poultry, sheep/goat, piggery or fodder entrepreneurship units",
+      "eligible_sectors": [
+        "agriculture"
+      ],
+      "eligible_business_stages": [
+        "pre_startup",
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "urban_rural_restriction": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": "Register on nlm.udyamimitra.in with mobile number (OTP); KYC documents required.",
+      "enterprise_size_conditions": "Minimum unit sizes: rural poultry parent farm with minimum 1000 parent layers with hatchery/brooder-cum-mother unit; sheep/goat breeding farm with minimum 500 females; pig breeding farm with minimum 100 sows and 25 boars; fodder value-addition/storage units.",
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": null,
+      "subsidy_percent_text": "50% capital subsidy on project cost, with subsidy ceilings: poultry Rs 25 lakh; sheep & goat Rs 50 lakh; pig Rs 30 lakh; fodder Rs 50 lakh. No subsidy for land purchase/lease, personal vehicles or office set-up.",
+      "funding_details": "Remaining project cost through loan from a scheduled bank or FI such as NCDC, or self-finance (self-financed projects need a scheduled-bank guarantee valid 3 years in favour of DAHD and bank appraisal). Subsidy released by SIDBI in two equal instalments: first after release of first loan instalment (or after 25% expenditure for self-financed projects), second after project completion verified by the State Implementing Agency. Interest rate and collateral as per the lending bank.",
+      "loan_or_subsidy_type": "Back-ended capital subsidy (50%) linked to bank/FI loan or self-finance with bank guarantee",
+      "application_procedure": "Register and apply online on nlm.udyamimitra.in (no physical submission) in response to the State Implementing Agency's Expression of Interest; choose a preferred bank in the portal. Application is scrutinised by the State Implementing Agency, recommended to the bank/FI for loan sanction, placed before the State Level Executive Committee, forwarded to DAHD and approved by the Project Approval Committee; status trackable on the portal.",
+      "application_url": "https://nlm.udyamimitra.in/",
+      "official_source_url": "https://nlm.udyamimitra.in/Home/SchemePage",
+      "additional_source_urls": [
+        "https://nlm.udyamimitra.in/FAQ",
+        "https://nlm.udyamimitra.in/Home/OperationalGuidelines",
+        "https://dahd.gov.in/schemes/programmes/national_livestock_mission"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "unclear",
+      "eligibility_conditions": [
+        "Applicant must be an individual, FPO, FCO, JLG, SHG or Section 8 company",
+        "Applicant must have obtained training, or have trained/technical experts, or sufficient experience in managing and running the relevant project",
+        "Applicant must have a sanctioned loan from a bank/financial institution for the project, or for self-financed projects furnish a scheduled-bank guarantee with bank appraisal",
+        "Applicant must have own or leased land where the project will be established",
+        "Applicant must have all relevant KYC documents",
+        "Project must be an eligible activity: rural poultry parent farm/hatchery/mother unit (min 1000 parent layers), sheep/goat breeding farm (min 500 females), pig breeding farm (min 100 sows + 25 boars), or fodder value-addition and storage unit",
+        "Applicants must furnish integrity-pact undertakings (Annexures VIII and IX)"
+      ],
+      "required_documents": [
+        "Proof of applicant's share in the project",
+        "List of farmers attached to the project",
+        "Address proof of applicant",
+        "Last 3 years audited financial statements (companies)",
+        "Last 3 years Income Tax Returns",
+        "Bank statement for last 6 months",
+        "PAN/Aadhaar of chief promoter",
+        "Caste certificate (if applicable)",
+        "Training certificate",
+        "Experience certificate",
+        "Scanned signature",
+        "Bank loan sanction letter or bank guarantee with declaration (self-financed)"
+      ],
+      "special_category_benefits": null,
+      "verification_notes": "Subsidy rate, caps, eligible entities, eligibility criteria, document list and procedure verified from the official NLM-EDP portal (nlm.udyamimitra.in scheme page, operational guidelines and FAQ). Status 'unclear': the portal (Dec 2026) still shows 'Apply Here' but carries a notice that cases approved by PAC on or before 31.03.2026 must be completed by 31.12.2026 with 'no more extension'; NLM was realigned for 2021-22 to 2025-26 and no official order confirming acceptance of new EDP applications after 31.03.2026 could be retrieved (DAHD extension PDFs returned HTTP 404). No age, income or caste restrictions are stated.",
+      "unverified_fields": [
+        "scheme_status",
+        "requires_udyam_registration"
+      ]
+    },
+    {
+      "scheme_id": "coir_udyami_yojana",
+      "scheme_name": "Coir Udyami Yojana (Coir Board credit-linked subsidy scheme for coir units)",
+      "short_name": "CUY",
+      "description": "Coir Udyami Yojana is a Central Sector credit-linked subsidy scheme administered by the Ministry of MSME and implemented by the Coir Board for setting up coir fibre, yarn and coir product units with project cost up to Rs 10 lakh plus one cycle of working capital (not exceeding 25% of project cost). Funding pattern is 40% Government subsidy, 55% bank loan and 5% beneficiary contribution; working capital is not subsidised. Applications are made offline to Coir Board field offices and routed through a Regional Level Selection Committee to the bank.",
+      "ministry": "Ministry of Micro, Small and Medium Enterprises",
+      "implementing_agency": "Coir Board (nodal agency) with scheduled commercial banks, RRBs, cooperative banks (CGTMSE MLIs) and SC/ST/OBC Finance & Development Corporations",
+      "scheme_category": "subsidy",
+      "target_beneficiaries": "Individuals above 18 years (Indian citizens), companies, SHGs, NGOs, societies registered under the Societies Registration Act 1860, production cooperative societies, JLGs and charitable trusts setting up coir units; special focus on SC/ST, NER, women and rural youth",
+      "eligible_sectors": [
+        "manufacturing"
+      ],
+      "eligible_business_stages": [
+        "idea",
+        "pre_startup",
+        "newly_established"
+      ],
+      "min_age": 18,
+      "max_age": null,
+      "income_conditions": "No income ceiling",
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "urban_rural_restriction": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": "Industrial Establishment Certificate issued by the District Industries Centre (DIC) is listed among required documents; institutions must submit certified bye-laws.",
+      "enterprise_size_conditions": "Project cost up to Rs 10 lakh (capital expenditure such as building and machinery) plus one cycle of working capital not exceeding 25% of project cost.",
+      "max_project_cost_inr": 1000000,
+      "max_loan_amount_inr": null,
+      "subsidy_percent_text": "40% of project cost (excluding working capital) as Government subsidy; 55% bank credit; 5% beneficiary contribution. Subsidy held as Term Deposit Receipt for 2 years, then credited to the loan account.",
+      "funding_details": "Bank sanctions 95% of project cost after beneficiary deposits 5% contribution (within 30 days of approval); Coir Board deposits 40% subsidy with the bank; bank disburses term loan within 30 days of subsidy deposit; project to be completed within 6 months; physical verification by Coir Board and bank before final subsidy adjustment.",
+      "loan_or_subsidy_type": "Credit-linked capital subsidy (margin money) on bank term loan",
+      "application_procedure": "Offline: fill the prescribed application form with documents and apply to the nearest Coir Board field office; undergo a mandatory 5-day Entrepreneurship Development Programme before bank recommendation; application scrutinised and forwarded to the Regional Level Selection Committee, then to the bank for sanction.",
+      "application_url": "https://www.myscheme.gov.in/schemes/cuy",
+      "official_source_url": "https://www.myscheme.gov.in/schemes/cuy",
+      "additional_source_urls": [
+        "https://coirboard.gov.in/"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "unclear",
+      "eligibility_conditions": [
+        "Applicant must be an individual above 18 years of age with Indian citizenship (or an eligible company, SHG, NGO, registered society, production cooperative society, JLG or charitable trust)",
+        "Project must relate to production of coir fibre, yarn or coir products",
+        "No income ceiling applies",
+        "Applicant must not have availed a Government of India or State Government subsidy under any other scheme for the same purpose",
+        "Project cost limited to Rs 10 lakh plus one cycle of working capital (max 25% of project cost); working capital not subsidised and released only after unit set-up",
+        "If applicant already owns a work shed, only required machinery cost is considered as project cost",
+        "Special-category applicants must produce a certified caste/community certificate; institutions must submit certified bye-laws",
+        "Inflated project costing leads to rejection or cost reduction by the committee",
+        "Assets created cannot be sold or transferred without Coir Board permission"
+      ],
+      "required_documents": [
+        "Prescribed application form",
+        "Copy of title deed of property where the unit is/will be located",
+        "Proof of coir industry experience",
+        "Proof of training availed from Coir Board",
+        "Details of machinery proposed with invoice/quotation",
+        "Industrial Establishment Certificate from DIC",
+        "Plan and estimate for workshed certified by a Chartered Engineer",
+        "Project profile",
+        "Caste certificate (SC/ST)",
+        "Other supporting documents"
+      ],
+      "special_category_benefits": "Special focus on SC/ST applicants and beneficiaries from the North Eastern Region; women and rural youth participation encouraged (no differential subsidy rate stated).",
+      "verification_notes": "The Coir Board website (coirboard.gov.in / coirboard.nic.in) could not be reached from this environment by curl, WebFetch or a rendered proxy fetch (connection timeouts), so the source of record used is the Government of India myScheme page for CUY (official GoI platform, fetched 2026-12-10 via rendered fetch because direct fetches return only an SPA shell / HTTP 403). The myScheme page shows 'No new news and updates' and gives no application window or end date; Coir Board guidelines for the 2021-26 Coir Vikas Yojana umbrella and the current operational status of CUY could not be verified, hence 'unclear'. The 'Coir Vikas Yojana' entrepreneur components could not be verified from any official page and are not included.",
+      "unverified_fields": [
+        "scheme_status",
+        "requires_udyam_registration",
+        "max_loan_amount_inr"
+      ]
+    },
+    {
+      "scheme_id": "nssh_sclcss",
+      "scheme_name": "National SC-ST Hub - Special Credit Linked Capital Subsidy Scheme for technology enablement of SC/ST MSEs",
+      "short_name": "SCLCSS (NSSH)",
+      "description": "SCLCSS is a component of the National SC-ST Hub scheme of the Ministry of MSME. It provides a 25% capital subsidy to SC/ST-owned micro and small enterprises in manufacturing and service sectors on institutional term loans (up to Rs 1 crore) taken for purchase of new plant & machinery/equipment, with a subsidy cap of Rs 25 lakh. The subsidy claim is routed through the lending bank to nodal banks/agencies (SIDBI, NABARD and designated public sector banks) on the SCLCSS MIS portal; trading activities and NBFC loans are excluded.",
+      "ministry": "Ministry of Micro, Small and Medium Enterprises",
+      "implementing_agency": "National SC-ST Hub (NSIC) with nodal banks/agencies SIDBI, NABARD, Bank of Baroda, Bank of India, Canara Bank, Indian Bank, PNB, SBI, Union Bank of India, TIIC; Prime Lending Institutions (scheduled commercial/cooperative banks, RRBs, SFCs, NEDFi)",
+      "scheme_category": "subsidy",
+      "target_beneficiaries": "SC/ST-owned micro and small enterprises (sole proprietorships, partnerships, cooperative societies, private limited and LLP companies) in manufacturing and service sectors, new or existing",
+      "eligible_sectors": [
+        "manufacturing",
+        "services"
+      ],
+      "eligible_business_stages": [
+        "pre_startup",
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": [
+        "sc",
+        "st"
+      ],
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "urban_rural_restriction": null,
+      "requires_udyam_registration": true,
+      "registration_requirements": "Valid Udyam Registration required and the MSE must be onboarded on the GeM portal. Revised Udyam Registration must be submitted to the bank on change of address.",
+      "enterprise_size_conditions": "Micro and small enterprises only; units graduating from small to medium remain eligible for 3 years from graduation. SC/ST ownership: proprietor must be SC/ST; in partnerships and private limited companies SC/ST partners/promoters must hold at least 51%.",
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": null,
+      "subsidy_percent_text": "25% subsidy on the lower of the term loan sanctioned or cost of eligible plant & machinery/equipment, on institutional finance up to Rs 1 crore; subsidy cap Rs 25 lakh.",
+      "funding_details": "Term loan from an eligible Prime Lending Institution (not NBFCs) for new plant & machinery/equipment; loan tenure minimum 3 years including moratorium. Subsidy released by Ministry of MSME/NSIC through nodal banks and kept as a 3-year term deposit (lock-in; unit must remain in production for 3 years); refund if loan foreclosed within 3 years. Promoter contribution, security etc. per the bank's norms. Only one person per family (self and spouse) may avail.",
+      "loan_or_subsidy_type": "Credit-linked capital subsidy on bank term loan",
+      "application_procedure": "Avail a term loan from an eligible bank/PLI for new plant & machinery; submit the SCLCSS application form with documents to that bank, which uploads the claim on the dedicated SCLCSS MIS portal (nodal bank for its own branches; SIDBI/NABARD for other PLIs). Claims must be uploaded within one year of the reference date (date of last term-loan instalment disbursement).",
+      "application_url": "https://sclcss.msme.gov.in/Common/Home.aspx",
+      "official_source_url": "https://www.scsthub.in/content/special-credit-linked-capital-subsidy-scheme",
+      "additional_source_urls": [
+        "https://www.scsthub.in/sites/default/files/K-02-6-2023-SME-Part%281%29.pdf",
+        "https://www.scsthub.in/sites/default/files/List%20of%20activities%20not%20covered%20under%20SCLCSS.pdf",
+        "https://www.scsthub.in/sites/default/files/Application_Form_SCLCSS.pdf",
+        "https://www.scsthub.in/"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "unclear",
+      "eligibility_conditions": [
+        "Enterprise must be an SC/ST-owned MSE: SC/ST proprietor, or SC/ST partners/promoters holding at least 51% in a partnership or private limited company",
+        "Engaged in manufacturing or service activity (service sector eligible from 15 November 2021); trading activities (NIC 45, 46, 47) are not eligible; mixed units qualify only if main activity is manufacturing/service",
+        "Industries in the RED category of pollution classification are not eligible; Pollution Control Board consent/NOC required where applicable",
+        "Purchase must be of new plant & machinery/equipment through a term loan from an eligible Prime Lending Institution; fabricated or second-hand machinery not eligible; NBFC loans not eligible",
+        "Valid Udyam Registration and onboarding on GeM portal",
+        "Unit must not have availed subsidy for the same plant & machinery from any other Central/State scheme",
+        "Only one person per family (self and spouse) may avail SCLCSS",
+        "Term loan tenure not less than 3 years including moratorium; multiple claims against one loan make the unit ineligible",
+        "Activities on the NSSH negative list (e.g. egg production, rice milling, certain food, textile/weaving/embroidery NIC codes) are not covered",
+        "Claim to be uploaded within one year of the last loan disbursement"
+      ],
+      "required_documents": [
+        "SCLCSS application form (scsthub.in format) submitted to the lending bank",
+        "Udyam Registration certificate",
+        "GeM onboarding proof",
+        "SC/ST caste certificate of proprietor/partners/promoters",
+        "Term loan sanction letter and disbursement details",
+        "Invoices/proof of purchase of new plant & machinery/equipment",
+        "Pollution Control Board consent/NOC where applicable",
+        "Undertakings as per guidelines (mixed activity, no duplicate subsidy)"
+      ],
+      "special_category_benefits": "Scheme is exclusively for SC/ST MSEs; priority to SC/ST women entrepreneurs and entrepreneurs from NER, hill states (J&K, HP, Uttarakhand), island territories and aspirational/SC-ST dominant districts.",
+      "verification_notes": "Terms verified from scsthub.in SCLCSS page (last updated 09-Dec-2026) and the NSSH revised guidelines PDF (K-02/6/2023-SME) hosted there; negative list from the official PDF. The guidelines state the NSSH scheme 'is applicable from the date of sanction till 31.03.2026' with continuation 'subject to review/evaluation'; scsthub.in shows FY 2026-27 programmes and beneficiary counts as on 31 Oct 2026, indicating the Hub is operating, but no official continuation order for SCLCSS beyond 31.03.2026 was found, hence 'unclear'. The SOP PDF is a scanned document and was not text-extracted. Required_documents list is compiled from the guidelines' conditions (no single consolidated checklist in the text extracted).",
+      "unverified_fields": [
+        "scheme_status",
+        "required_documents"
+      ]
+    },
+    {
+      "scheme_id": "nsfdc_term_loan",
+      "scheme_name": "NSFDC Term Loan Scheme (National Scheduled Castes Finance and Development Corporation) - with note on Mahila Samriddhi Yojana",
+      "short_name": "NSFDC Term Loan",
+      "description": "NSFDC, a CPSE under the Ministry of Social Justice & Empowerment, provides concessional term loans through State Channelising Agencies (SCAs), banks and other channel partners to Scheduled Caste persons (and all-SC partnership firms/cooperatives) for income-generating activities. The Term Loan scheme covers units costing above Rs 1.40 lakh and up to Rs 50 lakh, financing up to 90% of project cost (max Rs 45 lakh) at 8% p.a. to the beneficiary, repayable in 7 years. Applicants' annual family income must not exceed Rs 5 lakh (rural and urban, effective 7 January 2026).",
+      "ministry": "Ministry of Social Justice & Empowerment",
+      "implementing_agency": "National Scheduled Castes Finance and Development Corporation through State Channelising Agencies (SCAs), RRBs, public sector banks, cooperative banks, SFBs and NBFC-MFIs",
+      "scheme_category": "credit",
+      "target_beneficiaries": "Scheduled Caste individuals, and partnership firms/cooperative societies whose members all belong to Scheduled Castes, with annual family income up to Rs 5 lakh",
+      "eligible_sectors": [
+        "all"
+      ],
+      "eligible_business_stages": [
+        "idea",
+        "pre_startup",
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": "Annual family income of applicant (and of each member for firms/societies) must not exceed Rs 5.00 lakh, rural and urban, effective 7 January 2026. No income criterion for skill-training programmes.",
+      "max_annual_family_income_inr": 500000,
+      "social_category_conditions": [
+        "sc"
+      ],
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "urban_rural_restriction": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": null,
+      "enterprise_size_conditions": "Term Loan: unit cost above Rs 1.40 lakh and up to Rs 50 lakh (units up to Rs 1.40 lakh fall under Micro Finance Scheme; up to Rs 5 lakh via Udyam Nidhi Yojana channel).",
+      "max_project_cost_inr": 5000000,
+      "max_loan_amount_inr": 4500000,
+      "subsidy_percent_text": null,
+      "funding_details": "Term loan up to 90% of project cost (above Rs 1.25 lakh and up to Rs 45 lakh per unit); NSFDC lends to SCAs/CAs at 4% p.a. and beneficiaries pay 8% p.a.; repayment in quarterly instalments within 7 years including 6-month moratorium (12 months for plantation and construction activities). Other NSFDC windows: Micro Finance Scheme (unit cost up to Rs 1.40 lakh, loan up to Rs 1.25 lakh at 6.5%), Aajeevika Micro-Finance Yojana via NBFC-MFIs (15%), Udyam Nidhi Yojana via cooperative banks/SFBs (unit cost up to Rs 5 lakh, 13%-15%), Education Loan (up to Rs 40 lakh).",
+      "loan_or_subsidy_type": "Concessional term loan (no subsidy)",
+      "application_procedure": "Apply through the concerned State Channelising Agency / Channelising Agency (district branch or head office) with caste certificate, income proof and KYC documents per the SCA checklist, or submit online via the PM-SURAJ portal (pmsuraj.dosje.gov.in). NSFDC does not entertain direct applications; eligibility verification is the SCA's responsibility.",
+      "application_url": "https://pmsuraj.dosje.gov.in/",
+      "official_source_url": "https://nsfdc.nic.in/scheme",
+      "additional_source_urls": [
+        "https://nsfdc.nic.in/eligibility-requirements",
+        "https://nsfdc.nic.in/how-to-apply-2",
+        "https://nsfdc.nic.in/indicative-activities",
+        "https://www.myscheme.gov.in/schemes/cbssc-msy"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "active",
+      "eligibility_conditions": [
+        "Beneficiary must belong to the Scheduled Caste community",
+        "Eligible entities: individuals, partnership firms and cooperative societies undertaking income-generating activities",
+        "For partnership firms and cooperative societies, all members must be SC and each member's annual family income must not exceed Rs 5 lakh",
+        "Annual family income of applicant must not exceed Rs 5.00 lakh (rural and urban; effective 7 January 2026)",
+        "Activity must be a legal and viable income-generating activity (indicative list covers agriculture & allied, small industries, service and transport sectors)",
+        "Applications must be routed through an SCA/CA or the PM-SURAJ portal; direct applications to NSFDC are not entertained"
+      ],
+      "required_documents": [
+        "Caste certificate",
+        "Income proof / certificate",
+        "KYC documents",
+        "Other documents per the SCA/CA checklist",
+        "Application form of SCA/CA or PM-SURAJ portal"
+      ],
+      "special_category_benefits": "Scheme is restricted to Scheduled Castes. Mahila Samriddhi Yojana (SC women micro-credit, unit cost up to Rs 1.40 lakh per myScheme) is NOT listed on NSFDC's current scheme page; see verification_notes.",
+      "verification_notes": "Term Loan terms, income ceiling and procedure verified from nsfdc.nic.in (scheme, eligibility-requirements and how-to-apply pages, Dec 2026). Age limits are not stated on the NSFDC site. Mahila Samriddhi Yojana could not be verified from NSFDC's own site: its scheme page lists only Micro Finance Scheme, Term Loan, Aajeevika Micro-Finance Yojana, Udyam Nidhi Yojana and Education Loan. The myScheme MSY page (fetched via rendered fetch) is internally inconsistent (attributes MSY to NBCFDC and NSFDC, quotes an outdated Rs 3 lakh income ceiling, age 18-55, 4% interest, Rs 1.40 lakh unit cost); these MSY figures are therefore treated as unverified and not entered as scheme fields.",
+      "unverified_fields": [
+        "min_age",
+        "max_age",
+        "requires_udyam_registration"
+      ]
+    },
+    {
+      "scheme_id": "nbcfdc_individual_loan",
+      "scheme_name": "NBCFDC Individual Loan Scheme (term loan for income-generating activities for Backward Classes)",
+      "short_name": "NBCFDC Term Loan",
+      "description": "The National Backward Classes Finance and Development Corporation (NBCFDC), a Government of India undertaking under the Ministry of Social Justice & Empowerment, provides concessional term loans through channel partners (State Channelising Agencies and banks) to members of Backward Classes with annual family income up to Rs 5 lakh for any sustainable income-generating activity. Maximum loan is Rs 25 lakh per beneficiary; NBCFDC funds 85% with 15% from the channel partner/beneficiary, and beneficiaries pay 7% p.a. (loans up to Rs 1.25 lakh) or 8% p.a. (Rs 1.25-25 lakh).",
+      "ministry": "Ministry of Social Justice & Empowerment",
+      "implementing_agency": "National Backward Classes Finance and Development Corporation through State Channelising Agencies (SCAs), public sector banks and RRBs (channel partners)",
+      "scheme_category": "credit",
+      "target_beneficiaries": "Members of Backward Classes (OBC) as notified by Central/State Governments with annual family income up to Rs 5 lakh, for income-generating activities",
+      "eligible_sectors": [
+        "all"
+      ],
+      "eligible_business_stages": [
+        "idea",
+        "pre_startup",
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": "Applicant's annual family income should be up to Rs 5.00 lakh (NBCFDC scheme page and Pattern of Finance w.e.f. 01.04.2025).",
+      "max_annual_family_income_inr": 500000,
+      "social_category_conditions": [
+        "obc"
+      ],
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "urban_rural_restriction": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": null,
+      "enterprise_size_conditions": null,
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": 2500000,
+      "subsidy_percent_text": null,
+      "funding_details": "Maximum loan Rs 25 lakh per beneficiary. Pattern of finance: NBCFDC loan 85%, channel partner/beneficiary share 15%. Interest to beneficiary: 7% p.a. for loans up to Rs 1.25 lakh (repayment 4 years); 8% p.a. for Rs 1.25 lakh to Rs 25 lakh (repayment 7 years); moratorium one quarter; 1% timely-payment rebate shared equally between channel partner and beneficiary. Group (SHG) loan scheme: up to Rs 1.25 lakh per member, Rs 25 lakh per group, 7% (SCAs/banks) or 16% (NBFC-MFIs), 3 years.",
+      "loan_or_subsidy_type": "Concessional term loan via channel partners (no subsidy)",
+      "application_procedure": "Apply on the prescribed form (available with channel partners) at the district office of the channel partner (SCA/bank) where the applicant resides, stating the chosen vocation and training needs, with caste and income certificates from the competent authority (self-certified income certificate endorsed by a gazetted officer/bank branch manager admissible). Online registration on the NBCFDC website is forwarded to the concerned channel partner.",
+      "application_url": "https://nbcfdc.gov.in/nbcfdc/web/en/howapply",
+      "official_source_url": "https://nbcfdc.gov.in/nbcfdc/web/en/individual-loan-scheme",
+      "additional_source_urls": [
+        "https://nbcfdc.gov.in/nbcfdc/web/en/loans-pattern-of-finance",
+        "https://nbcfdc.gov.in/nbcfdc/web/en/group-loan-scheme"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "active",
+      "eligibility_conditions": [
+        "Applicant must be a member of the Backward Classes as notified by Central/State Governments",
+        "Annual family income up to Rs 5.00 lakh",
+        "Loan must be for an income-generating activity with potential for sustainable income",
+        "Application must be routed through an NBCFDC channel partner (SCA/bank) following its due process"
+      ],
+      "required_documents": [
+        "Prescribed application form of the channel partner",
+        "Caste certificate issued by competent authority (Tehsildar/SDM/District Collector etc.)",
+        "Income certificate (or self-certified annual family income certificate endorsed by gazetted officer/bank branch manager)"
+      ],
+      "special_category_benefits": "Scheme is restricted to Backward Classes (OBC). SHGs with at least 60% OBC members (others from weaker sections incl. SC/ST/minorities/PwD) eligible under the Group Loan Scheme.",
+      "verification_notes": "Loan limits, pattern of finance, interest and repayment terms verified from nbcfdc.gov.in Individual Loan Scheme page and Pattern of Finance (w.e.f. 01.04.2025). The 'How & Where to Apply' page still mentions an income ceiling of Rs 3.00 lakh, which conflicts with the Rs 5.00 lakh ceiling on the scheme and pattern-of-finance pages; the latter (dated 2025) is used. No age limit is stated.",
+      "unverified_fields": [
+        "min_age",
+        "max_age",
+        "requires_udyam_registration"
+      ]
+    },
+    {
+      "scheme_id": "day_nulm_sep_i",
+      "scheme_name": "Deendayal Antyodaya Yojana - National Urban Livelihoods Mission: Self Employment Programme - Individual Enterprises (SEP-I)",
+      "short_name": "DAY-NULM SEP-I",
+      "description": "SEP-I under DAY-NULM supports urban poor individuals aged 18+ in setting up micro-enterprises (manufacturing, servicing, petty business) with a bank loan for a project cost up to Rs 2 lakh. Assistance is an interest subsidy: the difference between 7% p.a. and the bank's prevailing rate is reimbursed to the bank, subject to timely repayment. No collateral is required; repayment is 5-7 years after a 6-18 month moratorium. Beneficiaries are identified by the Urban Local Body, which also arranges 3-7 day entrepreneurship development training.",
+      "ministry": "Ministry of Housing and Urban Affairs",
+      "implementing_agency": "State Urban Livelihoods Missions and Urban Local Bodies (ULB task force) with scheduled commercial banks, RRBs and cooperative banks on CBS",
+      "scheme_category": "interest_subvention",
+      "target_beneficiaries": "Urban poor individuals (underemployed/unemployed) wishing to set up individual micro-enterprises; at least 30% women; SC/ST in proportion to their share of the urban poor; 3% reservation for differently-abled; 15% of targets for minorities",
+      "eligible_sectors": [
+        "all"
+      ],
+      "eligible_business_stages": [
+        "idea",
+        "pre_startup",
+        "newly_established"
+      ],
+      "min_age": 18,
+      "max_age": null,
+      "income_conditions": "Beneficiary must be from the urban poor, as identified by the Urban Local Body/community organisers (no numeric income ceiling given in the SEP guidelines).",
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "urban_rural_restriction": "urban",
+      "requires_udyam_registration": null,
+      "registration_requirements": null,
+      "enterprise_size_conditions": "Individual micro-enterprise with maximum unit project cost Rs 2,00,000.",
+      "max_project_cost_inr": 200000,
+      "max_loan_amount_inr": null,
+      "subsidy_percent_text": "Interest subsidy equal to the difference between 7% p.a. and the prevailing bank lending rate on the loan, paid to the bank quarterly, only in case of timely repayment.",
+      "funding_details": "Bank loan for project cost up to Rs 2 lakh; no collateral (only assets created are hypothecated; banks may obtain CGTMSE cover). Repayment 5-7 years after 6-18 month moratorium as per bank norms. Interest subsidy claims settled by the ULB.",
+      "loan_or_subsidy_type": "Interest subsidy on bank loan",
+      "application_procedure": "Submit an application of intent (name, age, address, Aadhaar if any, loan amount, bank account, activity, category) on plain paper to the Urban Local Body, or be referred by SHGs/Area Level Federations or banks; ULB registers the intent, issues an acknowledgement number, calls applicants from the waiting list to complete the Loan Application Form, arranges skill/EDP training where needed, and a ULB-level Task Force scrutinises and recommends cases to banks for sanction.",
+      "application_url": "https://nulm.gov.in/",
+      "official_source_url": "https://nulm.gov.in/PDF/NULM_Mission/SEP_Guidelines.pdf",
+      "additional_source_urls": [
+        "https://nulm.gov.in/Guidelines.html",
+        "https://nulm.gov.in/PDF/NULM_Mission/Amendment_dated_20_August18_SEP.pdf",
+        "https://nulm.gov.in/PDF/NULM_Mission/AmendmentsSEPguidelines2020.pdf"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "unclear",
+      "eligibility_conditions": [
+        "Beneficiary must be an urban poor individual identified by the ULB/community organisers (or referred by SHG/ALF/bank)",
+        "Beneficiary must have attained 18 years of age at the time of applying for the loan",
+        "Maximum unit project cost Rs 2,00,000 for individual micro-enterprises",
+        "No minimum educational qualification; where the activity needs special skills, training (EST&P) must be completed before financial support; EDP of 3-7 days arranged by ULB",
+        "Interest subsidy is available only on timely repayment of the bank loan",
+        "Targets: at least 30% women beneficiaries, SC/ST proportional to their share of urban poor, 3% differently-abled, 15% minorities"
+      ],
+      "required_documents": [
+        "Application of intent / Loan Application Form (state format)",
+        "Identity proof",
+        "Address proof",
+        "Bank account details",
+        "Aadhaar details (if available)",
+        "Skill/training certificate where applicable"
+      ],
+      "special_category_benefits": "Reservation/targets: at least 30% women, SC/ST in proportion to population of urban poor, 3% differently-abled, 15% minorities (no differential subsidy rate).",
+      "verification_notes": "Norms verified from the SEP operational guidelines PDF and amendment OMs hosted on nulm.gov.in (the official mission portal; home page content largely unchanged). The 2020 amendment PDF is scanned and was not text-extracted. Mission status is 'unclear': the guidelines are undated in the extracted text and no official notice on nulm.gov.in or PIB confirming continuation of DAY-NULM / SEP interest subsidy for 2026-27 was found; secondary sources state the mission period ended in 2024 pending a successor, which could not be verified. 'Urban poor' is not defined by an income figure in the SEP guidelines.",
+      "unverified_fields": [
+        "scheme_status",
+        "max_annual_family_income_inr",
+        "requires_udyam_registration"
+      ]
+    },
+    {
+      "scheme_id": "cegssc",
+      "scheme_name": "Credit Enhancement Guarantee Scheme for the Scheduled Castes",
+      "short_name": "CEGSSC",
+      "description": "CEGSSC, launched by the Ministry of Social Justice & Empowerment on 6 May 2015 with IFCI Ltd as nodal agency, provides credit enhancement guarantees to Member Lending Institutions (banks/FIs) against working capital, term or composite loans extended to Scheduled Caste entrepreneurs in the primary, manufacturing and services sectors. Guarantee cover ranges from a minimum of Rs 0.15 crore to a maximum of Rs 5 crore (individual SC entrepreneurs: loan up to Rs 1 crore) for up to 7 years or the repayment period, renewed annually. Eligible borrowers are companies, partnership firms and societies with more than 51% SC shareholding and management control for the past 6 months, sole proprietorships and individual SC entrepreneurs.",
+      "ministry": "Ministry of Social Justice & Empowerment",
+      "implementing_agency": "IFCI Ltd (nodal agency) through Member Lending Institutions (banks/FIs that have signed the scheme undertaking)",
+      "scheme_category": "credit_guarantee",
+      "target_beneficiaries": "Scheduled Caste entrepreneurs: individual SC entrepreneurs, sole proprietorships, registered companies (incl. OPCs), registered partnership firms and registered societies with more than 51% SC shareholding and management control for the past 6 months, including start-ups",
+      "eligible_sectors": [
+        "all"
+      ],
+      "eligible_business_stages": [
+        "idea",
+        "pre_startup",
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": [
+        "sc"
+      ],
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "urban_rural_restriction": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": "Documentary proof of SC status of entrepreneurs/promoters/partners/members mandatory; registered entities must evidence >51% SC shareholding with management control for the past 6 months.",
+      "enterprise_size_conditions": null,
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": null,
+      "subsidy_percent_text": "Guarantee cover from Rs 0.15 crore to Rs 5.00 crore per borrower (individual SC entrepreneur: loan up to Rs 1.00 crore); no restriction on the loan amount a bank may sanction. Guarantee-cover percentage tiers by loan size are not shown on the official sources read and are left unverified.",
+      "funding_details": "Bank/FI (MLI) sanctions working capital, term or composite loan; IFCI issues guarantee cover (initially 1 year, renewed annually on payment of renewal fee by the MLI), tenure up to 7 years or repayment period, 12-month lock-in from last disbursement. No collateral security or third-party guarantee required for the covered loan; MLI interest rate capped at base rate + 3%. Repeat guarantee available after satisfactory closure of the first facility.",
+      "loan_or_subsidy_type": "Credit guarantee to lender on bank loan",
+      "application_procedure": "Borrower approaches a Member Lending Institution (list on ifciltd.com / ifcicegssc.in); after sanction the MLI submits the sanction letter/LoI and borrower details to IFCI, online on the CEGSSC portal (enterprise details, borrower details, loan and bank details, upload documents, submit).",
+      "application_url": "https://ifcicegssc.in",
+      "official_source_url": "https://www.myscheme.gov.in/schemes/cegssc",
+      "additional_source_urls": [
+        "https://www.rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=12807",
+        "https://socialjustice.gov.in/schemes/32",
+        "https://www.ifcicegssc.in/"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "unclear",
+      "eligibility_conditions": [
+        "Enterprise must be set up, promoted and run by Scheduled Castes in the primary, manufacturing or services sector, ensuring asset creation from the funds",
+        "Registered companies/societies/partnership firms must have more than 51% shareholding by SC entrepreneurs/promoters/members with management control for the past 6 months; sole proprietorships and individual SC entrepreneurs eligible",
+        "SC stake must not be diluted below 51% during the currency of the loan",
+        "Start-up SC entrepreneurs are eligible",
+        "Individual SC entrepreneur eligible for guarantee cover on loan up to Rs 1.00 crore; overall guarantee between Rs 0.15 crore and Rs 5.00 crore",
+        "Loan must be from a Member Lending Institution that has signed the scheme undertaking",
+        "Documentary proof of SC status mandatory at proposal stage",
+        "Guarantee has a 12-month lock-in; accounts turning NPA within lock-in are not covered"
+      ],
+      "required_documents": [
+        "Documentary proof of SC status of entrepreneur/promoters/partners/members",
+        "Bank sanction letter / LoI (submitted by MLI to IFCI)",
+        "Enterprise, borrower and loan details on CEGSSC portal (filed by MLI)"
+      ],
+      "special_category_benefits": "Scheme is exclusively for Scheduled Caste entrepreneurs; no gender restriction.",
+      "verification_notes": "Core terms cross-verified from two official sources: the RBI Master Circular on Credit Facilities to SCs/STs dated 1 April 2025 (section 5 on CEGSSC: nodal agency IFCI, >51% SC shareholding for 6 months, guarantee Rs 0.15-5 crore, tenure up to 7 years) and the Government of India myScheme page (fetched via rendered fetch). The Ministry's own page (socialjustice.gov.in/schemes/32) and PDFs returned HTTP 503 and the IFCI CEGSSC portal (ifcicegssc.in) was unreachable on 2026-12-10, so current acceptance of new guarantees and the guarantee-percentage tiers could not be verified; status 'unclear'.",
+      "unverified_fields": [
+        "scheme_status",
+        "subsidy_percent_text",
+        "requires_udyam_registration"
+      ]
+    },
+    {
+      "scheme_id": "vcf_sc_asiim",
+      "scheme_name": "Venture Capital Fund for Scheduled Castes (VCF-SC) including Ambedkar Social Innovation and Incubation Mission (ASIIM)",
+      "short_name": "VCF-SC / ASIIM",
+      "description": "VCF-SC, set up in 2015 by the Ministry of Social Justice & Empowerment with IFCI Venture Capital Funds Ltd as asset manager, provides concessional equity/debenture finance of Rs 10 lakh to Rs 15 crore to companies with at least 51% Scheduled Caste shareholding and management control in manufacturing, services and allied sectors, including technology start-ups incubated in TBIs. ASIIM (launched 30 September 2020) is implemented through VCF-SC and offers equity support of up to Rs 30 lakh over three years to SC students/young entrepreneurs working in DST-supported Technology Business Incubators. The VCF-SC website states that online applications were closed with effect from 1 August 2026.",
+      "ministry": "Ministry of Social Justice & Empowerment",
+      "implementing_agency": "IFCI Venture Capital Funds Ltd (Asset Management Company / nodal agency); IFCI Ltd sponsor/settlor",
+      "scheme_category": "equity",
+      "target_beneficiaries": "Companies with at least 51% Scheduled Caste shareholding and management control (for 6 months for assistance up to Rs 50 lakh; 12 months above Rs 50 lakh), technology-oriented start-ups of first-time SC entrepreneurs incubated at TBIs, and (ASIIM) SC students/young entrepreneurs in DST-supported Technology Business Incubators",
+      "eligible_sectors": [
+        "all"
+      ],
+      "eligible_business_stages": [
+        "idea",
+        "pre_startup",
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": [
+        "sc"
+      ],
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "urban_rural_restriction": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": "Applicant must be a company (or successor company of a proprietorship/partnership/OPC/LLP in operation over 6/12 months) with at least 51% SC shareholding; documentary proof of SC status, incubation certificates/patents and Government sanction letters where applicable.",
+      "enterprise_size_conditions": "Investment size Rs 10 lakh to Rs 15 crore; aggregate assistance not more than two times the company's current net worth. ASIIM: equity up to Rs 30 lakh over 3 years per entity; TBI innovative ideas: incubation funding up to Rs 10 lakh per year on average for 3 years.",
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": 150000000,
+      "subsidy_percent_text": "Assistance up to Rs 5 crore: funded up to 75% of project cost (promoters/Govt subsidy at least 25%); above Rs 5 crore: up to 50% of project cost. Returns/coupon 4% p.a. (3.75% for SC women- or disabled-led companies). Equity (CCPS) up to 49% of a company, max Rs 5 crore, limited to innovative technology projects; at least 25% of each investment as debentures.",
+      "funding_details": "Instruments: Compulsorily Convertible Preference Shares (max 25% of corpus), CCDs/OCDs/NCDs; up to 20% of assistance for working-capital gap funding. Tenure up to 10 years including moratorium (debentures); equity exit case-by-case up to 10 years; moratorium on principal up to 36 months. Security: pari-passu charge with banks case-by-case and pledge of promoter shares (26%-51%). ASIIM: Rs 30 lakh equity over 3 years; successful ventures may qualify for VCF-SC venture funding up to Rs 15 crore.",
+      "loan_or_subsidy_type": "Concessional venture capital (equity / convertible and non-convertible debentures)",
+      "application_procedure": "Historically: online application on vcfsc.in or completed application form emailed to IFCI Venture; proposals screened by a Screening Committee for eligibility, then appraised by the AMC and sanctioned by the Investment Committee. ASIIM proposals come through DST-supported Technology Business Incubators. As of 1 August 2026 online applications under VCF-SC are closed per the official site.",
+      "application_url": "https://www.vcfsc.in/apply-online.html",
+      "official_source_url": "https://www.vcfsc.in/default.html",
+      "additional_source_urls": [
+        "https://www.vcfsc.in/eligibility.html",
+        "https://www.vcfsc.in/fund-features.html",
+        "https://www.vcfsc.in/asiim/index.html",
+        "https://www.ifciventure.com/VCF-SC%20Brochure.pdf"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "closed",
+      "eligibility_conditions": [
+        "Projects/units in manufacturing, services and allied sectors, including start-ups and units incubated in technology business incubators, ensuring asset creation",
+        "For assistance up to Rs 50 lakh: company with at least 51% SC shareholding and management control for the past 6 months (or successor company of a 6-month-old SC-majority firm)",
+        "For assistance above Rs 50 lakh: at least 51% SC shareholding and management control for the past 12 months (or successor of a 12-month-old SC-majority firm)",
+        "Technology-oriented innovative projects: ideas selected by TBIs, or new companies with at least 51% first-time SC shareholding supported by incubation centres (IITs, NITs, business schools, DST/NSTEDB, corporates) or holding patents/copyrights, or projects sanctioned by Government of India departments",
+        "Documentary proof of SC status required at proposal stage; incubation certificates/patent documents where applicable",
+        "Aggregate assistance not more than two times current net worth; investment size Rs 10 lakh to Rs 15 crore",
+        "ASIIM: SC students/young entrepreneurs working in DST-supported TBIs in higher education and technology institutions including business/management schools"
+      ],
+      "required_documents": [
+        "Application form (vcfsc.in)",
+        "Documentary proof of SC status of promoters",
+        "Certificate from incubation centre/corporate or patent/copyright documents (technology projects)",
+        "Sanction letter of Government of India department (where applicable)",
+        "Company incorporation and shareholding documents",
+        "Project financials (as appraised by AMC)"
+      ],
+      "special_category_benefits": "Exclusively for Scheduled Caste-majority companies; concessional coupon of 3.75% (vs 4%) for companies where an SC woman holds at least 51% and is Managing Director, or for disabled entrepreneurs.",
+      "verification_notes": "Eligibility, instruments and funding pattern verified from the official VCF-SC site (vcfsc.in eligibility and fund-features pages) and the VCF-SC brochure on ifciventure.com; ASIIM terms from vcfsc.in/asiim. Status 'closed' is based on the vcfsc.in home page notice: 'Online applications under the Venture Capital Fund for Scheduled Castes have been closed with effect from 01 August 2026'. The ASIIM page carries no separate closure notice but ASIIM is implemented through VCF-SC; whether ASIIM continues independently could not be verified. socialjustice.gov.in (scheme owner) returned HTTP 503. No age or income conditions are stated.",
+      "unverified_fields": [
+        "scheme_status_for_asiim_component",
+        "requires_udyam_registration"
+      ]
+    }
+  ]
+}

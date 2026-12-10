@@ -1,0 +1,3715 @@
+##### SchemePage
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ National Livestock Mission 
+
+
+
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+ 
+ var ProjectTitle = 'National Livestock Mission';
+ var currPageNo = "1";
+ var maxPageNo = "0";
+ var ServerPath = 'https://nlm.udyamimitra.in/';
+ var AllowedFiles = [{"AllowedFileId":1,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":2,"MinSize":0},{"AllowedFileId":2,"FileType":"pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":10,"MinSize":0},{"AllowedFileId":3,"FileType":"doc","MIMEType":"application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"doc,docx","Size":10,"MinSize":0},{"AllowedFileId":4,"FileType":"xls","MIMEType":"text/csv,application/excel,application/x-excel,application/x-msexcel","Extensions":"xls,xlsx,csv","Size":10,"MinSize":0},{"AllowedFileId":5,"FileType":"cshtml","MIMEType":"application/octet-stream","Extensions":"cshtml","Size":1,"MinSize":0},{"AllowedFileId":6,"FileType":"all","MIMEType":"application/x-zip-compressed,application/octet-stream,application/x-tar","Extensions":"zip,rar,tar,pdf,doc,docx,xls,xlsx,csv,png,jpg,jpeg,bmp","Size":10,"MinSize":0},{"AllowedFileId":7,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":5,"MinSize":0},{"AllowedFileId":8,"FileType":"pdf/doc","MIMEType":"application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx","Size":10,"MinSize":0},{"AllowedFileId":9,"FileType":"bigimage","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":13,"MinSize":1},{"AllowedFileId":10,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":0.25,"MinSize":0},{"AllowedFileId":11,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":0.25,"MinSize":0},{"AllowedFileId":12,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":10,"MinSize":0},{"AllowedFileId":13,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/pjpeg","Extensions":"png,jpg,jpeg,pdf","Size":1,"MinSize":0},{"AllowedFileId":14,"FileType":"xml","MIMEType":"text/octet-stream","Extensions":"application/xml,text/xml","Size":1,"MinSize":0},{"AllowedFileId":15,"FileType":"scf/pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":25,"MinSize":0},{"AllowedFileId":16,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":5,"MinSize":0},{"AllowedFileId":17,"FileType":"pdf/doc/image/ppt","MIMEType":"officedocument.presentationml.presentation","Extensions":"pdf,doc,docx,jpg,ppt,pptx","Size":10,"MinSize":0}];
+ 
+
+ 
+ 
+ 
+ .layout-container-full {
+ max-width: 100% !important;
+ }
+ .layout-navbar-display {
+ display: -webkit-box;
+ }
+ .layout-nav-row {
+ background-color: #FFFFFF;
+ border-top: 1px solid #CCCCCC;
+ }
+ .layout-nav-justify {
+ justify-content: space-between !important;
+ }
+ .layout-scheme-nowrap {
+ white-space: nowrap;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Navbar -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+
+ 
+ 
+ <a class="nav-link dropdown-toggle scheme-toggle layout-scheme-nowrap" href="#" id="navbarDropdown"
+ role="button" data-bs-toggle="dropdown" aria-haspopup="true"
+ aria-expanded="false">Schemes Instructions 
+ 
+ Scheme Details 
+ Operational Guidelines 
+ Detailed guidelines for Sub-Mission 
+
+ List of Suppliers for various Inputs 
+ 
+ Application Steps
+ 
+ 
+ Document Formats 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PAC Minutes 
+ 
+ 
+ Lender Instructions 
+ 
+
+ 
+ FAQ 
+ 
+ 
+ What's New 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+
+
+
+
+ 
+
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+ 
+ .doc-head-h4 {
+ color: #444;
+ }
+
+ .card-header-bg {
+ background-color: #8C4200;
+ }
+
+ .subheader-color {
+ color: #8C4200;
+ }
+ .card {
+ border: none !important;
+ }
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ .scheme-sidebar-title {
+ color: #444;
+ }
+ .scheme-sidebar-list {
+ margin: 0;
+ padding: 0;
+ }
+ .scheme-sidebar-link {
+ color: #8C4200;
+ }
+ 
+ 
+ Scheme Instructions 
+ 
+ 
+ 
+ Scheme Details
+ 
+ 
+ 
+ 
+ Operational Guidelines Document
+ 
+ 
+ 
+ 
+ Detailed Guidelines for Sub-Mission
+ 
+ 
+ 
+ 
+ 
+ List of Suppliers for various Inputs
+ 
+ 
+ 
+ 
+ Application Steps
+ 
+ 
+ 
+ 
+ 
+ Document Formats
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ $(function () {
+ var x = window.location + '';
+ x = x.replace(ServerPath, '/');
+ $('div.side-nav a[href="' + x + '"]').addClass('active-link');
+ var text = $('div.side-nav a[href="' + x + '"]').html();
+ $('div.side-nav a[href="' + x + '"]').html(' ' + text);
+ });
+ 
+ 
+
+ 
+ 
+ 
+ Scheme Details
+ 
+ 
+ 
+ 
+ 
+ National Livestock Mission (NLM)
+ 
+ 
+ 
+ 
+ 1 Introduction
+ 
+ 
+ The Department of Animal Husbandry & Dairying, Government of India is implementing the scheme of National Livestock Mission since the financial year 2014-15. In view of the present need of the sector the NLM scheme has been revised and realigned from F/Y 2021-22. The revised scheme of National Livestock Mission (NLM) aims towards employment generation, entrepreneurship development, increase in per animal productivity and thus targeting increased production of meat, goat milk, egg and wool under the umbrella scheme Development Programme. The excess production will help in the export earnings after meeting the domestic demands. The concept of NLM Scheme is to develop the entrepreneur in order to create the forward and backward linkage for the produce available at the unorganized sector and to link with the organized sector.
+ 
+ 
+ The NLM will be implemented throughout India in accordance with guidelines described hereunder.
+ 
+ 
+
+ 
+ 2 Mission Objectives
+ 
+ 
+ The NLM intends to achieve the following objectives:
+ 
+ 
+ 1.	Employment generation through entrepreneurship development in small ruminant, poultry and piggery sector & Fodder sector.
+ 
+ 
+ 2.	Increase of per animal productivity through breed improvement.
+ 
+ 
+ 3.	Increase in production of meat, egg, goat milk, wool and fodder.
+ 
+ 
+ 4.	Increasing availability of fodder and feed to substantially reduce the demand-through strengthening the fodder seed supply chain and availability of certified fodder seeds.
+ 
+ 
+ 5.	Encouraging establishment of fodder processing units to reduce the demand supply gap.
+ 
+ 
+ 6.	Promoting risk management measures including livestock insurance for farmers.
+ 
+ 
+ 7.	Promoting applied research in prioritized areas of poultry, sheep, goat, feed and fodder.
+ 
+ 
+ 8.	Capacity building of state functionaries and livestock owners through strengthened extension machinery to provide quality extension service to farmers.
+ 
+ 
+ 9.	Promoting skill based training and dissemination of technologies for reducing cost of production, and improving production of livestock sector.
+ 
+ 
+ 3 Mission Design
+ 
+ 
+ The realigned National Livestock Mission will have following three Sub-Missions:
+ 
+ 
+ (a) Sub-mission on Breed Development of Livestock and Poultry 
+ (b) Sub-mission on Feed and Fodder Development 
+ (c) Sub Mission on Innovation and Extension 
+ 
+
+ 
+ 3.a. Sub-mission on Breed Development of Livestock and Poultry:
+ 
+ 
+ Proposes to bring sharp focus on entrepreneurship development and breed improvement in poultry, sheep, goat and piggery by providing the incentivization to the Individual, FPOs, FCOs JLGs, SHGs, Section 8 companies for entrepreneurship development and also to the State Government for breed improvement infrastructure. 
+ 
+
+ 
+ 3.b. Sub-mission on Feed and Fodder Development:
+ 
+ 
+ This Sub-Mission aims towards strengthening of fodder seed chain to improve availability of certified fodder seed required for fodder production and encouraging entrepreneurs for establishment of fodder Block/Hay Bailing/Silage Making Units through incentivisation. 
+ 
+ 
+ 3.c. Sub-mission on Innovation and Extension:
+ 
+ 
+ The sub-mission aims to incentivize the Institutes, Universities, Organizations carrying out research and development related to sheep, goat, pig and feed and fodder sector, extension activities, livestock insurance and innovation. Under this sub-mission, assistance will be provided to the central Agencies, ICAR Institutes and University farms for applied research required for development of the sector, extension services including promotional activities for animal husbandry and schemes, seminars, conferences, demonstration activities and other IEC activities for awareness generation. Assistance will also be provided for livestock insurance and innovations. 
+ 
+ 
+ 4 Jurisdiction of the scheme:
+ 
+ 
+ The scheme will be implemented all over India from 2021-22. 
+ 
+ 
+ 5 Institutional Structure
+ 
+ 
+ 5.1 Empowered Committee (EC)
+ 
+ 
+ 5.1.1. Constitution of EC:
+ 
+ 
+ Empowered Committee will be established under the Chairmanship of the Secretary, Department of Animal Husbandry and Dairying, Ministry of Fisheries, Animal Husbandry and Dairying, Government of India. The other members of the committee will be Financial Advisor, DAHD, Animal Husbandry commissioner, Joint Secretaries of DAHD and Principal Secretaries of Selected States representing 5 regions on a rotational basis (North, East, West, South and North-eastern states) Representatives of the line Ministries. The Member Secretary of the empowered committee will be Joint Secretary, National Livestock Mission who will also be the Mission Director of NLM. 
+ 
+
+ 
+ Read More
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+ 
+ .footer-powered-logo {
+ vertical-align: middle;
+ height: 25px;
+ border-style: none;
+ }
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Disclaimer 
+ Privacy policy 
+ 
+ Terms and Conditions 
+ 
+ Visitors Count: 9529332 
+ 
+ 
+ 
+ Powered by : Udyamimitra Portal 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ $(function () {
+
+ HideWait();
+ window.addEventListener("beforeunload", function (e) {
+ //$('#lightbox1, #overlay').show();
+ });
+
+ //for (i = 0; i < history.length; i++);
+ //{
+ // history.pushState({ page: i + 1 }, "title 1", "#NoBack");
+ //}
+
+ //window.onhashchange = function (event) {
+ // window.location.hash = "#NoBack";
+ //};
+
+
+ window.history.forward();
+ function noBack() {
+ window.history.forward();
+ }
+
+ });
+
+
+ function GoBack() {
+ window.location = '/Login/LogOut';
+ }
+
+ //function ChangeLanguage(lang) {
+ // debugger
+ // $.ajax({
+ // url: ServerPath + 'Home/ChangeLanguage',
+ // data: { lang: lang },
+ // async: true,
+ // type: 'POST',
+ // success: function (response) {
+ // if (response.success == true) {
+ // location.reload();
+ // return;
+ // }
+ // }
+ // });
+ //}
+
+ 
+ 
+ 
+ 
+##### OperationalGuidelines
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ National Livestock Mission 
+
+
+
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+ 
+ var ProjectTitle = 'National Livestock Mission';
+ var currPageNo = "1";
+ var maxPageNo = "0";
+ var ServerPath = 'https://nlm.udyamimitra.in/';
+ var AllowedFiles = [{"AllowedFileId":1,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":2,"MinSize":0},{"AllowedFileId":2,"FileType":"pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":10,"MinSize":0},{"AllowedFileId":3,"FileType":"doc","MIMEType":"application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"doc,docx","Size":10,"MinSize":0},{"AllowedFileId":4,"FileType":"xls","MIMEType":"text/csv,application/excel,application/x-excel,application/x-msexcel","Extensions":"xls,xlsx,csv","Size":10,"MinSize":0},{"AllowedFileId":5,"FileType":"cshtml","MIMEType":"application/octet-stream","Extensions":"cshtml","Size":1,"MinSize":0},{"AllowedFileId":6,"FileType":"all","MIMEType":"application/x-zip-compressed,application/octet-stream,application/x-tar","Extensions":"zip,rar,tar,pdf,doc,docx,xls,xlsx,csv,png,jpg,jpeg,bmp","Size":10,"MinSize":0},{"AllowedFileId":7,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":5,"MinSize":0},{"AllowedFileId":8,"FileType":"pdf/doc","MIMEType":"application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx","Size":10,"MinSize":0},{"AllowedFileId":9,"FileType":"bigimage","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":13,"MinSize":1},{"AllowedFileId":10,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":0.25,"MinSize":0},{"AllowedFileId":11,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":0.25,"MinSize":0},{"AllowedFileId":12,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":10,"MinSize":0},{"AllowedFileId":13,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/pjpeg","Extensions":"png,jpg,jpeg,pdf","Size":1,"MinSize":0},{"AllowedFileId":14,"FileType":"xml","MIMEType":"text/octet-stream","Extensions":"application/xml,text/xml","Size":1,"MinSize":0},{"AllowedFileId":15,"FileType":"scf/pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":25,"MinSize":0},{"AllowedFileId":16,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":5,"MinSize":0},{"AllowedFileId":17,"FileType":"pdf/doc/image/ppt","MIMEType":"officedocument.presentationml.presentation","Extensions":"pdf,doc,docx,jpg,ppt,pptx","Size":10,"MinSize":0}];
+ 
+
+ 
+ 
+ 
+ .layout-container-full {
+ max-width: 100% !important;
+ }
+ .layout-navbar-display {
+ display: -webkit-box;
+ }
+ .layout-nav-row {
+ background-color: #FFFFFF;
+ border-top: 1px solid #CCCCCC;
+ }
+ .layout-nav-justify {
+ justify-content: space-between !important;
+ }
+ .layout-scheme-nowrap {
+ white-space: nowrap;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Navbar -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+
+ 
+ 
+ <a class="nav-link dropdown-toggle scheme-toggle layout-scheme-nowrap" href="#" id="navbarDropdown"
+ role="button" data-bs-toggle="dropdown" aria-haspopup="true"
+ aria-expanded="false">Schemes Instructions 
+ 
+ Scheme Details 
+ Operational Guidelines 
+ Detailed guidelines for Sub-Mission 
+
+ List of Suppliers for various Inputs 
+ 
+ Application Steps
+ 
+ 
+ Document Formats 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PAC Minutes 
+ 
+ 
+ Lender Instructions 
+ 
+
+ 
+ FAQ 
+ 
+ 
+ What's New 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+
+
+
+
+ 
+
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+
+
+ 
+ .mainheader {
+ font-size: 18px;
+ background-color: #F3ECE5;
+ }
+
+ .subheader {
+ color: #8C4200 !important;
+ font-size: 16px !important;
+ font-family: SF-Pro-Text !important;
+ font-weight: bold !important;
+ }
+
+ .font {
+ font-size: 14px !important;
+ font-family: SF-Pro-Text !important;
+ }
+
+ .downarrow {
+ content: url('../../images/downaerrow.png');
+ }
+
+ .Uparrow {
+ content: url('../../images/UpArrow.png');
+ }
+
+ a:hover {
+ color: #8C4200;
+ }
+
+ .arrow-header {
+ /*content: "\02C4";*/
+ content: "\f067";
+ font-family: 'FontAwesome';
+ }
+
+ .Submission .accordion .arrow-header:after {
+ font-family: 'FontAwesome';
+ /*content: "\02C4";*/
+ content: "\f068";
+ float: right;
+ }
+
+ .Submission .accordion .arrow-header.collapsed:after {
+ /*content: "\02C5";*/
+ content: "\f067";
+ }
+ 
+ .card-header-bg { background-color: #8C4200; }
+ .card-border-none { border: none; }
+ .fw-bold { font-weight: bold; }
+ .link-brown { color: #8C4200; }
+ .text-red { color: red; }
+ 
+ 
+ 
+ 
+ 
+
+ 
+ .scheme-sidebar-title {
+ color: #444;
+ }
+ .scheme-sidebar-list {
+ margin: 0;
+ padding: 0;
+ }
+ .scheme-sidebar-link {
+ color: #8C4200;
+ }
+ 
+ 
+ Scheme Instructions 
+ 
+ 
+ 
+ Scheme Details
+ 
+ 
+ 
+ 
+ Operational Guidelines Document
+ 
+ 
+ 
+ 
+ Detailed Guidelines for Sub-Mission
+ 
+ 
+ 
+ 
+ 
+ List of Suppliers for various Inputs
+ 
+ 
+ 
+ 
+ Application Steps
+ 
+ 
+ 
+ 
+ 
+ Document Formats
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ $(function () {
+ var x = window.location + '';
+ x = x.replace(ServerPath, '/');
+ $('div.side-nav a[href="' + x + '"]').addClass('active-link');
+ var text = $('div.side-nav a[href="' + x + '"]').html();
+ $('div.side-nav a[href="' + x + '"]').html(' ' + text);
+ });
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Operational Guidelines
+ 
+ 
+ 
+ 
+ 
+ 
+ Introduction 
+ 
+
+ 
+ 
+
+ 
+ The Department of Animal Husbandry & Dairying, Government of India is implementing the scheme of National Livestock Mission since the financial year 2014-15. In view of the present need of the sector the NLM scheme has been revised and realigned from F/Y 2021-22. The revised scheme of National Livestock Mission (NLM) aims towards employment generation, entrepreneurship development, increase in per animal productivity and thus targeting increased production of meat, goat milk, egg and wool under the umbrella scheme Development Programme. The excess production will help in the export earnings after meeting the domestic demands. The concept of NLM Scheme is to develop the entrepreneur in order to create the forward and backward linkage for the produce available at the unorganized sector and to link with the organized sector.
+ 
+ 
+ The NLM will be implemented throughout India in accordance with guidelines described hereunder.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Mission Objectives 
+ 
+
+ 
+ 
+ 
+ The NLM intends to achieve the following objectives
+ 
+ 
+ 1.	Employment generation through entrepreneurship development in small ruminant, poultry and piggery sector & Fodder sector
+ 
+ 
+ 2.	Increase of per animal productivity through breed improvement
+ 
+ 
+ 3.	Increase in production of meat, egg, goat milk, wool and fodder.
+ 
+ 
+ 4.	Increasing availability of fodder and feed to substantially reduce the demand-through strengthening the fodder seed supply chain and availability of certified fodder seeds
+ 
+ 
+ 5.	Encouraging establishment of fodder processing units to reduce the demand supply gap
+ 
+ 
+ 6.	Promoting risk management measures including livestock insurance for farmers
+ 
+ 
+ 7.	Promoting applied research in prioritized areas of poultry, sheep, goat, feed and fodder
+ 
+ 
+ 8.	Capacity building of state functionaries and livestock owners through strengthened extension machinery to provide quality extension service to farmers.
+ 
+ 
+ 9.	Promoting skill based training and dissemination of technologies for reducing cost of production, and improving production of livestock sector
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Mission Design 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ The realigned National Livestock Mission will have following three Sub-Missions: 
+ 
+ (a) Sub-mission on Breed Development of Livestock and Poultry
+ 
+ 
+ (b) Sub-mission on Feed and Fodder Development
+ 
+ 
+ (c) Sub Mission on Innovation and Extension
+ 
+
+ 
+ 
+ (a) Sub-mission on Breed Development of Livestock and Poultry
+ 
+ 
+ proposes to bring sharp focus on entrepreneurship development and breed improvement in poultry, sheep, goat and piggery by providing the incentivization to the Individual, FPOs, FCOs JLGs, SHGs, Section 8 companies for entrepreneurship development and also to the State Government for breed improvement infrastructure.
+ 
+ 
+ (b) Sub-mission on Feed and Fodder Development
+ 
+ 
+ This Sub-Mission aims towards strengthening of fodder seed chain to improve availability of certified fodder seed required for fodder production and encouraging entrepreneurs for establishment of fodder Block/Hay Bailing/Silage Making Units through incentivisation.
+ 
+ 
+ (c) Sub-Mission on Innovation and Extension
+ 
+ 
+ The sub-mission aims to incentivize the Institutes, Universities, Organizations carrying out research and development related to sheep, goat, pig and feed and fodder sector, extension activities, livestock insurance and innovation. Under this sub-mission, assistance will be provided to the central Agencies, ICAR Institutes and University farms for applied research required for development of the sector, extension services including promotional activities for animal husbandry and schemes, seminars, conferences, demonstration activities and other IEC activities for awareness generation. Assistance will also be provided for livestock insurance and innovations.
+ 
+ 
+
+ 
+ 
+ Jurisdiction of the scheme 
+ 
+
+ 
+ The scheme will be implemented all over India from 2021-22.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Institutional Structure 
+ 
+
+ 
+ 
+ 
+ Empowered Committee (EC)
+ 
+ 
+ Constitution of EC:
+ 
+ 
+ Empowered Committee will be established under the Chairmanship of the Secretary, Department of Animal Husbandry and Dairying, Ministry of Fisheries, Animal Husbandry and Dairying, Government of India. The other members of the committee will be Financial Advisor, DAHD, Animal Husbandry commissioner, Joint Secretaries of DAHD and Principal Secretaries of Selected States representing 5 regions on a rotational basis (North, East, West, South and North-eastern states) Representatives of the line Ministries. The Member Secretary of the empowered committee will be Joint Secretary, National Livestock Mission who will also be the Mission Director of NLM.
+ 
+ 
+ Function of EC:
+ 
+ 
+ The Empowered Committee will be responsible for overall monitoring of the progress of the scheme, approval of the scheme guidelines, provide policy direction, and approve necessary changes if any (such as deletion, addition and modification of any component or activities) with regard to the scheme, without altering the total funding, allocation and funding pattern. The Committee will also have the power to update the cost norms of different activities as required from time to time due to variation of the price index of different commodities related to a particular activity. The EC may also delegate powers to other Committees as may be required. The EC will also have power to delegate responsibilities to the Project Approval Committee for approval of projects.
+ 
+
+ 
+ Project Approval Committee (PAC)
+ 
+ 
+ Constitution of PAC:
+ 
+ 
+ PAC will be established under the Chairmanship of Joint Secretary, National Livestock Mission to approve the projects including the project received from the State Level Executive Committee (SLEC). The committee will comprise of Director of the concerned State Government Department, Representative of the Financial Advisor, Officials of the Line Department, Joint Commissioner or Deputy Commissioner or Deputy Secretary of NLM Division. Joint Commissioner or Deputy Commissioner or Director will be the Member Secretary of the PAC. In a situation where a meeting of PAC is not possible, Chairman of PAC can sanction the project with the condition that the project will be approved in the next PAC.
+ 
+ 
+ Function of PAC:
+ 
+ 
+ The PAC will examine, verify the feasibility, viability of the project received from the SLEC appraised by the Project Appraisal and Monitoring Unit and recommend for release of grants. The PAC will also monitor the implementation of project(s) at the ground level. The PAC will also be empowered to suggest changes in guidelines which will be approved by the Empowered Committee.
+ 
+
+ 
+ State Level Executive Committee (SLEC)
+ 
+ 
+ Constitution of SLEC:
+ 
+ 
+ The State Level Executive Committee (SLEC) will be established under the Chairmanship of Additional Chief Secretary/Principal Secretary/ Secretary of State Animal Husbandry Department, of the respective State Governments. The convenor of the SLEC will be the Chief Executive Officer or Managing Director of the State Implementing Agency as the case may be. The other members of the Committee will be the Director or Commissioner of Animal Husbandry, Joint Secretary or Deputy Secretary of the Department, Additional Director, Deputy Director/District Animal Husbandry Officer of the concerned District whose proposals are to be considered and any technical officer in the relevant field.
+ 
+ 
+ Function of SLEC:
+ 
+ 
+ The State Implementing Agency of the State Animal Husbandry Department will invite proposals through Expression of Interest (EOI) from eligible beneficiaries/agencies including the Entrepreneurship proposal. The SLEC will examine the project proposals submitted by beneficiaries and State agencies, for approval and will confirm the availability of State Share and beneficiary contribution if any as per the specific scheme guidelines and will forward the same to NLM division of Department of Animal Husbandry and Dairying Ministry of Fisheries, Animal Husbandry and Dairying, Government of India for consideration and approval.
+ 
+ 
+ Mentoring Group:
+ 
+ 
+ A mentoring group will be established under the Chairmanship of Hon'ble Minister of Fisheries, Animal Husbandry and Dairying with the members from Government Sector, Retired Scientists/ professionals, experts from private sectors Livestock Farmers working in the field of Small Ruminants, Piggery and Feed and Fodder Sector. The mentor group will guide the Department for implementation of the scheme various innovations etc.
+ 
+ 
+ Expert Group
+ 
+ 
+ An expert Group will be set up under the Chairmanship of Animal Husbandry Commissioner (AHC) with the members from the Department, ICAR and the Relevant States to appraise the project under the Research and Innovation components of NLM Scheme. The Expert Group will examine the project submitted by the eligible institutes or organizations with regard to its feasibility, cost of the project, and technical aspect as proposed by the organization and economic benefit of the project. The Expert Group, after examination of the project, shall recommend the project for the Grants for the consideration of the Empowered Committee. The Expert Group shall also co-opt subject matter specialist in the group if need be.
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Implementation Framework 
+ 
+
+ 
+ 
+ 
+ Implementing Agency: 
+ 
+
+ 
+ 
+ The National Livestock mission will be implemented through the State Implementing Agency established under the State Animal Husbandry Department. In this regard, the State Animal Husbandry Department will need to establish their State Implementing Agencies or identify the agency already established for implementation of the National Livestock Mission. The State Government shall notify the State Implementing Agency to the DAHD. The Central share wherever eligible will be channelized through the State Implementing Agency.
+ 
+ 
+ Function of the State Implementing Agency for implementation of NLM scheme.
+ 
+ 
+ The State Implementing Agencies of the Animal Husbandry Department or the State Animal Husbandry Department of the concerned State Government shall invite the names of entrepreneurs/ eligible entities through expression of interest.
+ 
+ 
+ &#9679; The applications submitted by the entrepreneurs/ eligible entities shall be scrutinized and the State Implementing Agency will recommend the application of the entrepreneurs/ eligible entities to avail balance financing for the project through scheduled banks or financial institutions like National Cooperative Development Corporation (NCDC) etc.
+ 
+ 
+ &#9679; Once the project funding for entrepreneurship components through financing for loan portion is committed then the same should be placed before the State Level Executive Committee (SLEC) for approval. After the approval of the projects by the SLEC, the projects will be sent to the Central Government through online portal developed for uploading applications under NLM.
+ 
+ 
+ &#9679; The implementing agency shall also send the proposals under the NLM other than the entrepreneurship project for seeking Central Share through online portal.
+ 
+ 
+ &#9679; The State Implementing Agency shall be responsible for monitoring the projects of the entrepreneurs and intimate the Department on their progress on half yearly basis. Utilisation certificate, physical and financial progress, on the other projects in respect of projects other than entrepreneurs to be furnished to the Department on half yearly basis.
+ 
+ 
+ Eligibility Criteria for the Entrepreneurs/ Eligible Entities to avail benefit under NLM
+ 
+ 
+ The Entrepreneurs/ Eligible Entities shall be considered Eligible for availing benefit under the entrepreneurship programme if fulfils either of the following criteria:
+ 
+ 
+ &#9679;	Entrepreneurs/ Eligible Entities either have obtained training or have trained experts or have sufficient experience in the relevant field in managing and running the project or have technical experts with sufficient experience in the relevant field of managing and running the project.
+ 
+ 
+ &#9679;	The Entrepreneurs/ Eligible Entities have got the sanction loan for project by the bank or financial institutions furnished bank guarantee from scheduled bank along with appraisal of project for its validity by bank where it is holding the account.
+ 
+ 
+ &#9679;	The Entrepreneurs/ Eligible Entities should have own land or lease land where the project will be established.
+ 
+ 
+ &#9679;	The Entrepreneurs/ Eligible Entities have all the relevant documents for KYC
+
+ 
+ 
+ Monitoring of the Scheme:
+ 
+ 
+ The programme will be monitored through MIS system for maintaining data and online monitoring. The assets will be monitored through GI tagging.
+ 
+ 
+ Implementation of the scheme will be reviewed at National Review Meeting, Regional Review Meeting and State Review Meeting. Further, each State will need to submit the physical and financial progress of the schemes in every quarter as per the outcome-output framework enclosed at Appendix I.
+ 
+ 
+ The DAHD will set up Project Management Agency (PMA) for assisting implementation of the scheme. The PMA shall be responsible for the following work:
+ 
+ 
+ &#9679;	to assist the State Implementing Agency to scout the beneficiary proposal. 
+ &#9679;	to handhold the beneficiary to facilitate them to submit the proposal 
+ &#9679;	to undertake outreach of the scheme 
+ &#9679;	to maintain liaison with the respective banks for monitoring the fund flow to the beneficiary 
+ &#9679;	to develop MIS system and 
+ &#9679;	Any other work assigned by the DAHD for implementation of the scheme.
+
+ 
+
+ 
+ Transparency in scheme monitoring:
+ 
+ 
+ For better monitoring of the scheme at the grass root level, the State shall ensure implementation of monitoring system involving the Panchyeti raj institutions like the members of Gram Panchyet at the village level and Panchayat Samiti at the Block level and the District Pachayet at the district level. Also the Pashu Sakhis under the National Rural Livelihood Hood Mission should be utilised for feedback of the projects under implementation and functions in the field. For breed improvement, identifying resources, the Pashu Sakhees may also be involved.
+ 
+ 
+ Physical Progress report:
+ 
+ 
+ The State Implementing Agency will submit the Physical Progress Report for the projects for which the Central Share has been released on quarterly basis as per the Format prescribed at Appendix 1.
+ 
+ 
+ Financial Progress report:
+ 
+ 
+ The Financial Progress report need to be submitted as per the prescribed format of GFR within the time limit specified by GFR.
+ 
+
+ 
+ Project Approval of entrepreneurship programmes:
+ 
+ 
+ &#9679;	The Entrepreneurs/ Eligible Entities shall submit the application through the NLM Portal to the State Implementing agency in response to Expression of Interest issued by the State Implementing Agency.
+ 
+ 
+ &#9679;	The applications submitted by the Entrepreneurs/ Eligible Entities will be scrutinised by the State Implementing Agency and will be recommended for sanction of loan by the scheduled Bank or financial institutions like NCDC etc..
+ 
+ 
+ &#9679;	After the recommendation of the project, the same will be considered by the bank or financial institutions for financing.
+ 
+ 
+ &#9679;	Once the Entrepreneurs/ Eligible Entities obtains the bank or financial institution sanction of the project, the State Implementing Agency shall place the same in the State Level Executive Committee (SLEC) for recommending the application to the Central Government. After approval of SLEC the SIA will mark the application to the Central Government through the Portal to DAHD along with uploading the sanction for the loan component.
+ 
+ 
+ &#9679;	The DAHD shall approve the project through the Project Approval Committee and fund the subsidy amount for the approved projects through Small Industries Development Bank of India (SIDBI) to the lending Bank or financial institutions as the case may be to release the subsidy to Beneficiaries
+ 
+
+ 
+ Approval of the projects submitted by Central Agencies/ University farms etc:
+ 
+ 
+ &#9679;	The concerned Central Agencies/ University farms will submit the proposal to the NLM division through their parent organization/ Department. The parent organization/ Department should approve and recommend the project before forwarding to the NLM Division seeking assistance.
+ 
+ 
+ &#9679;	On receipt of such applications, Project Approval Committee (PAC) established under the Chairmanship of the Joint Secretary, NLM will approve the project depending on the feasibility and viability of the project.
+ 
+ 
+ &#9679;	The concerned Central Agencies/ University farms need to inform the physical and financial progress of the schemes to NLM division in every quarter.
+ 
+ 
+ Appraisal of the projects under innovation and research & development
+ 
+ 
+ The projects under Innovation and Research and Development which shall be submitted by the concerned Agency / Universities/ ICAR and other credible organization shall be evaluated and appraised by the Expert Group and recommend the same for consideration for funding by the Empowered Committee.
+ 
+ 
+ Funding and Fund flow of the scheme
+ 
+ 
+ The NLM scheme is consisting of both Centrally Sponsored components and Central sector components. Funding patterns has been explained against each component. However, apart from the funding under the specific components, the Department will also provide funding to the State Implementing Agency towards administrative cost for inviting proposals from the beneficiaries, awareness creation and handholding of beneficiaries to facilitate them to get bank loan etc.
+ 
+
+ 
+ Fund Flow for the Entrepreneurship programmes (Central sector Component):
+ 
+ 
+ Fund Channelizing Agency:
+ 
+ 
+ All the subsidy amount will be channelized through the Small Industries Development Bank of India(SIDBI). The Department of Animal Husbandry and Dairying, Ministry of Fisheries, Animal Husbandry and Dairying shall sign and Memorandum of Understanding(MoU) with SIDBI regarding the managing of Subsidy, transfer of subsidy to the lending bank and financial institutions. The Department of Animal Husbandry and Dairying may provide administrative cost to SIDBI for working as fund channelizing agency for the entrepreneurship programme. The SIDBI shall also be liable for submitting all information and utilization of funds transferred to them. The Department will decide the modalities for fund channelizing work with SIDBI
+ 
+ 
+ Fund flow mechanism for the entrepreneurship programme:
+ 
+ 
+ In respect of the entrepreneurship programme, the subsidy will be provided by SIDBI to the lending scheduled bank or Financial Institutions like NCDC etc. to the subsidy account of beneficiaries. The SIDBI on receipt of the subsidy component, shall release the first instalment of subsidy to the appropriate account of Entrepreneurs/ Eligible Entities after the release of first instalment of loan. The SIDBI needs to open dedicated account for subsidy and shall intimate the DAHD for mapping in PFMS System. The manner of subsidy release has been mentioned against each entrepreneurship component.
+ 
+ 
+ In case of the self-financing project, the first instalment of back ended subsidy will be provided by SIDBI to the lending scheduled bank where the beneficiary has account. Such self-financed projects, prior to its sanction, would also be appraised by the Bank where the Entrepreneurs/ Eligible Entities has the account. The first instalment of subsidy will be released only when the beneficiary has made expenditure of 25% cost for the project towards infrastructure and has been verified by the State Implementing Agency. Remaining amount of subsidy will be provided after completion of the project and verified by State Implementing Agency.
+ 
+ 
+ The beneficiaries interested in taking benefit under the entrepreneurship project in self-financing mode need to provide Bank Guarantee from the scheduled bank for the remaining cost of the project beyond the capital subsidy sought for support. This Bank Guarantee shall be valid for three years and to be drawn in favour of Department of Animal Husbandry and Dairying, Ministry of Fisheries, Animal Husbandry and Dairying. The original Bank Guarantee is to be kept in the safe custody of the State Implementing Agency. Also a copy of the Bank Guarantee and a declaration form need to be uploaded in the online portal at the submission of the application or to be attached with the application. The Format of the Bank Guarantee and declaration has been annexed with the guidelines.
+
+ 
+
+ 
+ Fund Flow for the Centrally Sponsored Components:
+ 
+ 
+ The funds for Centrally Sponsored Components of the NLM Scheme under the submissions will be released to the State Governmentâ€™s RBI Account. Thereafter, the State Government need to transfer the fund to the Account of the State Nodal Agency / State Implementing Agency within 21 days and the State Share to be released within 40 days. Detailed procedure for handling of fund for CSS Scheme may be followed as per Department of Expenditure, Ministry of Finance Guidelines issued time to time in this regards. The State Nodal Agency / State Implementing Agency needs to open a dedicated bank account to receive funds under NLM Scheme and mapped with PFMS system.
+ 
+ 
+ Fund Flow for Other Central Sector Components for Central or State Government Agencies:
+ 
+ 
+ The fund flow for assistance under the NLM Scheme to be provided to the Central Government Agencies or State Government Agencies or Start Ups etc. shall follow the norms prescribed by the Department of Expenditure and General Financial Rules.
+ 
+
+ 
+ Mode of application for entrepreneurship project:
+ 
+ 
+ The application for entrepreneurship project and also the Central Sector projects will be accepted through online portal to be developed by the DAHD through Small Industries Development Banks of India (SIDBI). However, till the online portal becomes fully functional the application for taking benefit under the scheme may also be submitted manually to the State Implementing Agency as per the format annexed at Annexure V.
+ 
+
+ 
+ Submission of projects under Central Sector fodder seed multiplication sub-components:
+ 
+ 
+ The Central Government will incentivise for all categories of fodder seed production by ICAR, National Seed Corporation (NSC), Indian Farmers Fertilizer Cooperative Limited (IFFCO), Krishak Bharati Cooperative ( KRIBHCO), National Agricultural Cooperative Marketing Federation of India (NAFED) and other Central Agencies as well as State Agriculture Universities (SAU), State Government seed production corporations, public and private organizations, dairy cooperatives and milk federations, National Dairy Development Board (NDDB) and other organizations with good credibility.
+ 
+ 
+ The applications in respect of the State Agencies/ State Governments/ Institutions in the States and other credible agencies other than the Central Agencies shall submit their application through State Implementing Agencies like State Livestock Development Board or agencies identified by the State Government for National Livestock Mission.
+ 
+ 
+ However, in respect of the applications for Dairy Cooperatives and Milk Federations, the applications shall be submitted through NDDB. The NDDB, after evaluating those applications shall submit the same to the Department of Animal Husbandry and Dairying for funding. The assistance for fodder seed production by the Dairy Cooperatives and Milk Federation will be placed to the NDDB for further release to the Dairy Cooperatives and Milk Federations.
+ 
+
+
+ 
+ Ranking of the States for performance:
+ 
+ 
+ It has been decided to rank the States based on the performance in implementing the programmes under the National Livestock Mission. The parameters for the performance will be as under:
+ 
+ 
+ a) Number of units established under entrepreneurship programme. 
+ b) No. of jobs created through such entrepreneurship development. 
+ c) Quantity of fodder seed produced and improvement of fodder production. 
+ d) Number of farmers benefitted. 
+ e) Number of Livestock Insured under insurance programme. 
+ f) Number of innovative projects promoted and actually implemented. 
+ g) Creation of awareness amongst the farmers and youth for the scheme. 
+ h) Timely utilization of funds released by the Department as Central Share. 
+ i) Project implementation time. 
+ j) Timely release of State share. 
+ k) Increase in production of egg, meat and wool in the state. 
+ l) Increase in availability of good germplasm through entrepreneurship programme. 
+ 
+
+ 
+ Force Majeure
+ 
+ 
+ Extraordinary events or circumstances beyond human control such as events described as an act of God (like a natural calamity) or events such as a war, strike, public health emergency, riots, crimes (but not including negligence or wrong-doing, predictable/ seasonal rain and any other events specifically excluded). In such case the Department will examine the fate of the subsidy or incentivized amount provided to the beneficiaries or institutions as per the provision of law.
+ 
+
+ 
+ Residual
+ 
+ 
+ In case of change in control of the selected Applicant due to change in equity ownership or change in promoter entities, DAHD should be informed immediately.
+ 
+ 
+ To obviate any malpractices in the financial matters where disbursements are made to beneficiaries by the Government, it has been decided to provide a deterrent against corrupt practices for promotion of transparency and equity. Therefore, keeping in view the sensitivities involved in the process and taking cue from the instructions of the Central Vigilance Commission regarding adoption of an Integrity Pact in the matter of procurement, it has been decided to obtain undertaking(s) from Applicants under the Scheme.
+ 
+ 
+ Two formats of undertakings are enclosed as Annexure VIII and IX. These undertakings are to be furnished by Applicants, duly signed by himself or Authorized Signatory of the FPOs /FCOs/ JLGs / SHGs/ Section 8 companies depicting the designation along with authorization to do so.
+ 
+ 
+ The undertaking in Annexure VIII for confirming the compliance of integrity will be provided by Applicants after the submission of claims for disbursement of Incentive and in any case before release of funds. The release of Incentives shall be withheld until the above-mentioned undertaking is provided.
+ 
+ 
+ These guidelines shall be amended/ modified at any time during continuance of the Scheme and such amendment/ modifications shall be binding to all the Applicants, including the Selected Applicants, during the tenure of the Scheme.
+ 
+ 
+ All applicants need to sign the surety bond for operation of the project as per Annexure X attached to this Guidelines. 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ Documents
+ 
+
+
+ 
+ 
+ 
+ 
+ Sr. No 
+ Description 
+ Action 
+ 
+ 
+ 
+ 
+ 01 
+ Operational guidelines of NLM scheme (English version) 
+ 
+ View 
+ 
+ 
+ 
+ 02 
+ Operational guidelines of NLM scheme (Hindi version) 
+ 
+ View 
+ 
+
+
+ 
+ 
+ 03 
+ DO letter regarding the method of subsidy and quantum of loan to be taken for a particular project 
+ 
+ View 
+ 
+
+ 
+ 
+ 04 
+ Standard Operating Procedure for Release of Capital Subsidy vide notification dated August 22, 2022 
+ 
+ View 
+ 
+ 
+ 
+ 05 
+ Amendment in the Operational Guidelines vide notification dated December 28, 2022 
+ 
+ View 
+ 
+ 
+ 
+ 06 
+ Amendment in the Operational Guidelines vide notification dated May 02, 2023 
+ 
+ View 
+ 
+ 
+ 
+ 07 
+ Amendment in the Operational Guidelines vide notification dated June 14, 2023 
+ 
+ View 
+ 
+ 
+ 
+ 08 
+ Revised Standard Operating Procedure for Release of Capital Subsidy vide notification dated October 04, 2023 
+ 
+ View 
+ 
+ 
+ 
+ 09 
+ Revised Standard Operating Procedure for Release of Capital Subsidy (with CSNA arrangement) vide approval dated August 16, 2024 
+ 
+ View 
+ 
+ 
+ 
+ 10 
+ 
+ Comprehensive NLM Guidelines January, 2025
+ NEW 
+ 
+ 
+ View 
+ 
+ 
+ 
+ 11 
+ 
+ Standard Operating Procedure (SoP) for Recovery of Subsidy under National Livestock Mission-Entrepreneurship Development Program (NLM-EDP) and Revised Surety Bond
+ NEW 
+ 
+ 
+ View 
+ 
+ 
+ 
+ 12 
+ 
+ Revised Comprehensive NLM Guidelines
+ NEW 
+ 
+ 
+ View 
+ 
+ 
+
+ 
+ 13 
+ 
+ Extension of Timelines For Pending Approved cases 
+ Important: A. All beneficiaries who have availed the first installment of subsidy during FY 2022-23 to FY 2025-26 must complete their projects and submit all requisite documents as prescribed under the Scheme Guidelines by 31.12.2026 for release of the second installment of subsidy. Failing which, the project shall be liable for cancellation, and the beneficiary will be required to refund the subsidy amount already released along with a penalty at 10% interest per annum, as per the applicable guidelines. 
+
+ B. Those cases which have been approved by PAC on or before 31.03.2026 and have not received any installment need to complete the project by 31.12.2026 and submit all the requisite documents as prescribed under the Scheme Guidelines for release of subsidy in a single tranche. Failing which the projects will be canceled.
+
+ For both the categories no more extension of timeline will be given.
+ NEW 
+ 
+ 
+ View 
+ 
+ 
+ 
+ 14 
+ 
+ OM for clearing Pending cases
+ NEW 
+ 
+ 
+ View 
+ 
+ 
+ 
+ 15 
+ 
+ OM Return of Pending Proposal NLM-EDP
+ NEW 
+ 
+ 
+ View 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+
+ 
+ 
+ 
+
+
+
+ 
+ .footer-powered-logo {
+ vertical-align: middle;
+ height: 25px;
+ border-style: none;
+ }
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Disclaimer 
+ Privacy policy 
+ 
+ Terms and Conditions 
+ 
+ Visitors Count: 9529333 
+ 
+ 
+ 
+ Powered by : Udyamimitra Portal 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ $(function () {
+
+ HideWait();
+ window.addEventListener("beforeunload", function (e) {
+ //$('#lightbox1, #overlay').show();
+ });
+
+ //for (i = 0; i < history.length; i++);
+ //{
+ // history.pushState({ page: i + 1 }, "title 1", "#NoBack");
+ //}
+
+ //window.onhashchange = function (event) {
+ // window.location.hash = "#NoBack";
+ //};
+
+
+ window.history.forward();
+ function noBack() {
+ window.history.forward();
+ }
+
+ });
+
+
+ function GoBack() {
+ window.location = '/Login/LogOut';
+ }
+
+ //function ChangeLanguage(lang) {
+ // debugger
+ // $.ajax({
+ // url: ServerPath + 'Home/ChangeLanguage',
+ // data: { lang: lang },
+ // async: true,
+ // type: 'POST',
+ // success: function (response) {
+ // if (response.success == true) {
+ // location.reload();
+ // return;
+ // }
+ // }
+ // });
+ //}
+
+ 
+ 
+ 
+ 
+##### DetailedGuidelines
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ National Livestock Mission 
+
+
+
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+ 
+ var ProjectTitle = 'National Livestock Mission';
+ var currPageNo = "1";
+ var maxPageNo = "0";
+ var ServerPath = 'https://nlm.udyamimitra.in/';
+ var AllowedFiles = [{"AllowedFileId":1,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":2,"MinSize":0},{"AllowedFileId":2,"FileType":"pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":10,"MinSize":0},{"AllowedFileId":3,"FileType":"doc","MIMEType":"application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"doc,docx","Size":10,"MinSize":0},{"AllowedFileId":4,"FileType":"xls","MIMEType":"text/csv,application/excel,application/x-excel,application/x-msexcel","Extensions":"xls,xlsx,csv","Size":10,"MinSize":0},{"AllowedFileId":5,"FileType":"cshtml","MIMEType":"application/octet-stream","Extensions":"cshtml","Size":1,"MinSize":0},{"AllowedFileId":6,"FileType":"all","MIMEType":"application/x-zip-compressed,application/octet-stream,application/x-tar","Extensions":"zip,rar,tar,pdf,doc,docx,xls,xlsx,csv,png,jpg,jpeg,bmp","Size":10,"MinSize":0},{"AllowedFileId":7,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":5,"MinSize":0},{"AllowedFileId":8,"FileType":"pdf/doc","MIMEType":"application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx","Size":10,"MinSize":0},{"AllowedFileId":9,"FileType":"bigimage","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":13,"MinSize":1},{"AllowedFileId":10,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":0.25,"MinSize":0},{"AllowedFileId":11,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":0.25,"MinSize":0},{"AllowedFileId":12,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":10,"MinSize":0},{"AllowedFileId":13,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/pjpeg","Extensions":"png,jpg,jpeg,pdf","Size":1,"MinSize":0},{"AllowedFileId":14,"FileType":"xml","MIMEType":"text/octet-stream","Extensions":"application/xml,text/xml","Size":1,"MinSize":0},{"AllowedFileId":15,"FileType":"scf/pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":25,"MinSize":0},{"AllowedFileId":16,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":5,"MinSize":0},{"AllowedFileId":17,"FileType":"pdf/doc/image/ppt","MIMEType":"officedocument.presentationml.presentation","Extensions":"pdf,doc,docx,jpg,ppt,pptx","Size":10,"MinSize":0}];
+ 
+
+ 
+ 
+ 
+ .layout-container-full {
+ max-width: 100% !important;
+ }
+ .layout-navbar-display {
+ display: -webkit-box;
+ }
+ .layout-nav-row {
+ background-color: #FFFFFF;
+ border-top: 1px solid #CCCCCC;
+ }
+ .layout-nav-justify {
+ justify-content: space-between !important;
+ }
+ .layout-scheme-nowrap {
+ white-space: nowrap;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Navbar -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+
+ 
+ 
+ <a class="nav-link dropdown-toggle scheme-toggle layout-scheme-nowrap" href="#" id="navbarDropdown"
+ role="button" data-bs-toggle="dropdown" aria-haspopup="true"
+ aria-expanded="false">Schemes Instructions 
+ 
+ Scheme Details 
+ Operational Guidelines 
+ Detailed guidelines for Sub-Mission 
+
+ List of Suppliers for various Inputs 
+ 
+ Application Steps
+ 
+ 
+ Document Formats 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PAC Minutes 
+ 
+ 
+ Lender Instructions 
+ 
+
+ 
+ FAQ 
+ 
+ 
+ What's New 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+
+
+
+
+ 
+
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+ .mainheader {
+ font-size: 18px;
+ background-color: #F3ECE5;
+ }
+
+ .subheader {
+ color: #8C4200 !important;
+ font-size: 16px !important;
+ font-family: SF-Pro-Text !important;
+ font-weight: bold !important;
+ }
+
+ .downarrow {
+ content: url('../../images/downaerrow.png');
+ }
+
+ .Uparrow {
+ content: url('../../images/UpArrow.png');
+ }
+
+ a:hover {
+ color: #8C4200;
+ }
+
+ .detailed-guidelines-heading { color: #444; }
+ .detailed-guidelines-card-header { background-color: #8C4200; }
+ .detailed-guidelines-link { color: #8C4200; }
+ 
+ 
+ 
+ 
+ 
+
+ 
+ .scheme-sidebar-title {
+ color: #444;
+ }
+ .scheme-sidebar-list {
+ margin: 0;
+ padding: 0;
+ }
+ .scheme-sidebar-link {
+ color: #8C4200;
+ }
+ 
+ 
+ Scheme Instructions 
+ 
+ 
+ 
+ Scheme Details
+ 
+ 
+ 
+ 
+ Operational Guidelines Document
+ 
+ 
+ 
+ 
+ Detailed Guidelines for Sub-Mission
+ 
+ 
+ 
+ 
+ 
+ List of Suppliers for various Inputs
+ 
+ 
+ 
+ 
+ Application Steps
+ 
+ 
+ 
+ 
+ 
+ Document Formats
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ $(function () {
+ var x = window.location + '';
+ x = x.replace(ServerPath, '/');
+ $('div.side-nav a[href="' + x + '"]').addClass('active-link');
+ var text = $('div.side-nav a[href="' + x + '"]').html();
+ $('div.side-nav a[href="' + x + '"]').html(' ' + text);
+ });
+ 
+ 
+
+ 
+ 
+ 
+ Detailed guidelines for Sub-mission
+ 
+ 
+ 
+ 
+ 
+ Sub-Mission under National Livestock Mission
+ 
+ 
+ 
+ 
+ (a) Sub-mission on Breed Development of Livestock and Poultry 
+ 
+ 
+ 
+ (b) Sub-mission on Feed and Fodder Development 
+ 
+ 
+ 
+ (c) Sub Mission on Innovation and Extension 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+ 
+ .footer-powered-logo {
+ vertical-align: middle;
+ height: 25px;
+ border-style: none;
+ }
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Disclaimer 
+ Privacy policy 
+ 
+ Terms and Conditions 
+ 
+ Visitors Count: 9529334 
+ 
+ 
+ 
+ Powered by : Udyamimitra Portal 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ $(function () {
+
+ HideWait();
+ window.addEventListener("beforeunload", function (e) {
+ //$('#lightbox1, #overlay').show();
+ });
+
+ //for (i = 0; i < history.length; i++);
+ //{
+ // history.pushState({ page: i + 1 }, "title 1", "#NoBack");
+ //}
+
+ //window.onhashchange = function (event) {
+ // window.location.hash = "#NoBack";
+ //};
+
+
+ window.history.forward();
+ function noBack() {
+ window.history.forward();
+ }
+
+ });
+
+
+ function GoBack() {
+ window.location = '/Login/LogOut';
+ }
+
+ //function ChangeLanguage(lang) {
+ // debugger
+ // $.ajax({
+ // url: ServerPath + 'Home/ChangeLanguage',
+ // data: { lang: lang },
+ // async: true,
+ // type: 'POST',
+ // success: function (response) {
+ // if (response.success == true) {
+ // location.reload();
+ // return;
+ // }
+ // }
+ // });
+ //}
+
+ 
+ 
+ 
+ 
+##### Documents
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ National Livestock Mission 
+
+
+
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+ 
+ var ProjectTitle = 'National Livestock Mission';
+ var currPageNo = "1";
+ var maxPageNo = "0";
+ var ServerPath = 'https://nlm.udyamimitra.in/';
+ var AllowedFiles = [{"AllowedFileId":1,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":2,"MinSize":0},{"AllowedFileId":2,"FileType":"pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":10,"MinSize":0},{"AllowedFileId":3,"FileType":"doc","MIMEType":"application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"doc,docx","Size":10,"MinSize":0},{"AllowedFileId":4,"FileType":"xls","MIMEType":"text/csv,application/excel,application/x-excel,application/x-msexcel","Extensions":"xls,xlsx,csv","Size":10,"MinSize":0},{"AllowedFileId":5,"FileType":"cshtml","MIMEType":"application/octet-stream","Extensions":"cshtml","Size":1,"MinSize":0},{"AllowedFileId":6,"FileType":"all","MIMEType":"application/x-zip-compressed,application/octet-stream,application/x-tar","Extensions":"zip,rar,tar,pdf,doc,docx,xls,xlsx,csv,png,jpg,jpeg,bmp","Size":10,"MinSize":0},{"AllowedFileId":7,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":5,"MinSize":0},{"AllowedFileId":8,"FileType":"pdf/doc","MIMEType":"application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx","Size":10,"MinSize":0},{"AllowedFileId":9,"FileType":"bigimage","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":13,"MinSize":1},{"AllowedFileId":10,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":0.25,"MinSize":0},{"AllowedFileId":11,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":0.25,"MinSize":0},{"AllowedFileId":12,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":10,"MinSize":0},{"AllowedFileId":13,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/pjpeg","Extensions":"png,jpg,jpeg,pdf","Size":1,"MinSize":0},{"AllowedFileId":14,"FileType":"xml","MIMEType":"text/octet-stream","Extensions":"application/xml,text/xml","Size":1,"MinSize":0},{"AllowedFileId":15,"FileType":"scf/pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":25,"MinSize":0},{"AllowedFileId":16,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":5,"MinSize":0},{"AllowedFileId":17,"FileType":"pdf/doc/image/ppt","MIMEType":"officedocument.presentationml.presentation","Extensions":"pdf,doc,docx,jpg,ppt,pptx","Size":10,"MinSize":0}];
+ 
+
+ 
+ 
+ 
+ .layout-container-full {
+ max-width: 100% !important;
+ }
+ .layout-navbar-display {
+ display: -webkit-box;
+ }
+ .layout-nav-row {
+ background-color: #FFFFFF;
+ border-top: 1px solid #CCCCCC;
+ }
+ .layout-nav-justify {
+ justify-content: space-between !important;
+ }
+ .layout-scheme-nowrap {
+ white-space: nowrap;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Navbar -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+
+ 
+ 
+ <a class="nav-link dropdown-toggle scheme-toggle layout-scheme-nowrap" href="#" id="navbarDropdown"
+ role="button" data-bs-toggle="dropdown" aria-haspopup="true"
+ aria-expanded="false">Schemes Instructions 
+ 
+ Scheme Details 
+ Operational Guidelines 
+ Detailed guidelines for Sub-Mission 
+
+ List of Suppliers for various Inputs 
+ 
+ Application Steps
+ 
+ 
+ Document Formats 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PAC Minutes 
+ 
+ 
+ Lender Instructions 
+ 
+
+ 
+ FAQ 
+ 
+ 
+ What's New 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+
+
+
+
+ 
+
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+ 
+ /*.footer-wrap {
+ background: #0372BB;
+ padding: 10px 0px;
+ position: fixed;
+ width: 100%;
+ bottom: 0px;
+ z-index: 9999;
+ }*/
+ .doc-sr-col { width: 10%; }
+ .doc-view-link { color: #8C4200; }
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ .scheme-sidebar-title {
+ color: #444;
+ }
+ .scheme-sidebar-list {
+ margin: 0;
+ padding: 0;
+ }
+ .scheme-sidebar-link {
+ color: #8C4200;
+ }
+ 
+ 
+ Scheme Instructions 
+ 
+ 
+ 
+ Scheme Details
+ 
+ 
+ 
+ 
+ Operational Guidelines Document
+ 
+ 
+ 
+ 
+ Detailed Guidelines for Sub-Mission
+ 
+ 
+ 
+ 
+ 
+ List of Suppliers for various Inputs
+ 
+ 
+ 
+ 
+ Application Steps
+ 
+ 
+ 
+ 
+ 
+ Document Formats
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ $(function () {
+ var x = window.location + '';
+ x = x.replace(ServerPath, '/');
+ $('div.side-nav a[href="' + x + '"]').addClass('active-link');
+ var text = $('div.side-nav a[href="' + x + '"]').html();
+ $('div.side-nav a[href="' + x + '"]').html(' ' + text);
+ });
+ 
+ 
+
+ 
+ 
+ 
+ Document Formats
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Sr. No 
+ Description 
+ Action 
+ 
+ 
+ 
+ 
+ 01 
+ Bank Guarantee 
+ View 
+ 
+ 
+ 02 
+ Performa For Integrity Compliance 
+ View 
+ 
+ 
+ 03 
+ Surety Bond 
+ View 
+ 
+ 
+ 04 
+ Undertaking From Applicant For Bank Guarantee 
+ View 
+ 
+ 
+ 05 
+ Declaration in the case of existing site pictures 
+ View 
+ 
+ 
+ 06 
+ Abstract of bills for capital expenditure 
+ View 
+ 
+ 
+ 07 
+ Model DPR of Feed Fodder 
+ View 
+ 
+ 
+ 08 
+ Model DPR of Goat Sheep 
+ View 
+ 
+ 
+ 09 
+ Model DPR of Pig 
+ View 
+ 
+ 
+ 10 
+ Model DPR of Rural Poultry breed development unit 1000 Female 100 Male under NLM Entrepreneurship Development Programme 
+ View 
+ 
+ 
+ 11 
+ Declaration for Land Lease Agreement from Blood Relation 
+ View 
+ 
+ 
+ 12 
+ NLM Project Completion Board Format 
+ View 
+ 
+ 
+ 13 
+ Model DPR_of camel 100+10 
+ View 
+ 
+ 
+ 14 
+ Model DPR_of camel 50+5 
+ View 
+ 
+ 
+ 15 
+ Model DPR_of camel 10+1 Non Pastoralist 
+ View 
+ 
+ 
+ 16 
+ Model DPR_of camel 10+1 - PASTORALIST 
+ View 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+
+
+ 
+ .footer-powered-logo {
+ vertical-align: middle;
+ height: 25px;
+ border-style: none;
+ }
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Disclaimer 
+ Privacy policy 
+ 
+ Terms and Conditions 
+ 
+ Visitors Count: 9529335 
+ 
+ 
+ 
+ Powered by : Udyamimitra Portal 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ $(function () {
+
+ HideWait();
+ window.addEventListener("beforeunload", function (e) {
+ //$('#lightbox1, #overlay').show();
+ });
+
+ //for (i = 0; i < history.length; i++);
+ //{
+ // history.pushState({ page: i + 1 }, "title 1", "#NoBack");
+ //}
+
+ //window.onhashchange = function (event) {
+ // window.location.hash = "#NoBack";
+ //};
+
+
+ window.history.forward();
+ function noBack() {
+ window.history.forward();
+ }
+
+ });
+
+
+ function GoBack() {
+ window.location = '/Login/LogOut';
+ }
+
+ //function ChangeLanguage(lang) {
+ // debugger
+ // $.ajax({
+ // url: ServerPath + 'Home/ChangeLanguage',
+ // data: { lang: lang },
+ // async: true,
+ // type: 'POST',
+ // success: function (response) {
+ // if (response.success == true) {
+ // location.reload();
+ // return;
+ // }
+ // }
+ // });
+ //}
+
+ 
+ 
+ 
+ 
+##### PreApplication
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ National Livestock Mission 
+
+
+
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+ 
+ var ProjectTitle = 'National Livestock Mission';
+ var currPageNo = "1";
+ var maxPageNo = "0";
+ var ServerPath = 'https://nlm.udyamimitra.in/';
+ var AllowedFiles = [{"AllowedFileId":1,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":2,"MinSize":0},{"AllowedFileId":2,"FileType":"pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":10,"MinSize":0},{"AllowedFileId":3,"FileType":"doc","MIMEType":"application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"doc,docx","Size":10,"MinSize":0},{"AllowedFileId":4,"FileType":"xls","MIMEType":"text/csv,application/excel,application/x-excel,application/x-msexcel","Extensions":"xls,xlsx,csv","Size":10,"MinSize":0},{"AllowedFileId":5,"FileType":"cshtml","MIMEType":"application/octet-stream","Extensions":"cshtml","Size":1,"MinSize":0},{"AllowedFileId":6,"FileType":"all","MIMEType":"application/x-zip-compressed,application/octet-stream,application/x-tar","Extensions":"zip,rar,tar,pdf,doc,docx,xls,xlsx,csv,png,jpg,jpeg,bmp","Size":10,"MinSize":0},{"AllowedFileId":7,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":5,"MinSize":0},{"AllowedFileId":8,"FileType":"pdf/doc","MIMEType":"application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx","Size":10,"MinSize":0},{"AllowedFileId":9,"FileType":"bigimage","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":13,"MinSize":1},{"AllowedFileId":10,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":0.25,"MinSize":0},{"AllowedFileId":11,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":0.25,"MinSize":0},{"AllowedFileId":12,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":10,"MinSize":0},{"AllowedFileId":13,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/pjpeg","Extensions":"png,jpg,jpeg,pdf","Size":1,"MinSize":0},{"AllowedFileId":14,"FileType":"xml","MIMEType":"text/octet-stream","Extensions":"application/xml,text/xml","Size":1,"MinSize":0},{"AllowedFileId":15,"FileType":"scf/pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":25,"MinSize":0},{"AllowedFileId":16,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":5,"MinSize":0},{"AllowedFileId":17,"FileType":"pdf/doc/image/ppt","MIMEType":"officedocument.presentationml.presentation","Extensions":"pdf,doc,docx,jpg,ppt,pptx","Size":10,"MinSize":0}];
+ 
+
+ 
+ 
+ 
+ .layout-container-full {
+ max-width: 100% !important;
+ }
+ .layout-navbar-display {
+ display: -webkit-box;
+ }
+ .layout-nav-row {
+ background-color: #FFFFFF;
+ border-top: 1px solid #CCCCCC;
+ }
+ .layout-nav-justify {
+ justify-content: space-between !important;
+ }
+ .layout-scheme-nowrap {
+ white-space: nowrap;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Navbar -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+
+ 
+ 
+ <a class="nav-link dropdown-toggle scheme-toggle layout-scheme-nowrap" href="#" id="navbarDropdown"
+ role="button" data-bs-toggle="dropdown" aria-haspopup="true"
+ aria-expanded="false">Schemes Instructions 
+ 
+ Scheme Details 
+ Operational Guidelines 
+ Detailed guidelines for Sub-Mission 
+
+ List of Suppliers for various Inputs 
+ 
+ Application Steps
+ 
+ 
+ Document Formats 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PAC Minutes 
+ 
+ 
+ Lender Instructions 
+ 
+
+ 
+ FAQ 
+ 
+ 
+ What's New 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+
+
+
+
+ 
+
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+ .preapp-heading { color: #444; }
+ .preapp-card-header { background-color: #8C4200; }
+ .preapp-flex { display: flex; }
+ .preapp-step-color { color: #8C4200; }
+ 
+ 
+ 
+ 
+ 
+
+ 
+ .scheme-sidebar-title {
+ color: #444;
+ }
+ .scheme-sidebar-list {
+ margin: 0;
+ padding: 0;
+ }
+ .scheme-sidebar-link {
+ color: #8C4200;
+ }
+ 
+ 
+ Scheme Instructions 
+ 
+ 
+ 
+ Scheme Details
+ 
+ 
+ 
+ 
+ Operational Guidelines Document
+ 
+ 
+ 
+ 
+ Detailed Guidelines for Sub-Mission
+ 
+ 
+ 
+ 
+ 
+ List of Suppliers for various Inputs
+ 
+ 
+ 
+ 
+ Application Steps
+ 
+ 
+ 
+ 
+ 
+ Document Formats
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ $(function () {
+ var x = window.location + '';
+ x = x.replace(ServerPath, '/');
+ $('div.side-nav a[href="' + x + '"]').addClass('active-link');
+ var text = $('div.side-nav a[href="' + x + '"]').html();
+ $('div.side-nav a[href="' + x + '"]').html(' ' + text);
+ });
+ 
+ 
+
+ 
+ 
+ 
+ Application Steps
+ 
+ 
+ 
+ 
+ 
+ understand the process for availing loan
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 01. Online Application Form 
+ 
+ Properly understand the information & documents required to fill online application form (LAF) under the Scheme. Keep all the information & documents ready before you start the application process.
+ 
+ 
+ View/Download Application form
+ 
+ 
+ View/Download list of required documents
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2. Screening of application by State Implementing Agency (SIA) 
+ SIA will scrutinize the submitted application and will recommend the application of the entrepreneurs/ eligible entities to avail balance financing for the project through scheduled banks or financial institutions like National Cooperative Development Corporation (NCDC) etc. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 3. Loan sanction by Lender 
+ After the recommendation of the project by SIA, the same will be considered by the bank or financial institutions for financing. Lender will pick the application along with all the documents from the portal and will approve the loan after examining the project/ documents submitted by applicant and completing their internal deligent process. After sanctioning the loan, Lender will upload sanction letter on the portal. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 4. Recommendation from State Level Executive Committee (SLEC) 
+ Once the bank or financial institution sanction the project, SIA shall place the same in SLEC for recommending the application to the Central Government (Department of Animal Husbandry & Dairying). 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 5. Approval of subsidy by DAHD 
+ 
+ DAHD will approve the subsidy and will mark the approval of the same on portal. 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 6. Disbursement and release of subsidy 
+ After compliance of terms and conditions mentioned in the sanction letter, lender will disburse the loan amount to the beneficiary. fund the subsidy amount for the approved projects through Small Industries Development Bank of India (SIDBI) to the lending Bank or financial institutions as the case may be to release the subsidy to Beneficiaries. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+
+ 
+ .footer-powered-logo {
+ vertical-align: middle;
+ height: 25px;
+ border-style: none;
+ }
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Disclaimer 
+ Privacy policy 
+ 
+ Terms and Conditions 
+ 
+ Visitors Count: 9529336 
+ 
+ 
+ 
+ Powered by : Udyamimitra Portal 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ $(function () {
+
+ HideWait();
+ window.addEventListener("beforeunload", function (e) {
+ //$('#lightbox1, #overlay').show();
+ });
+
+ //for (i = 0; i < history.length; i++);
+ //{
+ // history.pushState({ page: i + 1 }, "title 1", "#NoBack");
+ //}
+
+ //window.onhashchange = function (event) {
+ // window.location.hash = "#NoBack";
+ //};
+
+
+ window.history.forward();
+ function noBack() {
+ window.history.forward();
+ }
+
+ });
+
+
+ function GoBack() {
+ window.location = '/Login/LogOut';
+ }
+
+ //function ChangeLanguage(lang) {
+ // debugger
+ // $.ajax({
+ // url: ServerPath + 'Home/ChangeLanguage',
+ // data: { lang: lang },
+ // async: true,
+ // type: 'POST',
+ // success: function (response) {
+ // if (response.success == true) {
+ // location.reload();
+ // return;
+ // }
+ // }
+ // });
+ //}
+
+ 
+ 
+ 
+ 
+##### LenderInstructions
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ National Livestock Mission 
+
+
+
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+ 
+ var ProjectTitle = 'National Livestock Mission';
+ var currPageNo = "1";
+ var maxPageNo = "0";
+ var ServerPath = 'https://nlm.udyamimitra.in/';
+ var AllowedFiles = [{"AllowedFileId":1,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":2,"MinSize":0},{"AllowedFileId":2,"FileType":"pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":10,"MinSize":0},{"AllowedFileId":3,"FileType":"doc","MIMEType":"application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"doc,docx","Size":10,"MinSize":0},{"AllowedFileId":4,"FileType":"xls","MIMEType":"text/csv,application/excel,application/x-excel,application/x-msexcel","Extensions":"xls,xlsx,csv","Size":10,"MinSize":0},{"AllowedFileId":5,"FileType":"cshtml","MIMEType":"application/octet-stream","Extensions":"cshtml","Size":1,"MinSize":0},{"AllowedFileId":6,"FileType":"all","MIMEType":"application/x-zip-compressed,application/octet-stream,application/x-tar","Extensions":"zip,rar,tar,pdf,doc,docx,xls,xlsx,csv,png,jpg,jpeg,bmp","Size":10,"MinSize":0},{"AllowedFileId":7,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":5,"MinSize":0},{"AllowedFileId":8,"FileType":"pdf/doc","MIMEType":"application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx","Size":10,"MinSize":0},{"AllowedFileId":9,"FileType":"bigimage","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":13,"MinSize":1},{"AllowedFileId":10,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":0.25,"MinSize":0},{"AllowedFileId":11,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":0.25,"MinSize":0},{"AllowedFileId":12,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":10,"MinSize":0},{"AllowedFileId":13,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/pjpeg","Extensions":"png,jpg,jpeg,pdf","Size":1,"MinSize":0},{"AllowedFileId":14,"FileType":"xml","MIMEType":"text/octet-stream","Extensions":"application/xml,text/xml","Size":1,"MinSize":0},{"AllowedFileId":15,"FileType":"scf/pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":25,"MinSize":0},{"AllowedFileId":16,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":5,"MinSize":0},{"AllowedFileId":17,"FileType":"pdf/doc/image/ppt","MIMEType":"officedocument.presentationml.presentation","Extensions":"pdf,doc,docx,jpg,ppt,pptx","Size":10,"MinSize":0}];
+ 
+
+ 
+ 
+ 
+ .layout-container-full {
+ max-width: 100% !important;
+ }
+ .layout-navbar-display {
+ display: -webkit-box;
+ }
+ .layout-nav-row {
+ background-color: #FFFFFF;
+ border-top: 1px solid #CCCCCC;
+ }
+ .layout-nav-justify {
+ justify-content: space-between !important;
+ }
+ .layout-scheme-nowrap {
+ white-space: nowrap;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Navbar -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+
+ 
+ 
+ <a class="nav-link dropdown-toggle scheme-toggle layout-scheme-nowrap" href="#" id="navbarDropdown"
+ role="button" data-bs-toggle="dropdown" aria-haspopup="true"
+ aria-expanded="false">Schemes Instructions 
+ 
+ Scheme Details 
+ Operational Guidelines 
+ Detailed guidelines for Sub-Mission 
+
+ List of Suppliers for various Inputs 
+ 
+ Application Steps
+ 
+ 
+ Document Formats 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PAC Minutes 
+ 
+ 
+ Lender Instructions 
+ 
+
+ 
+ FAQ 
+ 
+ 
+ What's New 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+
+
+
+
+ 
+
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+ 
+ .lender-card-header { background-color: #8C4200; }
+ .lender-view-link { color: #8C4200; }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Lender Instructions
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ Sr. No 
+ Description 
+ Action 
+ 
+ 
+ 
+ 
+ 
+ 01 
+ New Lender Onboarding 
+ 
+ View 
+ 
+ 
+ 
+ 02 
+ Manual for Lender Onboarding on Portal 
+ 
+ View 
+ 
+ 
+ 
+ 
+ 03 
+ Manual for Lender Bulk Onboarding on Portal 
+ 
+ View 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+ .footer-powered-logo {
+ vertical-align: middle;
+ height: 25px;
+ border-style: none;
+ }
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Disclaimer 
+ Privacy policy 
+ 
+ Terms and Conditions 
+ 
+ Visitors Count: 9529337 
+ 
+ 
+ 
+ Powered by : Udyamimitra Portal 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ $(function () {
+
+ HideWait();
+ window.addEventListener("beforeunload", function (e) {
+ //$('#lightbox1, #overlay').show();
+ });
+
+ //for (i = 0; i < history.length; i++);
+ //{
+ // history.pushState({ page: i + 1 }, "title 1", "#NoBack");
+ //}
+
+ //window.onhashchange = function (event) {
+ // window.location.hash = "#NoBack";
+ //};
+
+
+ window.history.forward();
+ function noBack() {
+ window.history.forward();
+ }
+
+ });
+
+
+ function GoBack() {
+ window.location = '/Login/LogOut';
+ }
+
+ //function ChangeLanguage(lang) {
+ // debugger
+ // $.ajax({
+ // url: ServerPath + 'Home/ChangeLanguage',
+ // data: { lang: lang },
+ // async: true,
+ // type: 'POST',
+ // success: function (response) {
+ // if (response.success == true) {
+ // location.reload();
+ // return;
+ // }
+ // }
+ // });
+ //}
+
+ 
+ 
+ 
+ 
+##### WhatsNew
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ National Livestock Mission 
+
+
+
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+ 
+ var ProjectTitle = 'National Livestock Mission';
+ var currPageNo = "1";
+ var maxPageNo = "0";
+ var ServerPath = 'https://nlm.udyamimitra.in/';
+ var AllowedFiles = [{"AllowedFileId":1,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":2,"MinSize":0},{"AllowedFileId":2,"FileType":"pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":10,"MinSize":0},{"AllowedFileId":3,"FileType":"doc","MIMEType":"application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"doc,docx","Size":10,"MinSize":0},{"AllowedFileId":4,"FileType":"xls","MIMEType":"text/csv,application/excel,application/x-excel,application/x-msexcel","Extensions":"xls,xlsx,csv","Size":10,"MinSize":0},{"AllowedFileId":5,"FileType":"cshtml","MIMEType":"application/octet-stream","Extensions":"cshtml","Size":1,"MinSize":0},{"AllowedFileId":6,"FileType":"all","MIMEType":"application/x-zip-compressed,application/octet-stream,application/x-tar","Extensions":"zip,rar,tar,pdf,doc,docx,xls,xlsx,csv,png,jpg,jpeg,bmp","Size":10,"MinSize":0},{"AllowedFileId":7,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":5,"MinSize":0},{"AllowedFileId":8,"FileType":"pdf/doc","MIMEType":"application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx","Size":10,"MinSize":0},{"AllowedFileId":9,"FileType":"bigimage","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":13,"MinSize":1},{"AllowedFileId":10,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":0.25,"MinSize":0},{"AllowedFileId":11,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":0.25,"MinSize":0},{"AllowedFileId":12,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":10,"MinSize":0},{"AllowedFileId":13,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/pjpeg","Extensions":"png,jpg,jpeg,pdf","Size":1,"MinSize":0},{"AllowedFileId":14,"FileType":"xml","MIMEType":"text/octet-stream","Extensions":"application/xml,text/xml","Size":1,"MinSize":0},{"AllowedFileId":15,"FileType":"scf/pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":25,"MinSize":0},{"AllowedFileId":16,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":5,"MinSize":0},{"AllowedFileId":17,"FileType":"pdf/doc/image/ppt","MIMEType":"officedocument.presentationml.presentation","Extensions":"pdf,doc,docx,jpg,ppt,pptx","Size":10,"MinSize":0}];
+ 
+
+ 
+ 
+ 
+ .layout-container-full {
+ max-width: 100% !important;
+ }
+ .layout-navbar-display {
+ display: -webkit-box;
+ }
+ .layout-nav-row {
+ background-color: #FFFFFF;
+ border-top: 1px solid #CCCCCC;
+ }
+ .layout-nav-justify {
+ justify-content: space-between !important;
+ }
+ .layout-scheme-nowrap {
+ white-space: nowrap;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Navbar -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+
+ 
+ 
+ <a class="nav-link dropdown-toggle scheme-toggle layout-scheme-nowrap" href="#" id="navbarDropdown"
+ role="button" data-bs-toggle="dropdown" aria-haspopup="true"
+ aria-expanded="false">Schemes Instructions 
+ 
+ Scheme Details 
+ Operational Guidelines 
+ Detailed guidelines for Sub-Mission 
+
+ List of Suppliers for various Inputs 
+ 
+ Application Steps
+ 
+ 
+ Document Formats 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PAC Minutes 
+ 
+ 
+ Lender Instructions 
+ 
+
+ 
+ FAQ 
+ 
+ 
+ What's New 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+
+
+
+
+ 
+
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+
+ 
+ .mainheader {
+ font-size: 18px;
+ background-color: #F3ECE5;
+ color: #333333;
+ }
+
+ .FAQ .collapsed {
+ background: #F3ECE5;
+ }
+
+ .paddingnone {
+ padding: 0px !important;
+ }
+
+ .subheader {
+ color: #8C4200 !important;
+ font-size: 16px !important;
+ font-family: SF-Pro-Text !important;
+ font-weight: bold !important;
+ }
+
+ .downarrow {
+ content: url('../../images/downaerrow.png');
+ }
+
+ .Uparrow {
+ content: url('../../images/UpArrow.png');
+ }
+
+ .FAQ .accordion .arrow-header:after {
+ font-family: 'FontAwesome';
+ content: "\f068";
+ float: right;
+ padding-top: 6px;
+ /* background: #8C4200;
+ color: #FFFFFF;*/
+ }
+
+ .FAQ .accordion .arrow-header.collapsed:after {
+ /* symbol for "collapsed" panels */
+ content: "\f067";
+ padding-top: 6px;
+ }
+ .whatsnew-section { padding-bottom: 30%; }
+ .whatsnew-card { border: none; }
+ 
+
+
+
+
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ What's New
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 03/09/2022 Wednesday
+ 
+ 
+
+ 
+ 
+ 
+ DO letter regarding the method of subsidy and quantum of loan to be taken for a particular project has been uploaded under Operational Guidelines Tab.
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 18/01/2023 Wednesday
+ 
+ 
+
+ 
+ 
+ 
+ DAHD vide its order dated December 28, 2022 has approved the amendment in the operational guidelines of National Livestock Mission. For more information, Please refer the Amendment order under Operational guidelines Document tab.
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+
+ 
+
+
+
+ 
+ .footer-powered-logo {
+ vertical-align: middle;
+ height: 25px;
+ border-style: none;
+ }
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Disclaimer 
+ Privacy policy 
+ 
+ Terms and Conditions 
+ 
+ Visitors Count: 9529338 
+ 
+ 
+ 
+ Powered by : Udyamimitra Portal 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ $(function () {
+
+ HideWait();
+ window.addEventListener("beforeunload", function (e) {
+ //$('#lightbox1, #overlay').show();
+ });
+
+ //for (i = 0; i < history.length; i++);
+ //{
+ // history.pushState({ page: i + 1 }, "title 1", "#NoBack");
+ //}
+
+ //window.onhashchange = function (event) {
+ // window.location.hash = "#NoBack";
+ //};
+
+
+ window.history.forward();
+ function noBack() {
+ window.history.forward();
+ }
+
+ });
+
+
+ function GoBack() {
+ window.location = '/Login/LogOut';
+ }
+
+ //function ChangeLanguage(lang) {
+ // debugger
+ // $.ajax({
+ // url: ServerPath + 'Home/ChangeLanguage',
+ // data: { lang: lang },
+ // async: true,
+ // type: 'POST',
+ // success: function (response) {
+ // if (response.success == true) {
+ // location.reload();
+ // return;
+ // }
+ // }
+ // });
+ //}
+
+ 
+ 
+ 
+ 

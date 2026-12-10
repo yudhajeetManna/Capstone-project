@@ -1,0 +1,70 @@
+{
+  "title": "List of MSME Registered Units under UDYAM",
+  "resource_url": "https://www.data.gov.in/resource/list-msme-registered-units-under-udyam",
+  "resource_uuid": "8b68ae56-84cf-4728-a0a6-1be11028dea7",
+  "catalog_title": " UDYAM Registration (MSME Registration)",
+  "catalog_url": "https://www.data.gov.in/catalog/udyam-registration-msme-registration",
+  "catalog_uuid": "0536e86e-3751-4054-84e5-e257d4c94477",
+  "publisher_ministry": "Ministry of Micro, Small and Medium Enterprises (org field returned by API); catalog 'UDYAM Registration (MSME Registration)'",
+  "source_note_as_shown": "",
+  "reference_url": null,
+  "published_date_as_shown": {
+    "resource_published_epoch": "1716983266",
+    "resource_published_iso": "2024-05-29",
+    "catalog_published_epoch": "1635768144",
+    "catalog_published_iso": "2021-11-01",
+    "updated_date_resource": "10/12/2026",
+    "updated_date_catalog": "10/12/2026"
+  },
+  "frequency": "Daily",
+  "granularity": "Daily",
+  "sector": "Industries, Medium, Micro, Small Scale",
+  "jurisdiction": "All India",
+  "file_format": "text/csv",
+  "file_size_bytes_as_shown": "3681",
+  "api_available_flag": "1",
+  "direct_file_url_as_shown_in_page": "https://www.data.gov.in/files/ogd20/ogdpv2dms/s3fs-public/udyamsampledata.csv",
+  "api_download_url_pattern": "https://api.data.gov.in/resource/8b68ae56-84cf-4728-a0a6-1be11028dea7?api-key=<YOUR_KEY>&format=csv&offset=0&limit=all",
+  "licence": {
+    "name": "Government Open Data License - India (GODL-India)",
+    "url": "https://data.gov.in/government-open-data-license-india",
+    "gazette_pdf": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "local_copy": "GODL_India_Gazette_Notification.pdf",
+    "attribution_template": "Published under Government Open Data License - India: https://data.gov.in/government-open-data-license-india"
+  },
+  "columns": [
+    "LG_ST_Code",
+    "State",
+    "LG_DT_Code",
+    "District",
+    "Pincode",
+    "RegistrationDate",
+    "EnterpriseName",
+    "CommunicationAddress",
+    "Activities"
+  ],
+  "download_status": "INTENTIONALLY NOT DOWNLOADED. This resource is enterprise-level (one row per registered MSME, including EnterpriseName and CommunicationAddress). Only metadata, the column list and the record count were recorded. Unit-level / personally identifying rows were not retrieved, stored, or used for ML training. One single-record probe (limit=1) was made against the API URL that data.gov.in itself embeds in the public resource page, solely to read the 'total' record count and field list; the returned record was discarded and is not saved.",
+  "row_count": null,
+  "retrieved_on": "2026-12-10",
+  "record_count_total_from_api": 46881155,
+  "api_fields": [
+    "LG_ST_Code",
+    "State",
+    "LG_DT_Code",
+    "District",
+    "Pincode",
+    "RegistrationDate",
+    "EnterpriseName",
+    "CommunicationAddress",
+    "Activities"
+  ],
+  "api_field_exposed_filters": [
+    "State",
+    "District"
+  ],
+  "api_created_date": "2024-05-30T11:20:10Z",
+  "api_updated_date": "2026-12-10T07:30:57Z",
+  "api_version": "2.2.0",
+  "sample_file_shown_on_page": "https://www.data.gov.in/files/ogd20/ogdpv2dms/s3fs-public/udyamsampledata.csv (3681 bytes, described as sample data)",
+  "ml_training_use": "NOT USED - unit-level data intentionally excluded"
+}

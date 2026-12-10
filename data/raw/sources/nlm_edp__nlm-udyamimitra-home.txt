@@ -1,0 +1,1235 @@
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ National Livestock Mission 
+
+
+
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+ 
+ var ProjectTitle = 'National Livestock Mission';
+ var currPageNo = "1";
+ var maxPageNo = "0";
+ var ServerPath = 'https://nlm.udyamimitra.in/';
+ var AllowedFiles = [{"AllowedFileId":1,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":2,"MinSize":0},{"AllowedFileId":2,"FileType":"pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":10,"MinSize":0},{"AllowedFileId":3,"FileType":"doc","MIMEType":"application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"doc,docx","Size":10,"MinSize":0},{"AllowedFileId":4,"FileType":"xls","MIMEType":"text/csv,application/excel,application/x-excel,application/x-msexcel","Extensions":"xls,xlsx,csv","Size":10,"MinSize":0},{"AllowedFileId":5,"FileType":"cshtml","MIMEType":"application/octet-stream","Extensions":"cshtml","Size":1,"MinSize":0},{"AllowedFileId":6,"FileType":"all","MIMEType":"application/x-zip-compressed,application/octet-stream,application/x-tar","Extensions":"zip,rar,tar,pdf,doc,docx,xls,xlsx,csv,png,jpg,jpeg,bmp","Size":10,"MinSize":0},{"AllowedFileId":7,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":5,"MinSize":0},{"AllowedFileId":8,"FileType":"pdf/doc","MIMEType":"application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx","Size":10,"MinSize":0},{"AllowedFileId":9,"FileType":"bigimage","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":13,"MinSize":1},{"AllowedFileId":10,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp,pdf","Size":0.25,"MinSize":0},{"AllowedFileId":11,"FileType":"image","MIMEType":"image/jpeg,image/png,image/bmp,image/pjpeg","Extensions":"png,jpg,jpeg,bmp","Size":0.25,"MinSize":0},{"AllowedFileId":12,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":10,"MinSize":0},{"AllowedFileId":13,"FileType":"image/pdf","MIMEType":"application/pdf,application/x-pdf,image/jpeg,image/png,image/pjpeg","Extensions":"png,jpg,jpeg,pdf","Size":1,"MinSize":0},{"AllowedFileId":14,"FileType":"xml","MIMEType":"text/octet-stream","Extensions":"application/xml,text/xml","Size":1,"MinSize":0},{"AllowedFileId":15,"FileType":"scf/pdf","MIMEType":"application/pdf,application/x-pdf","Extensions":"pdf","Size":25,"MinSize":0},{"AllowedFileId":16,"FileType":"pdf/doc/image","MIMEType":"image/jpeg,application/pdf,application/x-pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document","Extensions":"pdf,doc,docx,jpg","Size":5,"MinSize":0},{"AllowedFileId":17,"FileType":"pdf/doc/image/ppt","MIMEType":"officedocument.presentationml.presentation","Extensions":"pdf,doc,docx,jpg,ppt,pptx","Size":10,"MinSize":0}];
+ 
+
+ 
+ 
+ 
+ .layout-container-full {
+ max-width: 100% !important;
+ }
+ .layout-navbar-display {
+ display: -webkit-box;
+ }
+ .layout-nav-row {
+ background-color: #FFFFFF;
+ border-top: 1px solid #CCCCCC;
+ }
+ .layout-nav-justify {
+ justify-content: space-between !important;
+ }
+ .layout-scheme-nowrap {
+ white-space: nowrap;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ Navbar -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+
+ 
+ 
+ <a class="nav-link dropdown-toggle scheme-toggle layout-scheme-nowrap" href="#" id="navbarDropdown"
+ role="button" data-bs-toggle="dropdown" aria-haspopup="true"
+ aria-expanded="false">Schemes Instructions 
+ 
+ Scheme Details 
+ Operational Guidelines 
+ Detailed guidelines for Sub-Mission 
+
+ List of Suppliers for various Inputs 
+ 
+ Application Steps
+ 
+ 
+ Document Formats 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ PAC Minutes 
+ 
+ 
+ Lender Instructions 
+ 
+
+ 
+ FAQ 
+ 
+ 
+ What's New 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+
+
+
+
+ 
+
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ 
+ 
+
+ 
+ 
+ #popupNotify .modal-dialog {
+ max-width: 800px; 
+ width: 90%;
+ }
+
+ #popupNotify {
+ z-index: 1060 !important;
+ }
+ .popup-close {
+ font-size: 28px;
+ font-weight: bold;
+ color: #000;
+ cursor: pointer;
+ line-height: 1;
+ }
+
+ .popup-close:hover {
+ color: #666;
+ }
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Important Notice
+ 
+
+ 
+ &times;
+ 
+ 
+ 
+ 
+ 
+
+ 
+ &#9679; Important: All beneficiaries who have availed the first installment of subsidy during FY 2022-23 to FY 2025-26 must complete their projects and submit all requisite documents as prescribed under the Scheme Guidelines by 31.12.2026 for release of the second installment of subsidy. Failing which, the project shall be liable for cancellation, and the beneficiary will be required to refund the subsidy amount already released along with a penalty at 10% interest per annum, as per the applicable guidelines.
+ 
+ 
+
+ 
+ 
+
+ 
+ &#9679; Those cases which have been approved by PAC on or before 31.03.2026 and have not received any installment need to complete the project by 31.12.2026 and submit all the requisite documents as prescribed under the Scheme Guidelines for release of subsidy in a single tranche. Failing which the projects will be canceled. For both the categories no more extension of timeline will be given.
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+ An initiative by Department of Animal Husbandry & Dairying for the development of livestock sector with the objectives of employment generation through entrepreneurship development
+ 
+ 
+ Apply Here 
+ View Dashboard 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+ An initiative by Department of Animal Husbandry & Dairying for the development of livestock sector with the objectives of employment generation through entrepreneurship development
+ 
+
+ 
+ Apply Here 
+ View Dashboard 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+ An initiative by Department of Animal Husbandry & Dairying for the development of livestock sector with the objectives of employment generation through entrepreneurship development
+ 
+ 
+ 
+ Apply Here 
+ View Dashboard 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NEW Please refer the Amendment in the Operational Guidelines of National Livestock Mission (NLM) under Operational guidelines Document tab. | Model DPRs of Poultry/Piggery/Sheep or Goat/Feed & Fodder are available under Document Formats tab.
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Application Workflow
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ Mission 
+ 
+
+ 
+ 
+ 
+ 
+ National Livestock Mission intends to achieve the objectives of employment generation through entrepreneurship development in small ruminant, poultry and piggery sector & Fodder sector, increase of per animal productivity through breed improvement, increase in production of meat, egg, goat milk, wool and fodder.
+ 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 1. Breed Development of Livestock and Poultry 
+ 2. Feed and Fodder Development 
+ 3. Innovation and Extension 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 1. Breed Development of Livestock and Poultry
+ 
+ 
+ 
+ 
+ This sub-mission proposes to bring sharp focus on entrepreneurship development and breed improvement in poultry, sheep, goat and piggery by providing the incentivization to the Individual, FPOs, FCOs JLGs, SHGs, Section 8 companies for entrepreneurship development and also to the State Government for breed improvement infrastructure.
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 2. Feed and Fodder Development
+ 
+ 
+ 
+ 
+ This Sub-Mission aims towards strengthening of fodder seed chain to improve availability of certified fodder seed required for fodder production and encouraging entrepreneurs for establishment of fodder Block/Hay Bailing/Silage Making Units through incentivisation.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 3. Innovation and Extension
+ 
+ 
+ 
+ 
+ The sub-mission aims to incentivize the Institutes, Universities, Organizations carrying out research and development related to sheep, goat, pig and feed and fodder sector, extension activities, livestock insurance and innovation. Under this sub-mission, assistance will be provided to the central Agencies, ICAR Institutes and University farms for applied research required for development of the sector, extension services including promotional activities for animal husbandry and schemes, seminars, conferences, demonstration activities and other IEC activities for awareness generation. Assistance will also be provided for livestock insurance and innovations.
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Events 
+ 
+ 
+ Videos 
+ 
+ 
+ Photos 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Live demonstration of NLM portal 
+ 
+ Dept of Animal Husbandry and Dairying organizes an awareness Programme on Entrepreneurship schemes of the Department through Common Service Centres network by holding 2000 village level camps across 8 Union Territories and Goa
+ 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Awareness programme on NLM 
+ 
+ Addressing the awareness programme on #NationalLivestockMission, Shri Parshottam Rupala Hon'ble Minister of Fisheries, Animal Husbandry & Dairying, Govt. of India, discussed how the scheme is fostering entrepreneurship in rural India!
+ 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Inauguration Of Online Portal for NLM 
+ 
+ A National Level Meeting with all State Animal Husbandry/Veterinary Ministers was convened today through virtual mode under the chairmanship of Shri Parshottam Rupala, Union Minister for Fisheries, Animal Husbandry and Dairying.This National Level consultation with State Ministers was held after a gap of more than 5 years.
+ 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Interaction with upcoming entrepreneurs on NLM
+ 
+
+ 
+ Interacted with successful upcoming entrepreneurs under "Entrepreneurship schemes of #NationalLivestockMission" along with Shri Parshottam Rupala Ji.
+ Leadership of PM Shri Narendra ModiJi has immensely boosted entrepreneurial culture in India.!
+ 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Interaction with farmers on NLM 
+ 
+ Dept of Animal Husbandry and Dairying, Min of FAHD successfully organised an awareness programme and interacted with farmers through CSC network to raise awareness about rural entrepreneurship schemes available under the #NationalLivestockMission as part of #AzadiKaAmritMahostav
+ 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Previous 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Next 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ No media available.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Previous 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Next 
+ 
+ 
+
+ 
+ &times; 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ &#10094; 
+ &#10095; 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Submission of online loan application shall be started soon.The date shall be shared on the portal. 
+ Close 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ $(document).ready(function () {
+ $('#popupNotify').modal('show');
+
+ $('#popupCloseBtn').on('click', closeNotePopup);
+ });
+ function closeNotePopup() {
+ $('#popupNotify').modal('hide');
+
+ $('body').removeClass('modal-open');
+ $('.modal-backdrop').remove();
+ }
+ 
+ 
+ $(document).ready(function () {
+ $('#carouselExampleControls1').carousel({
+ pause: true,
+ interval: false
+ });
+ });
+ var swiper = new Swiper('.swiper-container', {
+ //spaceBetween: 30,
+ centeredSlides: true,
+ autoplay: {
+ delay: 5500,
+ disableOnInteraction: false,
+ },
+ pagination: {
+ el: '.swiper-pagination'
+ },
+ //mousewheel: true,
+ //keyboard: true,
+ });
+
+
+ function openModal() {
+ document.getElementById("myModal").style.display = "block";
+ }
+
+ function closeModal() {
+ document.getElementById("myModal").style.display = "none";
+ }
+
+ var slideIndex = 1;
+ showSlides(slideIndex);
+
+ function plusSlides(n) {
+ showSlides(slideIndex += n);
+ }
+
+ function currentSlide(n) {
+ showSlides(slideIndex = n);
+ }
+
+ function showSlides(n) {
+ var i;
+ var slides = document.getElementsByClassName("mySlides");
+ //var dots = document.getElementsByClassName("demo");
+ //var captionText = document.getElementById("caption");
+ if (n > slides.length) { slideIndex = 1 }
+ if (n < 1) { slideIndex = slides.length }
+ for (i = 0; i < slides.length; i++) {
+ slides[i].style.display = "none";
+ }
+ //for (i = 0; i < dots.length; i++) {
+ // dots[i].className = dots[i].className.replace(" active", "");
+ //}
+ slides[slideIndex - 1].style.display = "block";
+ // dots[slideIndex - 1].className += " active";
+ // captionText.innerHTML = dots[slideIndex - 1].alt;
+ }
+ // Gallery thumbnail click - replaces inline onclick handlers
+ $(document).on('click', '.gallery-thumb', function() {
+ openModal();
+ currentSlide(parseInt($(this).data('slide-index')));
+ });
+
+ // Close modal button - replaces inline onclick
+ $(document).on('click', '#btnCloseModal', function() {
+ closeModal();
+ });
+
+ // Previous/Next slide buttons - replaces inline onclick
+ $(document).on('click', '#btnPrevSlide', function(e) {
+ e.preventDefault();
+ plusSlides(-1);
+ });
+ $(document).on('click', '#btnNextSlide', function(e) {
+ e.preventDefault();
+ plusSlides(1);
+ });
+ 
+
+ 
+ .swiper-pagination-bullet {
+ height: 15px !important;
+ width: 15px !important;
+ color: black !important;
+ }
+
+ .swiper-pagination-bullet-active {
+ background-color: #8C4200;
+ }
+
+ * {
+ box-sizing: border-box;
+ }
+
+ .row1 > .column1 {
+ padding: 0 8px;
+ }
+
+ .row1:after {
+ content: "";
+ display: table;
+ clear: both;
+ }
+
+ .column1 {
+ float: left;
+ width: 25%;
+ }
+ /* The Modal (background) */
+ .modal {
+ display: none;
+ position: fixed;
+ z-index: 1;
+ padding-top: 30px;
+ left: 0;
+ top: 0;
+ width: 100%;
+ height: 100%;
+ overflow: auto;
+ background-color: rgba(0, 0, 0, 0.5);
+ }
+
+ /* Modal Content */
+ .modal-content {
+ position: relative;
+ background-color: #fefefe;
+ margin: auto;
+ padding: 0;
+ width: 90%;
+ max-width: 1200px;
+ }
+
+ /* The Close Button */
+ .close {
+ color: white;
+ position: absolute;
+ top: 10px;
+ right: 25px;
+ font-size: 35px;
+ font-weight: bold;
+ }
+
+ .close:hover,
+ .close:focus {
+ color: #999;
+ text-decoration: none;
+ cursor: pointer;
+ }
+
+ .mySlides {
+ display: none;
+ }
+
+ .cursor {
+ cursor: pointer;
+ }
+
+ /* Next & previous buttons */
+ .prev,
+ .next {
+ cursor: pointer;
+ position: absolute;
+ top: 50%;
+ width: auto;
+ padding: 16px;
+ margin-top: -50px;
+ color: white;
+ font-weight: bold;
+ font-size: 20px;
+ transition: 0.6s ease;
+ border-radius: 0 3px 3px 0;
+ user-select: none;
+ -webkit-user-select: none;
+ }
+
+ /* Position the "next button" to the right */
+ .next {
+ right: 0;
+ border-radius: 3px 0 0 3px;
+ }
+
+ /* On hover, add a black background color with a little bit see-through */
+ .prev:hover,
+ .next:hover {
+ background-color: rgba(0, 0, 0, 0.8);
+ }
+
+ /* Number text (1/3 etc) */
+ .numbertext {
+ color: #f2f2f2;
+ font-size: 12px;
+ padding: 8px 12px;
+ position: absolute;
+ top: 0;
+ }
+
+ /*img {
+ margin-bottom: -4px;
+ }*/
+
+ .caption-container {
+ text-align: center;
+ background-color: black;
+ padding: 2px 16px;
+ color: white;
+ }
+
+ .demo {
+ opacity: 0.6;
+ }
+
+ .active,
+ .demo:hover {
+ opacity: 1;
+ }
+
+ img.hover-shadow {
+ transition: 0.3s;
+ }
+
+ .hover-shadow:hover {
+ box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+ }
+ 
+
+
+
+ 
+ .footer-powered-logo {
+ vertical-align: middle;
+ height: 25px;
+ border-style: none;
+ }
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Disclaimer 
+ Privacy policy 
+ 
+ Terms and Conditions 
+ 
+ Visitors Count: 9529308 
+ 
+ 
+ 
+ Powered by : Udyamimitra Portal 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+
+ $(function () {
+
+ HideWait();
+ window.addEventListener("beforeunload", function (e) {
+ //$('#lightbox1, #overlay').show();
+ });
+
+ //for (i = 0; i < history.length; i++);
+ //{
+ // history.pushState({ page: i + 1 }, "title 1", "#NoBack");
+ //}
+
+ //window.onhashchange = function (event) {
+ // window.location.hash = "#NoBack";
+ //};
+
+
+ window.history.forward();
+ function noBack() {
+ window.history.forward();
+ }
+
+ });
+
+
+ function GoBack() {
+ window.location = '/Login/LogOut';
+ }
+
+ //function ChangeLanguage(lang) {
+ // debugger
+ // $.ajax({
+ // url: ServerPath + 'Home/ChangeLanguage',
+ // data: { lang: lang },
+ // async: true,
+ // type: 'POST',
+ // success: function (response) {
+ // if (response.success == true) {
+ // location.reload();
+ // return;
+ // }
+ // }
+ // });
+ //}
+
+ 
+ 
+ 
+ 

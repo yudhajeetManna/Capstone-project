@@ -1,0 +1,601 @@
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ VCFSC | VENTURE CAPITAL FUND FOR SCHEDULED CASTES 
+ 
+	 
+	
+	
+ 
+ 
+ 
+ 
+ 	 
+ 
+ 
+ 
+ 
+ 
+ 
+	.close {
+ float: right;
+ font-size: 1.5rem;
+ font-weight: 700;
+ line-height: 1;
+ color: #fff;
+ text-shadow: 0 1px 0 #fff;
+ opacity: 1;
+ position: absolute;
+ right: -10px;
+ width: 40px;
+ height: 40px;
+ background: #f00!important;
+ z-index: 999;
+ border-radius: 50%;
+ top: -10px;
+}
+.modal-open .modal {
+ overflow-x: hidden;
+ overflow-y: auto;
+ z-index: 9999;
+}
+.modal-dialog {
+ width: 800px;
+ margin: 30px auto;
+}
+.dropdown:hover ul {display: block; top: 25px;}
+.goog-te-gadget-simple {
+ height: 34px !important;
+ min-height: 34px !important;
+ padding: 0 6px !important;
+}
+.carousel-control {
+	position: absolute;
+	top: 40%;
+	bottom: 0;
+	left: 0;
+	width: 15%;
+	font-size: 58px;
+	color: #fff;
+	text-align: center;
+	background-color: transparent;
+	filter: alpha(opacity=50);
+	opacity: 1 !important;
+}
+.left.carousel-control, .carousel-control.right {
+	background-image: none !important;
+}
+	 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to Main Content 
+ 
+ 
+ 
+ 
+ HOME 
+ CONTACT US 
+ BLOGS 
+ FEEDBACK 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ VENTURE CAPITAL FUND FOR SCHEDULED CASTES 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ VCFBC 
+ ASIIM 
+ 
+ 
+ 
+ 
+ 
+ function googleTranslateElementInit() {
+ new google.translate.TranslateElement({
+ pageLanguage: 'en',
+ includedLanguages: 'en,hi',
+ layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+ }, 'google_translate_element');
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ /* Skip link: visible only on focus */
+ .skip-link {
+ position: absolute;
+ top: -40px;
+ left: 0;
+ background: #000;
+ color: #fff;
+ padding: 8px 16px;
+ z-index: 100;
+ text-decoration: none;
+ }
+ .skip-link:focus {
+ top: 0;
+ }
+ /* Ensure visible focus indicator for all links */
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+.navbar {
+ border-radius: 0px;
+ background: #2D7B09;
+}
+.navbar-nav > li button {
+	font-size: 13.5px !important;
+	text-transform: unset;
+}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ 
+ 
+ 
+ Fund Details 
+ 
+ 
+ About the Fund 
+ Fund Structure 
+ Fund Objectives 
+ Fund Features 
+ About Investment Manager 
+ 
+ 
+ Eligibility 
+ Present Status 
+ Investment Process 
+ Beneficiary Companies 
+ 
+ 
+ 
+ Apply Online 
+ 
+ 
+ Apply Online 
+ FAQ 
+ 
+ 
+ 
+ 
+ 
+ Gallery 
+ 
+ 
+ Gallery 
+ Meets and Conferences 
+ Advertisements Published 
+ List of Advertisements 
+ 
+ 
+ 
+		 
+ 
+ Grievance 
+ 
+ 
+ Grievance Redressal Form 
+ Grievance Redressal Policy 
+ 
+ 
+ Events & News 
+ Contact Us 
+ 
+ 
+ 
+ 
+ 
+ 
+ a:focus, button:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+ /* Skip link visible on focus */
+ .skip-link:focus {
+ position: static;
+ width: auto;
+ height: auto;
+ background: #000;
+ color: #fff;
+ padding: 8px 12px;
+ z-index: 999;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Online applications under the Venture Capital Fund for Scheduled Castes have been closed with effect from 01 August 2026 (w.e.f. 01.08.2026). 
+ 
+ Apply ONLINE -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Empowering SC/BC Women Entrepreneurs 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ‹ 
+ › 
+ 
+ 
+ 
+ 
+ 
+ BACKGROUND 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Hon’ble Finance Minister in his Budget Speech for FY 2014-15, in February 2014, announced the setting up of
+ a Venture Capital Fund under the head Social Sector Initiatives vide para 38, which is reproduced below:
+ 
+ “In order to promote entrepreneurship among the scheduled castes and to provide concessional finance
+ to them, IFCI will set up a Venture Capital Fund for Scheduled Castes. I propose to provide an initial
+ capital of Rs. 200 Crore, which can be supplemented every year” 
+ The said allocation was under Social Sector Initiatives in order to promote entrepreneurship among the
+ scheduled castes and to provide concessional finance to them. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ From Aspiration to Achievement: 
+ 
+ 
+ 
+ 
+ 
+ 
+ Success Stories of Beneficiaries under VCF-SC, VCF-BC and ASIIM
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ .pdfc {
+ text-align: center;
+ }
+ .pdfc .pdf-link {
+ text-decoration: none;
+ display: inline-block;
+ }
+ .pdfc p {
+ display: inline-flex;
+ align-items: center;
+ justify-content: center;
+ gap: 10px;
+ font-size: 20px;
+ font-weight: 600;
+ margin: 0;
+ animation: multicolorBlink 1s infinite;
+ }
+ .pdfc .pdf-icon {
+ font-size: 28px;
+ }
+ @keyframes multicolorBlink {
+ 0% { color: #ff0000; opacity: 1; } /* red */
+ 20% { color: #ff9800; opacity: 0.7; } /* orange */
+ 40% { color: #4caf50; opacity: 1; } /* green */
+ 60% { color: #2196f3; opacity: 0.7; } /* blue */
+ 80% { color: #9c27b0; opacity: 1; } /* purple */
+ 100% { color: #ff0000; opacity: 0.7; } /* back to red */
+ }
+ 
+ 
+ BENEFICIARIES UNDER VCF-SC 
+ (Beneficiaries launching their products / Brands and Commercializing) 
+ 
+ 
+ ‹ 
+ 
+ 
+ 
+ 
+ 
+ Amanecer Multi Speciality Hospital Pvt. Ltd, Kurnool, Andhra Pradesh 
+ 
+ 
+ 
+ 
+ 
+ Antartic ColdChain Pvt. Ltd., Shehjadpur, Haryana 
+ 
+ 
+ 
+ 
+ 
+ CPR Laboratories Pvt. Ltd, Vishakapatanam, Andhra Pradesh 
+ 
+ 
+		 
+		 
+ 
+ 
+ Greenizon Agro Tech and Cold Care Pvt. Ltd., Guntur, Andhra Pradesh 
+ 
+ 
+ 
+ 
+ 
+ Meenakshidevi Hi Tech Agro Industry Pvt. Ltd., Trichy, Tamil Nadu 
+ 
+ 
+ 
+ 
+ 
+ Omega Roofing Industries Pvt. Ltd., Hyderabad, Telangana 
+ 
+ 
+ 
+ 
+ › 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Social Media 
+ 
+ 
+ <a href="https://www.facebook.com/IFCIVCF/posts/pfbid02gN45btNNVczAeLsfuA7H9fiQRUDcCQvY2hBAngdj9tzJ85DBLUt3yxntV8dZAzbzl" 
+ target="_blank" 
+ aria-label="Facebook opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://twitter.com/ifcivcf/status/1783100235163607045" 
+ target="_blank" 
+ aria-label="Twitter opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.linkedin.com/feed/update/urn:li:activity:7188865826286977024/" 
+ target="_blank" 
+ aria-label="LinkedIn opens a new window">
+ 
+ 
+ 
+ 
+ <a href="https://www.instagram.com/p/C6JJ7_SRqYp/?utm_source=ig_web_copy_link" 
+ target="_blank" 
+ aria-label="Instagram opens a new window">
+ 
+ 
+ 
+ 
+ <a href="http://www.narendramodi.in/mann-ki-baat" 
+ target="_blank" 
+ aria-label="Mann Ki Baat opens a new window">
+ 
+ 
+ <a href="https://www.mygov.in/" 
+ target="_blank" 
+ aria-label="My Government opens a new window">
+ 
+ 
+ 
+ <img src="https://hitwebcounter.com/counter/counter.php?page=7695774&style=0002&nbdigits=5&type=page&initCount=0" 
+ title="Total Website Hits" 
+ style="width:88px; display:inherit;" 
+ alt="Web Hits Counter"/>
+ 
+ 
+ 
+ Link Info 
+ 
+ Home 
+ About the fund 
+ Eligibility 
+ Investment Process 
+ Beneficiaries 
+ Apply Online 
+ Gallery 
+ Contact 
+ 
+ 
+ 
+ 
+ Contact Us 
+ 
+ 16th Floor, IFCI Tower, 61, Nehru Place, New Delhi – 110019 
+ Phone No:- 011 - 4173 2518/09/67/76/70/81/90/82/07, 011 - 26453359
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ &copy; 2017 IFCI Venture 
+ 
+ 
+ 
+ Newsletter 
+ Disclaimer 
+ Sitemap 
+ RTI 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ /* Touch target size (ensures at least 24x24px clickable area) */
+ a img {
+ min-width: 40px;
+ min-height: 40px;
+ }
+ a:focus {
+ outline: 2px solid #000;
+ outline-offset: 2px;
+ }
+ .list-inline li {
+ margin: 5px; /* Adds spacing between icons for easy tapping */
+ }
+ 
+ 
+	 
+ 
+ 
+ &times; 
+ 
+			 
+ 
+ 
+ 
+ -->
+ 
+ 
+ 
+ 
+ 
+ $(document).ready(function() {
+ $('.js-activated').dropdownHover().dropdown();
+ });
+ 
+ 
+ 
+	$(document).ready(function(){
+		$("#myModal").modal('show');
+	});
+ 
+ 
+ 
+$(document).ready(function () {
+ $('#dservices').carouseller({
+ scrollSpeed: 500,
+ autoScroll: false
+ });
+});
+ 
+ 
+ 

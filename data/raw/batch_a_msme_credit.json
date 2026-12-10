@@ -1,0 +1,623 @@
+{
+  "batch": "A",
+  "collected_on": "2026-12-10",
+  "collector_note": "Data collected 2026-12-10 from official Government of India sources only (scheme portals, ministry sites, DC-MSME, KVIC, MUDRA, CGTMSE, SIDBI Stand-Up India portal, MoHUA, MoFPI and PIB releases). Raw extracted text of every page/PDF relied upon is saved under data/raw/sources/<scheme_id>__<host>.txt. myscheme.gov.in and msme.gov.in are client-side rendered and returned no scheme text to curl, so they were not used; kviconline.gov.in did not resolve via DNS. Fields not stated on a source actually read are null and listed in unverified_fields.",
+  "schemes": [
+    {
+      "scheme_id": "pmegp",
+      "scheme_name": "Prime Minister's Employment Generation Programme",
+      "short_name": "PMEGP",
+      "description": "PMEGP is a credit-linked subsidy programme of the Ministry of MSME for setting up new micro enterprises in the non-farm sector in rural and urban areas, in operation since 2008-09. Beneficiaries take a bank loan for the project and the Government provides a Margin Money (subsidy) component of 15-35% of the project cost depending on category and location. A second loan with 15-20% subsidy is available for upgradation of well-performing existing PMEGP/REGP/MUDRA units.",
+      "ministry": "Ministry of Micro, Small and Medium Enterprises",
+      "implementing_agency": "Khadi and Village Industries Commission (KVIC) as single national nodal agency; at State level through KVIC State offices, State Khadi and Village Industries Boards (KVIBs), District Industries Centres (DICs) and Coir Board (for coir activities), together with financing banks",
+      "scheme_category": "subsidy",
+      "target_beneficiaries": "Individuals above 18 years setting up a new micro enterprise in the non-farm sector (rural and urban unemployed youth, traditional artisans); also Self Help Groups, institutions registered under Societies Registration Act, production co-operative societies and charitable trusts (per guidelines). Existing PMEGP/REGP/MUDRA units for the second (upgradation) loan.",
+      "eligible_sectors": [
+        "manufacturing",
+        "services",
+        "food_processing",
+        "handicrafts",
+        "retail",
+        "tourism",
+        "other"
+      ],
+      "eligible_business_stages": [
+        "idea",
+        "pre_startup",
+        "expanding"
+      ],
+      "min_age": 18,
+      "max_age": null,
+      "income_conditions": "No income ceiling for assistance under PMEGP (Guidelines clause 4.1(ii)).",
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "requires_udyam_registration": false,
+      "registration_requirements": "All new PMEGP units must be registered on the Udyam portal before physical verification of the unit and adjustment of Margin Money in the loan account (MoMSME OM No. PMEGP/UdhyamReg./01/2023 dated 07.12.2023). Registration with KVIC/KVIBs/DICs is voluntary.",
+      "enterprise_size_conditions": "New micro enterprises in the non-farm sector. Maximum project cost for Margin Money subsidy: Rs 50 lakh (manufacturing) and Rs 20 lakh (business/service). For the second (upgradation) loan: Rs 1 crore (manufacturing) and Rs 25 lakh (service/trading).",
+      "max_project_cost_inr": 5000000,
+      "max_loan_amount_inr": null,
+      "subsidy_percent_text": "New units: General category 15% (urban) / 25% (rural) of project cost; Special category (SC/ST/OBC/minorities/women/ex-servicemen/transgender/differently-abled/NER/aspirational districts/hill and border areas) 25% (urban) / 35% (rural). Second loan for upgradation: 15% of project cost (20% in NER and Hill States), capped at Rs 15 lakh (Rs 20 lakh NER/Hill) for manufacturing and Rs 3.75 lakh (Rs 5 lakh NER/Hill) for service.",
+      "funding_details": "Beneficiary own contribution 10% of project cost (General) or 5% (Special category); Government Margin Money subsidy 15-35%; the balance of the project cost is provided by the bank as term loan/working capital. Project cost above Rs 50 lakh/Rs 20 lakh may be financed by banks but the excess is not eligible for subsidy. Margin Money is kept in a term deposit and adjusted after a 3-year lock-in.",
+      "loan_or_subsidy_type": "Bank term loan plus Government Margin Money (capital subsidy), credit-linked",
+      "application_procedure": "Apply online on the PMEGP e-portal (pmegp.msme.gov.in; the earlier portal address printed in MoMSME booklet 2025-26 is kviconline.gov.in/pmegpeportal). Application is scrutinised by the Implementing Agency (KVIC/KVIB/DIC/Coir Board) and the District Level Task Force Committee, then forwarded to the chosen bank; after bank sanction and (where required) EDP training, the bank disburses the loan and claims Margin Money, which is released to the financing branch and adjusted after a 3-year lock-in following physical verification. Applications are accepted in 19 regional languages since June 2025 (PIB Year End Review 2025).",
+      "application_url": "https://pmegp.msme.gov.in/",
+      "official_source_url": "https://pmegp.msme.gov.in/",
+      "additional_source_urls": [
+        "https://www.kvic.gov.in/kvicres/update/pmegp/PMEGP_Guidelines_Certified_2022.pdf",
+        "https://pmegp.msme.gov.in/Documents/UserManual/Revisedguidelines07.12.2023.pdf",
+        "https://www.dcmsme.gov.in/SAMACHAR/MSMESchemebooklet2025-26.pdf",
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2329819&reg=1&lang=1",
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2238242&reg=3&lang=1"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "active",
+      "eligibility_conditions": [
+        "Any individual above 18 years of age",
+        "No income ceiling",
+        "For projects costing above Rs 10 lakh (manufacturing) or Rs 5 lakh (business/service) the beneficiary must have passed at least VIII standard",
+        "Assistance only for new projects sanctioned specifically under PMEGP; units that have already availed Government subsidy under any other Central/State scheme are not eligible",
+        "Only one person per family (self and spouse) is eligible",
+        "Projects without capital expenditure are not eligible; cost of land cannot be included in project cost",
+        "Non-farm activities only; activities in the negative list of the guidelines and activities prohibited by local authorities are excluded",
+        "Business/trading (sales outlets) permitted only in NER, LWE-affected districts and A&N Islands, or for outlets selling Khadi/Village Industry/PMEGP/SFURTI products, or outlets backed by manufacturing/service facilities",
+        "Second loan for upgradation: first PMEGP/REGP/MUDRA loan repaid in stipulated time, Margin Money adjusted after 3-year lock-in, unit profit-making with potential for growth, Udyam registration mandatory",
+        "New units must obtain Udyam registration before margin money adjustment"
+      ],
+      "required_documents": null,
+      "special_category_benefits": "Special categories (SC, ST, OBC, minorities, women, ex-servicemen, transgender, differently-abled, NER, aspirational districts, hill and border areas) get higher subsidy (25% urban / 35% rural) and lower own contribution (5%).",
+      "verification_notes": "Verified from the KVIC-hosted PMEGP Guidelines 2022 (PDF, kvic.gov.in), the MoMSME OM dated 07.12.2023 on the PMEGP portal (Udyam mandatory), the live portal pmegp.msme.gov.in, MoMSME Scheme Booklet 2025-26 (dcmsme.gov.in) and PIB releases of 28 Oct 2026 (Rs 1,000 crore margin money released) and 11 Mar 2026 (BE 2026-27 allocation Rs 4,500 crore). Status set to active because the scheme is clearly operating in FY 2026-27, but note that the guidelines state approval only for the 15th Finance Commission cycle 2021-22 to 2025-26 and no formal continuation order beyond 2025-26 was located. kviconline.gov.in (PMEGP e-portal address printed in official booklets) could not be resolved by DNS from this machine; pmegp.msme.gov.in was used instead. msme.gov.in and myscheme.gov.in render client-side and returned no scheme text to curl. Required documents list was not read from an official page. CORRECTION (2026-12-10, reviewer): requires_udyam_registration set to false because the OM of 07.12.2023 makes Udyam registration mandatory for the NEW unit before physical verification / margin-money adjustment, i.e. after sanction, not as a pre-condition for applying; the requirement is kept in registration_requirements and eligibility_conditions.",
+      "unverified_fields": [
+        "required_documents",
+        "max_loan_amount_inr"
+      ]
+    },
+    {
+      "scheme_id": "pmmy",
+      "scheme_name": "Pradhan Mantri MUDRA Yojana",
+      "short_name": "PMMY",
+      "description": "PMMY is a Government of India scheme under which banks, NBFCs and MFIs extend collateral-free loans of up to Rs 20 lakh to non-corporate, non-farm micro and small business units for income-generating activities in manufacturing, processing, trading, services and allied agricultural activities. Loans are classified as Shishu (up to Rs 50,000), Kishor (above Rs 50,000 to Rs 5 lakh), Tarun (above Rs 5 lakh to Rs 10 lakh) and Tarun Plus (above Rs 10 lakh to Rs 20 lakh). MUDRA Ltd provides refinance to lenders; there is no Government subsidy on PMMY loans.",
+      "ministry": "Ministry of Finance (Department of Financial Services)",
+      "implementing_agency": "Micro Units Development and Refinance Agency Ltd (MUDRA) as refinance agency; loans are sanctioned by Scheduled Commercial Banks, Regional Rural Banks, Small Finance Banks, NBFCs and MFIs",
+      "scheme_category": "credit",
+      "target_beneficiaries": "Any Indian citizen with a business plan for a non-farm income-generating activity (manufacturing, processing, trading, services, agri-allied) whose credit need is up to Rs 20 lakh; individuals (including women), proprietary concerns, partnership firms, private limited companies or other entities.",
+      "eligible_sectors": [
+        "manufacturing",
+        "retail",
+        "services",
+        "food_processing",
+        "agriculture",
+        "other"
+      ],
+      "eligible_business_stages": [
+        "idea",
+        "pre_startup",
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": null,
+      "enterprise_size_conditions": "Micro units / non-corporate small business entities; loan requirement up to Rs 20 lakh per borrower.",
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": 2000000,
+      "subsidy_percent_text": "No subsidy under PMMY (MUDRA FAQ Q19); if the proposal is linked to another Government scheme providing capital subsidy it can also be covered under PMMY.",
+      "funding_details": "Collateral-free term loan and/or working capital from banks/NBFCs/MFIs: Shishu up to Rs 50,000; Kishor above Rs 50,000 and up to Rs 5 lakh; Tarun above Rs 5 lakh and up to Rs 10 lakh; Tarun Plus above Rs 10 lakh and up to Rs 20 lakh (only for entrepreneurs who have availed and successfully repaid a previous Tarun loan). Interest rates are deregulated and set by lenders within RBI guidelines. MUDRA Card (RuPay debit card) available for working capital. Loans are covered by the Credit Guarantee Fund for Micro Units (CGFMU) managed by NCGTC.",
+      "loan_or_subsidy_type": "Collateral-free bank/NBFC/MFI loan (refinanced by MUDRA); no subsidy",
+      "application_procedure": "Approach any bank branch, NBFC or MFI with the business plan and apply in the lender's format (one-page format for Shishu; three-page indicative format for Kishor/Tarun/Tarun Plus posted on mudra.org.in). Online application is also possible on the Udyamimitra portal (www.udyamimitra.in). Terms, documents and repayment are decided by the lending institution within RBI guidelines; MUDRA engages no agents or middlemen.",
+      "application_url": "https://www.udyamimitra.in",
+      "official_source_url": "https://www.mudra.org.in/Offerings",
+      "additional_source_urls": [
+        "https://www.mudra.org.in/FAQ",
+        "https://www.mudra.org.in/PMMY"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "active",
+      "eligibility_conditions": [
+        "Indian citizen with a viable business plan for a non-farm income-generating activity in manufacturing, processing, trading or services (including allied agricultural activities such as poultry, dairy, fishery, bee-keeping, agri-clinics, food and agro-processing)",
+        "Credit requirement up to Rs 20 lakh",
+        "Crop loans and land improvement (canals, irrigation, wells) are excluded",
+        "Tarun Plus (above Rs 10 lakh to Rs 20 lakh) only for borrowers who have availed and successfully repaid a previous Tarun-category loan",
+        "Borrower must satisfy the usual credit norms of the lending institution"
+      ],
+      "required_documents": null,
+      "special_category_benefits": "MUDRA offers refinance at a lower rate to lenders for loans to women entrepreneurs (mudra.org.in Offerings page); no borrower-level reservation.",
+      "verification_notes": "Loan categories and limits, eligible activities, collateral-free status, absence of subsidy and application route verified from mudra.org.in Offerings and FAQ pages fetched on 2026-12-10. Ministry attribution (Department of Financial Services, Ministry of Finance) is not stated verbatim on the pages read; the FAQ refers to DFS issuing targets to banks. Minimum age, Udyam requirement and a documents list are not specified by the scheme (left to lenders) and are therefore null. myscheme.gov.in page could not be read (client-side rendered).",
+      "unverified_fields": [
+        "ministry",
+        "required_documents",
+        "min_age",
+        "requires_udyam_registration"
+      ]
+    },
+    {
+      "scheme_id": "cgtmse",
+      "scheme_name": "Credit Guarantee Scheme for Micro and Small Enterprises (CGS-I) operated by the Credit Guarantee Fund Trust for Micro and Small Enterprises",
+      "short_name": "CGTMSE",
+      "description": "CGTMSE provides guarantee cover to Member Lending Institutions (banks, NBFCs, SFBs, RRBs, co-operative banks, MFIs) for collateral-free and third-party-guarantee-free credit facilities extended to new and existing micro and small enterprises. For guarantees approved on or after 1 April 2025 the cover ranges from 75% to 90% of the amount in default depending on loan size and borrower category, with a maximum guarantee coverage of Rs 10 crore per borrower. A hybrid/partial collateral product covers the unsecured portion of partly collateralised loans.",
+      "ministry": "Ministry of Micro, Small and Medium Enterprises",
+      "implementing_agency": "Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE), set up by Government of India and SIDBI; cover is availed by Member Lending Institutions (MLIs) on behalf of borrowers",
+      "scheme_category": "credit_guarantee",
+      "target_beneficiaries": "New and existing micro and small enterprises (manufacturing, services, retail/wholesale trade, educational/training institutions, small road and water transport operators) borrowing from Member Lending Institutions without collateral or third-party guarantee.",
+      "eligible_sectors": [
+        "all"
+      ],
+      "eligible_business_stages": [
+        "idea",
+        "pre_startup",
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "requires_udyam_registration": true,
+      "registration_requirements": "Udyam Registration Number of every borrower is mandatory and must be entered by the MLI at the time of submitting a new guarantee application (CGTMSE FAQ, Eligible Borrowers). IT-PAN required for credit facilities above Rs 5 lakh.",
+      "enterprise_size_conditions": "Micro and Small Enterprises as defined under the MSMED Act, 2006 (medium enterprises not covered).",
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": 100000000,
+      "subsidy_percent_text": "Extent of guarantee cover (guarantees approved on/after 1 April 2025): Micro enterprises 85% for credit up to Rs 5 lakh and 75% above Rs 5 lakh to Rs 50 lakh; MSEs in NER, J&K and Ladakh 80% (up to Rs 50 lakh); women entrepreneurs and MSEs promoted by Agniveers 90%; SC/ST entrepreneurs, PwD, MSEs in aspirational districts, ZED-certified MSEs, transgender entrepreneurs 85%; all other categories 75%; above Rs 50 lakh to Rs 10 crore 75%; additional 5% for MSEs in RBI-identified credit-deficient districts.",
+      "funding_details": "Guarantee (not a loan or subsidy) on fund- and non-fund-based credit facilities: up to Rs 10 crore per borrower for Public/Private/Foreign banks and select FIs; up to Rs 200 lakh for SFBs, RRBs, State FIs and co-operative banks; up to Rs 50 lakh for MFIs. Annual Guarantee Fee is charged to the MLI (may be passed to the borrower) with concessions for women, SC/ST, PwD, aspirational districts, ZED-certified and NER units. Claims are settled at 75% of the guaranteed portion first, balance after 3 years, with an 18-month lock-in (9 months for guarantees up to Rs 10 lakh with tenure up to 36 months).",
+      "loan_or_subsidy_type": "Credit guarantee on collateral-free MSE loans (hybrid/partial collateral also permitted)",
+      "application_procedure": "The borrower does not apply to CGTMSE directly. The MSE applies to a Member Lending Institution for a collateral-free loan; after sanction, the MLI applies for guarantee cover on the CGTMSE portal (gmslive.cgtmse.in) entering the borrower's Udyam Registration Number, and pays the guarantee fee. Borrowers may also seek guarantee-backed loans through udyamimitra.in.",
+      "application_url": "https://www.cgtmse.in/",
+      "official_source_url": "https://www.cgtmse.in/Default/ViewFile/?id=1743176302611_CGTMSE%20-%20Scheme%20Document%20CGS%20I_updated%20as%20on%20Apr%201%202025.pdf&path=Page",
+      "additional_source_urls": [
+        "https://www.cgtmse.in/Home/VS/95",
+        "https://www.cgtmse.in/Home/VS/99",
+        "https://www.cgtmse.in/Home/VS/5",
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2209712&reg=3&lang=1"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "active",
+      "eligibility_conditions": [
+        "Borrower must be a new or existing micro or small enterprise as per MSMED Act, 2006",
+        "Credit facility must be extended by a registered Member Lending Institution without collateral security and/or third-party guarantee (or under the hybrid/partial collateral model for the unsecured portion)",
+        "Agriculture activities, Self Help Groups and Joint Liability Groups are not eligible (CGTMSE FAQ)",
+        "Retail/wholesale trade and educational/training institutions are eligible activities",
+        "Aggregate guaranteed exposure per borrower capped at Rs 10 crore across all MLIs",
+        "Udyam Registration Number mandatory for every borrower; IT-PAN required for facilities above Rs 5 lakh",
+        "Credit facilities above Rs 50 lakh must be internally rated investment grade by the MLI",
+        "Credit facilities already covered by another guarantee/insurance (e.g. ECGC) are not eligible to the extent so covered"
+      ],
+      "required_documents": null,
+      "special_category_benefits": "Higher guarantee cover for women entrepreneurs and Agniveer-promoted MSEs (90%), SC/ST, PwD, transgender entrepreneurs, aspirational-district and ZED-certified MSEs (85%), NER/J&K/Ladakh MSEs (80%), plus 5% extra in credit-deficient districts; concessional Annual Guarantee Fee for women, SC/ST, PwD, aspirational districts, ZED-certified and NER units.",
+      "verification_notes": "Verified from the CGS-I Scheme Document (updated as on 1 April 2025, PDF on cgtmse.in), CGTMSE FAQ pages on Eligible Borrowers and Extent of Cover, and the PIB Year End Review 2025 (ceiling raised from Rs 5 crore to Rs 10 crore effective 01.04.2025). Borrower-level documents are determined by the lending institution and were not found on an official page. No age, income or state conditions exist in the scheme.",
+      "unverified_fields": [
+        "required_documents"
+      ]
+    },
+    {
+      "scheme_id": "standup_india",
+      "scheme_name": "Stand-Up India Scheme",
+      "short_name": "Stand-Up India",
+      "description": "Stand-Up India facilitates composite bank loans (term loan plus working capital) of above Rs 10 lakh and up to Rs 1 crore from every branch of Scheduled Commercial Banks to at least one Scheduled Caste or Scheduled Tribe borrower and at least one woman borrower for setting up a greenfield enterprise in manufacturing, services, trading or agri-allied activities. The loan covers up to 85% of project cost and is supported by a dedicated credit guarantee fund (CGFSIL). The Union Cabinet approved continuation of the scheme for five years up to 31 March 2031 on 11 November 2026.",
+      "ministry": "Ministry of Finance (Department of Financial Services)",
+      "implementing_agency": "All branches of Scheduled Commercial Banks; Small Industries Development Bank of India (SIDBI) operates the Stand-Up India portal (standupmitra.in) and, with NABARD, acts as Stand-Up Connect Centres; Lead District Managers provide handholding",
+      "scheme_category": "credit",
+      "target_beneficiaries": "SC, ST and/or women entrepreneurs above 18 years setting up a greenfield (first-time) enterprise; for non-individual enterprises, at least 51% of shareholding and controlling stake must be held by SC/ST and/or women entrepreneurs.",
+      "eligible_sectors": [
+        "manufacturing",
+        "services",
+        "retail",
+        "agriculture"
+      ],
+      "eligible_business_stages": [
+        "idea",
+        "pre_startup"
+      ],
+      "min_age": 18,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": [
+        "sc",
+        "st",
+        "women"
+      ],
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": "Registration on the Stand-Up India portal (standupmitra.in) as a Ready Borrower or Trainee Borrower, or direct application at a bank branch / through the Lead District Manager.",
+      "enterprise_size_conditions": "Greenfield enterprise with loan requirement above Rs 10 lakh and up to Rs 1 crore (composite loan of up to 85% of project cost).",
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": 10000000,
+      "subsidy_percent_text": "No subsidy; the scheme envisages 15% margin money which may be met in convergence with eligible Central/State schemes, with the borrower bringing in a minimum of 10% of project cost as own contribution. Credit guarantee coverage of 85% of the loan amount with a standard guarantee fee of 0.50% (PIB, 11 Nov 2026).",
+      "funding_details": "Composite loan (term loan and working capital) above Rs 10 lakh and up to Rs 100 lakh covering up to 85% of project cost (the 85% stipulation does not apply if the borrower's contribution plus convergence support exceeds 15%). Interest at the bank's lowest applicable rate for the rating category, not exceeding MCLR + 3% + tenor premium. Repayable in 7 years with a maximum moratorium of 18 months. Working capital up to Rs 10 lakh by overdraft with a RuPay debit card; above Rs 10 lakh by cash credit. Security: primary security plus collateral or guarantee of the Credit Guarantee Fund Scheme for Stand-Up India Loans (CGFSIL) as decided by the bank.",
+      "loan_or_subsidy_type": "Bank composite loan with credit guarantee; no subsidy",
+      "application_procedure": "Apply directly at any Scheduled Commercial Bank branch, through the Stand-Up India portal (www.standupmitra.in) by answering the eligibility questionnaire and registering as a Ready Borrower (application forwarded to the chosen bank, LDM and SIDBI/NABARD Connect Centre and tracked online) or as a Trainee Borrower (linked to handholding agencies for training, project report, margin money support), or via the Lead District Manager / Common Service Centres.",
+      "application_url": "https://www.standupmitra.in",
+      "official_source_url": "https://www.standupmitra.in/Home/SUISchemes",
+      "additional_source_urls": [
+        "https://www.standupmitra.in/Home/SchemeGuidelines",
+        "https://www.standupmitra.in/Home/AboutUs",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334978&reg=48&lang=2"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "active",
+      "eligibility_conditions": [
+        "Applicant must be an SC or ST and/or woman entrepreneur",
+        "Applicant must be above 18 years of age",
+        "Loan only for a greenfield project, i.e. the beneficiary's first venture in manufacturing, services, agri-allied activities or trading",
+        "For non-individual enterprises, at least 51% of shareholding and controlling stake must be held by SC/ST and/or women entrepreneurs",
+        "Borrower must not be in default to any bank or financial institution",
+        "Loan size above Rs 10 lakh and up to Rs 1 crore; borrower must bring at least 10% of project cost as own contribution"
+      ],
+      "required_documents": null,
+      "special_category_benefits": "The scheme itself is restricted to SC, ST and women entrepreneurs; margin money may be met through convergence with other Central/State subsidy schemes.",
+      "verification_notes": "Scheme features (objective, eligibility, loan size, interest, security, repayment, margin money) verified from standupmitra.in Scheme Features and Scheme Guidelines pages; continuation up to 31.03.2031, 85% guarantee cover and 0.50% fee verified from PIB release ID 2334978 dated 11 Nov 2026. Ministry attribution (DFS, Ministry of Finance) is not printed on the pages read and is recorded from the scheme's well-known administration; treat as unverified. Documents list and Udyam requirement not stated on the pages read.",
+      "unverified_fields": [
+        "ministry",
+        "required_documents",
+        "requires_udyam_registration"
+      ]
+    },
+    {
+      "scheme_id": "pm_vishwakarma",
+      "scheme_name": "PM Vishwakarma",
+      "short_name": "PM Vishwakarma",
+      "description": "PM Vishwakarma is a Central Sector Scheme of the Ministry of MSME providing end-to-end support to artisans and craftspeople working with hands and tools in 18 family-based traditional trades. Components are recognition (PM Vishwakarma certificate and ID card), skill verification and basic/advanced training with a Rs 500 per day stipend, a toolkit incentive of up to Rs 15,000, collateral-free Enterprise Development Loans of up to Rs 1 lakh (first tranche) and Rs 2 lakh (second tranche) at a concessional 5% interest with 8% Government interest subvention, incentives for digital transactions and marketing support. The scheme is to be implemented initially for five years up to 2027-28.",
+      "ministry": "Ministry of Micro, Small and Medium Enterprises (nodal), jointly with Ministry of Skill Development and Entrepreneurship and Department of Financial Services, Ministry of Finance",
+      "implementing_agency": "Office of the Development Commissioner (MSME), Ministry of MSME, as focal point; enrolment through Common Service Centres (CSCs); verification by Gram Panchayats/ULBs, district and screening committees; lending by Scheduled Commercial Banks, RRBs, Small Finance Banks, Co-operative Banks, NBFCs and MFIs",
+      "scheme_category": "credit",
+      "target_beneficiaries": "Artisans and craftspeople engaged on a self-employment basis in the unorganised sector in one of 18 trades: carpenter, boat maker, armourer, blacksmith, hammer and tool kit maker, locksmith, goldsmith, potter, sculptor/stone carver/stone breaker, cobbler/footwear artisan, mason, basket/mat/broom maker/coir weaver, doll and toy maker (traditional), barber, garland maker, washerman, tailor, fishing net maker.",
+      "eligible_sectors": [
+        "handicrafts",
+        "services",
+        "manufacturing"
+      ],
+      "eligible_business_stages": [
+        "existing",
+        "expanding"
+      ],
+      "min_age": 18,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": "Registration on pmvishwakarma.gov.in (through CSC) with Aadhaar-based biometric authentication; verification at Gram Panchayat/ULB level, district level and by a screening committee before issue of PM Vishwakarma certificate and ID card.",
+      "enterprise_size_conditions": "Self-employed artisans/craftspeople in the unorganised or informal sector working with hands and tools; no enterprise size thresholds stated.",
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": 300000,
+      "subsidy_percent_text": "Interest subvention of 8% paid upfront by Government to lenders; beneficiary pays a concessional 5% interest. Toolkit incentive up to Rs 15,000 (e-voucher). Training stipend Rs 500 per day. Digital transaction incentive Re 1 per eligible transaction up to 100 transactions per month. No guarantee fee payable by the beneficiary.",
+      "funding_details": "Collateral-free Enterprise Development Loan: first tranche up to Rs 1,00,000 with 18-month tenure; second tranche up to Rs 2,00,000 with 30-month tenure, available to beneficiaries who maintain a standard loan account and have adopted digital transactions or undergone advanced skill training. Concessional interest 5% with 8% Government interest subvention; loans covered by credit guarantee at no cost to the beneficiary; no prepayment penalty after 6 months.",
+      "loan_or_subsidy_type": "Collateral-free bank/NBFC/MFI loan with interest subvention, plus toolkit incentive grant, training stipend and digital incentives",
+      "application_procedure": "Register on www.pmvishwakarma.gov.in through a Common Service Centre (Aadhaar, mobile, bank details and ration card required); the application is verified by the Gram Panchayat/ULB, then by the District Implementation Committee and a Screening Committee; on approval the artisan receives the PM Vishwakarma certificate and ID card, undergoes skill verification/basic training, receives the toolkit e-voucher and can then apply for the first loan tranche through the portal/lending institution. Help is available at CSCs, MSME-DFOs and District Industries Centres.",
+      "application_url": "https://pmvishwakarma.gov.in/",
+      "official_source_url": "https://pmvishwakarma.gov.in/Home/FAQ",
+      "additional_source_urls": [
+        "https://pmvishwakarma.gov.in/cdn/MiscFiles/eng_v30.0_PM_Vishwakarma_Guidelines_final.pdf",
+        "https://pmvishwakarma.gov.in/Home/HowToRegister"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "active",
+      "eligibility_conditions": [
+        "Artisan or craftsperson working with hands and tools, engaged in one of the 18 specified family-based traditional trades in the unorganised/informal sector on a self-employment basis",
+        "Minimum age 18 years on the date of registration",
+        "Must be engaged in the trade on the date of registration",
+        "Must not have availed loans under similar credit-based self-employment schemes of Central or State Government (e.g. PMEGP, PM SVANidhi, MUDRA) in the past 5 years from the date of sanction; MUDRA and PM SVANidhi beneficiaries who have fully repaid their loan are eligible",
+        "Registration and benefits restricted to one member per family (husband, wife and unmarried children)",
+        "Persons in government service and their family members are not eligible",
+        "Second loan tranche only for beneficiaries with a standard first-loan account who have adopted digital transactions or undergone advanced skill training"
+      ],
+      "required_documents": [
+        "Aadhaar",
+        "Mobile number (Aadhaar-linked)",
+        "Bank account details",
+        "Ration card (if not available, Aadhaar cards of all family members)"
+      ],
+      "special_category_benefits": null,
+      "verification_notes": "Verified from pmvishwakarma.gov.in FAQ and How-to-Register pages and the official Scheme Guidelines PDF (v30.0) hosted on the portal (implementation period up to 2027-28 in para 1.6; eligibility in section 4; loan tranches in table 2). No social category, gender, income or state restrictions exist. The scheme does not mention Udyam registration.",
+      "unverified_fields": []
+    },
+    {
+      "scheme_id": "pm_svanidhi",
+      "scheme_name": "Prime Minister Street Vendor's AtmaNirbhar Nidhi",
+      "short_name": "PM SVANidhi",
+      "description": "PM SVANidhi is a Central Sector micro-credit scheme of the Ministry of Housing and Urban Affairs for street vendors. Under the restructured scheme approved by the Union Cabinet on 27 August 2025, vendors can obtain collateral-free working capital term loans in three tranches of up to Rs 15,000, Rs 25,000 and Rs 50,000, with a 7% per annum interest subsidy, cashback incentives for digital transactions and a UPI-linked RuPay credit card after repaying the second tranche. The lending period has been extended to 31 March 2030 and coverage expanded in a graded manner from statutory towns to census towns and peri-urban areas.",
+      "ministry": "Ministry of Housing and Urban Affairs",
+      "implementing_agency": "Small Industries Development Bank of India (SIDBI) as implementation agency for MoHUA; lending by Scheduled Commercial Banks, RRBs, Small Finance Banks, Co-operative Banks, NBFCs and MFIs; Urban Local Bodies/Town Vending Committees issue Certificates of Vending and Letters of Recommendation; Indian Bank (PAiSA portal) handles interest subsidy claims",
+      "scheme_category": "credit",
+      "target_beneficiaries": "Street vendors vending in statutory towns, census towns and peri-urban areas of States/UTs that have notified rules under the Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014, holding a Certificate of Vending/ID card or Letter of Recommendation from the ULB/TVC (or Block Development Office for census towns/peri-urban areas).",
+      "eligible_sectors": [
+        "retail",
+        "services",
+        "other"
+      ],
+      "eligible_business_stages": [
+        "existing"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": "Certificate of Vending / ID card issued by the ULB or Town Vending Committee, or a Letter of Recommendation (LoR) from the ULB/TVC (statutory towns) or Block Development Office (census towns/peri-urban areas); vendors in the ULB survey list use their Survey Reference Number; Aadhaar-linked mobile number required for e-KYC.",
+      "enterprise_size_conditions": "Street vendors (micro, informal); no turnover or investment thresholds stated.",
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": 50000,
+      "subsidy_percent_text": "Interest subsidy of 7% per annum credited quarterly to the borrower's account for standard accounts; cashback on digital transactions up to Rs 1,200 per year per tranche on retail sales (max Rs 100 per month) and up to Rs 400 per year on wholesale purchases of Rs 2,000 or more; credit guarantee to lenders at no charge.",
+      "funding_details": "Collateral-free working capital term loans: 1st tranche up to Rs 15,000 repayable in 12 months; 2nd tranche up to Rs 25,000 repayable in 18 months; 3rd tranche up to Rs 50,000 repayable in 36 months; next tranche available on timely/early repayment, no prepayment penalty. Interest at lenders' prevailing rates (RBI guidelines for NBFC/MFIs). UPI-linked RuPay credit card with initial limit Rs 10,000 rising to Rs 30,000, valid 5 years, for vendors who repaid the 2nd tranche. Lending period till 31 March 2030; interest subsidy, guarantee and digital incentive liabilities serviced till 31 March 2033.",
+      "loan_or_subsidy_type": "Collateral-free working capital term loan with interest subsidy and digital cashback",
+      "application_procedure": "Three pre-application steps on pmsvanidhi.mohua.gov.in: understand the Loan Application Form requirements, ensure the mobile number is linked to Aadhaar, and determine the vendor category (surveyed with CoV/ID; surveyed without CoV, provisional CoV generated online; not surveyed with LoR; not surveyed without LoR, declare Covid one-time assistance or vending association membership). Then apply online under 'Apply for Loan' directly or through a Common Service Centre; the application is routed to the chosen lending institution for sanction.",
+      "application_url": "https://pmsvanidhi.mohua.gov.in/",
+      "official_source_url": "https://pmsvanidhi.mohua.gov.in/Default/ViewFile/?id=Scheme+Guidelines.pdf&path=MiscFiles",
+      "additional_source_urls": [
+        "https://pmsvanidhi.mohua.gov.in/Home/PreApplication",
+        "https://pmsvanidhi.mohua.gov.in/Home/Schemes",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206995&reg=3&lang=1"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "active",
+      "eligibility_conditions": [
+        "Applicant must be a street vendor vending in a city-region (statutory town, census town or peri-urban area) of a State/UT that has notified rules and schemes under the Street Vendors Act, 2014",
+        "Must hold a Certificate of Vending/ID card or Letter of Recommendation from the ULB/TVC (or Block Development Office for census towns/peri-urban areas); vendors left out of surveys may obtain an LoR or declare receipt of Covid one-time assistance or membership of a vending association",
+        "Subsequent tranches available only after timely or early repayment of the previous tranche",
+        "UPI-linked RuPay credit card only after successful repayment of the 2nd tranche",
+        "Mobile number must be linked to Aadhaar for e-KYC"
+      ],
+      "required_documents": [
+        "Aadhaar (with linked mobile number)",
+        "Certificate of Vending / ID card or Letter of Recommendation from ULB/TVC (or Survey Reference Number from ULB survey list)",
+        "Bank account details",
+        "Loan Application Form as per portal"
+      ],
+      "special_category_benefits": null,
+      "verification_notes": "Verified from the restructured PM SVANidhi Scheme Guidelines PDF hosted on pmsvanidhi.mohua.gov.in (loan tranches, interest subsidy, cashback, credit card, lending period to 31.03.2030, eligibility via CoV/LoR), the portal's Pre-Application Steps page, and PIB release ID 2206995 (20 Dec 2025) confirming Cabinet approval of 27 Aug 2025. No age, income or social category conditions are stated in the guidelines. State coverage depends on notification under the Street Vendors Act, 2014 (list not captured).",
+      "unverified_fields": []
+    },
+    {
+      "scheme_id": "zed",
+      "scheme_name": "MSME Sustainable (ZED) Certification Scheme",
+      "short_name": "ZED",
+      "description": "MSME Sustainable (ZED) Certification is a component of the MSME Champions Scheme that promotes Zero Defect Zero Effect practices among MSMEs through a three-level certification (Bronze, Silver, Gold) preceded by a ZED Pledge. Udyam-registered MSMEs receive a subsidy of 50-80% of the certification cost (100% for women-owned units), a Rs 10,000 joining reward on taking the pledge, handholding support and access to graded incentives from the Ministry and partner institutions. Registration is free and paperless through the ZED portal.",
+      "ministry": "Ministry of Micro, Small and Medium Enterprises",
+      "implementing_agency": "Ministry of MSME (Office of the Development Commissioner, MSME) through the ZED digital platform, with Quality Council of India (QCI) as implementation partner (scheme support e-mail zed.support@qcin.org); assessments by accredited assessment agencies",
+      "scheme_category": "certification",
+      "target_beneficiaries": "All MSMEs registered on the Udyam portal (Phase 1 focused on manufacturing MSMEs; Phase 2 extends to service-sector MSMEs); each unit under one Udyam registration applies separately.",
+      "eligible_sectors": [
+        "all"
+      ],
+      "eligible_business_stages": [
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "requires_udyam_registration": true,
+      "registration_requirements": "Valid Udyam Registration is the sole eligibility requirement; free online registration on zed.msme.gov.in, submission of an undertaking and the ZED Pledge before applying for a certification level.",
+      "enterprise_size_conditions": "Micro, small and medium enterprises as per Udyam classification; subsidy rate varies by size (micro 80%, small 60%, medium 50%).",
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": null,
+      "subsidy_percent_text": "Subsidy on cost of certification: Micro 80%, Small 60%, Medium 50%; 100% for MSMEs owned by women entrepreneurs; additional 10% for SC/ST-owned MSMEs or MSMEs in NER/Himalayan/LWE/Island territories/aspirational districts; additional 5% for MSMEs that are part of SFURTI or MSE-CDP clusters; limited-purpose joining reward of Rs 10,000 on taking the ZED Pledge (valid one year, usable once against certification cost).",
+      "funding_details": "Financial assistance is a subsidy on the prescribed certification fee for the applied level plus the Rs 10,000 joining reward (e.g. effective cost of Bronze becomes zero when the reward is used). Handholding support towards higher levels and technology upgradation, and graded benefits/incentives from MoMSME and partner institutions (e.g. higher CGTMSE guarantee cover for ZED-certified MSEs). Registration is free; certification/handholding fees are as prescribed in the scheme guidelines.",
+      "loan_or_subsidy_type": "Subsidy on certification cost plus joining reward (grant); no loan",
+      "application_procedure": "Register free of cost on zed.msme.gov.in using Udyam details, submit the undertaking and take the ZED Pledge (Rs 10,000 joining reward); then apply online for Bronze, Silver or Gold level; the MSME is assessed (desktop verification, remote and/or onsite assessment) by an accredited assessment agency, closes any non-conformities within the defined period and receives the ZED certificate on the agency's recommendation; certification may be upgraded any time before expiry.",
+      "application_url": "https://zed.msme.gov.in/",
+      "official_source_url": "https://zed.msme.gov.in/eligibility",
+      "additional_source_urls": [
+        "https://zed.msme.gov.in/subsidy-on-cost-of-certification",
+        "https://zed.msme.gov.in/zed-certification-levels",
+        "https://zed.msme.gov.in/certification-process",
+        "https://zed.msme.gov.in/introduction",
+        "https://zed.msme.gov.in/components",
+        "https://www.dcmsme.gov.in/SAMACHAR/MSMESchemebooklet2025-26.pdf"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "active",
+      "eligibility_conditions": [
+        "MSME must be registered on the Udyam Registration portal of MoMSME",
+        "Each unit under one Udyam registration must apply for certification separately to avail subsidy",
+        "Must take the ZED Pledge and submit an undertaking before applying for a certification level",
+        "Must conform to all requirements of the level applied for (Bronze, Silver or Gold) and close non-conformities within the defined period",
+        "Joining reward usable only once, within one year of taking the pledge"
+      ],
+      "required_documents": null,
+      "special_category_benefits": "100% certification subsidy for women-owned MSMEs; +10% for SC/ST-owned MSMEs or units in NER/Himalayan/LWE/Island territories/aspirational districts; +5% for SFURTI or MSE-CDP cluster members.",
+      "verification_notes": "Verified from zed.msme.gov.in pages (Eligibility, Subsidy on Cost of Certification, Certification Levels, Certification Process, Introduction, Components; site last updated 05 Nov 2026) and the MoMSME Scheme Booklet 2025-26, which lists ZED as a component of the MSME Champions Scheme (2021-22 to 2025-26). The MSME Champions Scheme period stated in the booklet ended 2025-26 but the ZED portal remains live and updated in Nov 2026, so status is recorded as active. Certification fee amounts and the required document list were not captured.",
+      "unverified_fields": [
+        "required_documents"
+      ]
+    },
+    {
+      "scheme_id": "pms",
+      "scheme_name": "Procurement and Marketing Support (PMS) Scheme",
+      "short_name": "PMS",
+      "description": "The PMS Scheme of the Office of the Development Commissioner (MSME) promotes market access for micro and small enterprises by subsidising participation in domestic and international trade fairs, exhibitions and vendor development programmes, and by supporting capacity building through adoption of modern packaging, bar codes and e-commerce platforms, national workshops and development of retail outlets for GI products. Eligible applicants are manufacturing and service MSEs holding a valid Udyam Registration certificate.",
+      "ministry": "Ministry of Micro, Small and Medium Enterprises",
+      "implementing_agency": "Office of the Development Commissioner (MSME), PMS Division, New Delhi, through MSME-Development and Facilitation Offices (MSME-DFOs) in the States",
+      "scheme_category": "market_access",
+      "target_beneficiaries": "Manufacturing and service sector micro and small enterprises with a valid Udyam Registration certificate (some components, such as bar code and e-commerce assistance, are for micro enterprises).",
+      "eligible_sectors": [
+        "manufacturing",
+        "services"
+      ],
+      "eligible_business_stages": [
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "requires_udyam_registration": true,
+      "registration_requirements": "Valid Udyam Registration (UR) certificate.",
+      "enterprise_size_conditions": "Micro and small enterprises (trade fair support for micro and small; bar code and e-commerce assistance for micro enterprises).",
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": null,
+      "subsidy_percent_text": "Trade fairs/exhibitions: 80% subsidy on built-up space rent for general category and 100% for SC/ST/women/PH/aspirational-district entrepreneurs, plus 100% of contingency expenditure (micro and small enterprises). Bar code: 80% of one-time registration fee and annual recurring fee for the first three years (micro enterprises). E-commerce: financial assistance on annual membership/subscription fee and contingency expenses such as photography, cataloguing and advertising (micro enterprises).",
+      "funding_details": "Reimbursement/subsidy of specified marketing costs (stall rent, contingency, bar code fees, e-commerce fees); also Government-organised participation in domestic/international trade fairs, vendor development programmes, national workshops/seminars and infrastructure support for retail outlets promoting GI products.",
+      "loan_or_subsidy_type": "Subsidy/reimbursement of marketing and capacity-building expenses; no loan",
+      "application_procedure": "Apply online through the MyMSME portal event listing (https://my.msme.gov.in/MyMsme/Reg/COM_ViewEvent.aspx) for the specific trade fair/exhibition or component; contact the MSME-DFO of the State or the PMS Division, O/o DC(MSME), Nirman Bhawan, New Delhi (pms.division@dcmsme.gov.in).",
+      "application_url": "https://my.msme.gov.in/MyMsme/Reg/COM_ViewEvent.aspx",
+      "official_source_url": "https://dcmsme.gov.in/CLCS_TUS_Scheme/PMS/Scheme_Guidelines.aspx",
+      "additional_source_urls": [
+        "https://www.dcmsme.gov.in/SAMACHAR/MSMESchemebooklet2025-26.pdf",
+        "http://dcmsme.gov.in/OM%20&%20PMS%20Scheme%20Guidelines.pdf"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "active",
+      "eligibility_conditions": [
+        "Applicant must be a manufacturing or service sector micro or small enterprise",
+        "Must hold a valid Udyam Registration certificate",
+        "Bar code and e-commerce platform assistance is limited to micro enterprises",
+        "Assistance is for participation in approved trade fairs/exhibitions/VDPs and specified capacity-building activities"
+      ],
+      "required_documents": null,
+      "special_category_benefits": "100% subsidy on built-up stall rent for SC/ST, women, physically handicapped and aspirational-district entrepreneurs (vs 80% for general).",
+      "verification_notes": "Verified from the DC(MSME) PMS scheme page (scope, eligibility, components, nature of assistance, how to apply, contact) and the MoMSME Scheme Booklet 2025-26 (pp. 18-19). The official 'OM & PMS Scheme Guidelines' PDF on dcmsme.gov.in is a scanned image document that could not be text-extracted, so monetary caps per component (e.g. maximum reimbursement per fair) and scheme duration were not verified. myscheme.gov.in page not readable via curl.",
+      "unverified_fields": [
+        "required_documents"
+      ]
+    },
+    {
+      "scheme_id": "clcss",
+      "scheme_name": "Credit Linked Capital Subsidy Scheme (CLCS component of the Credit Linked Capital Subsidy and Technology Upgradation Scheme, CLCS-TUS)",
+      "short_name": "CLCSS / CLCS-TUS",
+      "description": "CLCSS, in operation since 2000-01, provided an upfront 15% capital subsidy (maximum Rs 15 lakh) on institutional term loans of up to Rs 1 crore taken by micro and small enterprises to buy new plant and machinery embodying approved technologies in identified sub-sectors. As a component of CLCS-TUS it was approved in February 2019 for reference years 2017-18 to 2019-20 and, per the DC(MSME) order of 22 March 2021, was in operation only till 31 March 2020. The successor MSME Champions Scheme (2021-22 to 2025-26) contains no capital subsidy component, so the scheme is treated as closed.",
+      "ministry": "Ministry of Micro, Small and Medium Enterprises",
+      "implementing_agency": "Office of the Development Commissioner (MSME) through 11 nodal banks/agencies (SIDBI, NABARD, SBI, Bank of Baroda, PNB, Bank of India, TIICL, Andhra Bank, Corporation Bank, Canara Bank, Indian Bank) and primary lending institutions",
+      "scheme_category": "subsidy",
+      "target_beneficiaries": "Micro and small enterprises (new and existing) availing institutional credit for purchase of new plant and machinery under approved technologies/sub-sectors (historical).",
+      "eligible_sectors": [
+        "manufacturing"
+      ],
+      "eligible_business_stages": [
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": null,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": "Historical: MSE registration (Udyog Aadhaar/UAM at the time) was mandatory for availing the subsidy under the CLCS component (revised guidelines, Dec 2019).",
+      "enterprise_size_conditions": "Micro and small enterprises only; medium and large enterprises not eligible (historical).",
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": 10000000,
+      "subsidy_percent_text": "Historical: upfront 15% capital subsidy on institutional credit up to Rs 1 crore (subsidy cap Rs 15 lakh) for identified sectors/sub-sectors/technologies; for SC/ST, women, NER/Hill States/aspirational districts/LWE districts the subsidy was admissible for acquisition/replacement of core plant and machinery of any kind.",
+      "funding_details": "Historical: 15% capital subsidy on eligible term loan for new plant and machinery, released through nodal banks/agencies to the lending bank; second-hand and fabricated machinery not eligible; Government allocation of Rs 2,360 crore for reference years 2017-18 to 2019-20.",
+      "loan_or_subsidy_type": "Capital subsidy linked to institutional term loan (historical)",
+      "application_procedure": "Historical: the MSE approached its lending bank branch/PLI for a term loan for eligible machinery; the bank filed the subsidy claim online through the dedicated application and tracking MIS, routed via the nodal bank/agency to the Ministry. No new applications are being accepted; the CLCS component was in operation only till 31 March 2020 (DC(MSME) order dated 22.03.2021).",
+      "application_url": null,
+      "official_source_url": "https://dcmsme.gov.in/CLCS_TUS_Scheme/CLCS/Scheme_Guidelines.aspx",
+      "additional_source_urls": [
+        "https://dcmsme.gov.in/Order_CLCS_220321.pdf",
+        "https://dcmsme.gov.in/CLCS-TUS-Revised-Guidelines.pdf",
+        "https://www.dcmsme.gov.in/schemes/faqs.pdf",
+        "https://www.dcmsme.gov.in/SAMACHAR/MSMESchemebooklet2025-26.pdf"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "closed",
+      "eligibility_conditions": [
+        "Historical: micro or small enterprise availing institutional credit to buy new plant and machinery approved under the scheme",
+        "Historical: second-hand and fabricated machinery not eligible",
+        "Historical: term loan sanctioned/reference year within 2017-18 to 2019-20; CLCS component operational only till 31.03.2020",
+        "No new applications are being accepted as of 2026-12-10"
+      ],
+      "required_documents": null,
+      "special_category_benefits": "Historical: SC/ST, women and units in NER/Hill States/aspirational districts/LWE districts could claim subsidy on acquisition/replacement of core plant and machinery of any kind. Note: a separate Special Credit Linked Capital Subsidy Scheme (25% subsidy for SC/ST entrepreneurs) continues under the National SC-ST Hub of NSIC and is not covered here.",
+      "verification_notes": "Status verified from DC(MSME) order F.No. EA-16024/34/2020-CLCSS-DCMSME dated 22.03.2021 ('Discontinuation of CLCS component of CLCS-TU scheme': the component was in operation till 31.03.2020 only and continuation was under evaluation), the CLCS-TUS revised guidelines (Dec 2019; validity till 31 March 2020), the undated DC(MSME) CLCSS FAQ (no applications accepted beyond 31 March 2017 under an earlier OM) and the MoMSME Scheme Booklet 2025-26, which describes the MSME Champions Scheme (ZED, Innovative, Lean, Digital MSME) as having replaced CLCS-TUS with no CLCS component. No later order reviving the scheme was found on dcmsme.gov.in or PIB. The Lok Sabha reply (AU534, 22 July 2021) found via search could not be downloaded (eparlib.sansad.in timed out). Historical parameters are from the dcmsme.gov.in scheme page.",
+      "unverified_fields": [
+        "required_documents"
+      ]
+    },
+    {
+      "scheme_id": "pmfme",
+      "scheme_name": "Pradhan Mantri Formalisation of Micro Food Processing Enterprises Scheme",
+      "short_name": "PMFME",
+      "description": "PMFME is a centrally sponsored scheme of the Ministry of Food Processing Industries, launched in June 2020, that provides financial, technical and business support for upgrading existing micro food processing enterprises and setting up new ones, following a One District One Product approach. Individual units receive a credit-linked capital subsidy of 35% of eligible project cost (maximum Rs 10 lakh); groups (FPOs, SHGs, co-operatives) receive 35% subsidy for common infrastructure (up to Rs 3 crore), seed capital of Rs 40,000 per SHG member, 50% branding and marketing grants, and capacity building. The scheme was approved for 2020-21 to 2024-25 with an outlay of Rs 10,000 crore and subsequently extended.",
+      "ministry": "Ministry of Food Processing Industries",
+      "implementing_agency": "Ministry of Food Processing Industries with State Nodal Agencies (SNAs), District Level Committees, District Resource Persons (DRPs) for handholding, and National Institute of Food Technology Entrepreneurship and Management (NIFTEM) and State Level Technical Institutions for technical support; loans by banks",
+      "scheme_category": "subsidy",
+      "target_beneficiaries": "Individual micro food processing entrepreneurs, proprietorship and partnership firms, FPOs, SHGs, co-operatives, NGOs and private limited companies that have established or propose to establish micro food processing units; SHG members engaged in food processing (seed capital).",
+      "eligible_sectors": [
+        "food_processing"
+      ],
+      "eligible_business_stages": [
+        "idea",
+        "pre_startup",
+        "newly_established",
+        "existing",
+        "expanding"
+      ],
+      "min_age": 18,
+      "max_age": null,
+      "income_conditions": null,
+      "max_annual_family_income_inr": null,
+      "social_category_conditions": null,
+      "gender_conditions": null,
+      "state_restrictions": null,
+      "requires_udyam_registration": null,
+      "registration_requirements": "Application through the PMFME online MIS portal (pmfme.mofpi.gov.in) with support from District Resource Persons; for common infrastructure, in-principle bank approval must be submitted before applying; formalisation (FSSAI registration, GST, Udyam) is an objective of the scheme but was not read as a precondition.",
+      "enterprise_size_conditions": "Micro food processing enterprises in the unorganised segment; eligible project cost comprises plant and machinery and technical civil work (max 30% of eligible cost), excluding land and rented/leased shed.",
+      "max_project_cost_inr": null,
+      "max_loan_amount_inr": null,
+      "subsidy_percent_text": "Individual units: credit-linked capital subsidy of 35% of eligible project cost, maximum Rs 10 lakh per unit, with minimum 10% beneficiary contribution and balance bank loan; no subsidy on working capital. Common infrastructure (FPOs/FPCs/co-operatives/SHGs/Government agencies): 35% subsidy, maximum Rs 3 crore per unit. Seed capital: up to Rs 40,000 per SHG member, maximum Rs 4 lakh per SHG. Branding and marketing: grant up to 50% for groups/SPVs. Capacity building: 3-day training for credit-linked beneficiaries, 1-day for seed capital beneficiaries.",
+      "funding_details": "Credit-linked grant released to the bank loan account after sanction; applicants may avail interest subvention and top-up convergence with other Government schemes and remain eligible even if they have taken loans under other subsidy-linked schemes; cost shared between Centre and States (centrally sponsored).",
+      "loan_or_subsidy_type": "Credit-linked capital subsidy (grant) with bank loan; seed capital grant via SHG federations; branding/marketing grant",
+      "application_procedure": "Register and apply online on the PMFME MIS portal (https://pmfme.mofpi.gov.in, 'Apply Now' / 'Register New User'); District Resource Persons help prepare the DPR and application; the District Level Committee recommends the case, the bank sanctions the loan and the subsidy is released; common infrastructure applicants must first obtain in-principle bank approval; SHG seed capital is routed through the SHG federation under the State Rural Livelihood Mission.",
+      "application_url": "https://pmfme.mofpi.gov.in/pmfme/#/Register-New-User",
+      "official_source_url": "https://www.mofpi.gov.in/schemes/pmfme",
+      "additional_source_urls": [
+        "https://www.mofpi.gov.in/api/documents/file/pmfme_guidelines_english-2.pdf",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2264199&reg=6&lang=1",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291793&reg=48&lang=1",
+        "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2227153&reg=3&lang=2"
+      ],
+      "last_verified_date": "2026-12-10",
+      "scheme_status": "unclear",
+      "eligibility_conditions": [
+        "Individual applicant must be above 18 years of age and have passed at least VIII standard",
+        "Only one person from one family is eligible for financial assistance (family includes self, spouse and children)",
+        "Applicant must have ownership right of the enterprise (proprietary or partnership firm)",
+        "Existing units: preference to those producing the district's ODOP product; new units (individual or group) supported only for ODOP products",
+        "Eligible project cost excludes land and rented/leased shed; technical civil work capped at 30% of eligible project cost",
+        "Minimum 10% beneficiary contribution; balance as bank loan; no subsidy on working capital",
+        "Seed capital: only SHG members presently engaged in food processing, with commitment to use funds for working capital and small tools",
+        "Common infrastructure: FPOs/FPCs/co-operatives/SHG federations/Government agencies; in-principle bank approval required before applying; no minimum turnover/experience condition"
+      ],
+      "required_documents": null,
+      "special_category_benefits": null,
+      "verification_notes": "Components, subsidy rates, eligibility and application route verified from the MoFPI PMFME scheme page and the official PMFME Scheme Guidelines PDF (mofpi.gov.in). Status set to 'unclear': the guidelines state the period 2020-21 to 2024-25; PIB (PRID 2227153, 2026) says operational up to 2025-26; PIB release dated 22 May 2026 (PRID 2264199) says the scheme 'has been extended till September 2026'; PIB release of 30 Jul 2026 (PRID 2291793) says MoFPI 'is implementing' it; no official order confirming continuation beyond September 2026 was found as of 2026-12-10, although the MoFPI page and 'Apply Now' link remain live. The pmfme.mofpi.gov.in portal is a client-side app (curl returned only the shell). Udyam requirement and document list not read from an official page.",
+      "unverified_fields": [
+        "requires_udyam_registration",
+        "required_documents",
+        "max_project_cost_inr"
+      ]
+    }
+  ]
+}

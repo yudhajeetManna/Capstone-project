@@ -1,0 +1,463 @@
+ 
+ 
+ 
+ 
+ 
+ Announcement / Notice 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Update 
+ 
+ 
+ 
+ 
+ The Agriculture Infrastructure Fund (AIF) Scheme permits convergence with various Central and State Government schemes, including MIDH, PMFME, SMAM, GOBAR-Dhan, PMKSY, AMI, PACS as MSC, RKVY, PMEGP, and PM-KUSUM (Components A, B & C), for only eligible projects/assets and beneficiaries as per the AIF Scheme Guidelines.
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ भारत सरकार 
+ Government of India 
+ 
+ 
+ 
+ 
+ कृषि एवं किसान कल्याण मंत्रालय 
+ Agricultural & Farmers Welfare Department 
+ 
+
+
+ 
+
+ 
+ 
+ Skip to main content 
+ 
+ -A 
+ A 
+ +A 
+ 
+ 
+ 
+ 
+ 
+
+ .bhashini-plugin-container > div:nth-child(2)
+ Specificity: (0,2,1) {
+ display: inline !important;
+ }
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Agriculture Infrastructure Fund
+ 
+ कृषि अवसंरचना कोष 
+ 
+ 
+ 
+ 
+ <input type="text"
+ class=" form-control w-100 w-sm-25 w-md-50 w-lg-25 small border-info rounded-pill pe-1"
+ placeholder="Search" />
+ 
+ 
+ 
+ 
+ 
+ 
+ Monthly Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ Geo Tagged Dashboard 
+ 
+
+
+ 
+ 
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home (current) 
+ 
+ 
+ About Scheme 
+ 
+ Scheme Overview 
+ Scheme Objective 
+ Key Features 
+ Fund Allocation 
+ 
+ 
+ 
+ Eligibility 
+ 
+ Who Can Apply 
+ Eligible Project 
+ 
+ 
+ 
+ Beneficiary Corner 
+ 
+ Register as Beneficiary 
+ Recover Beneficiary ID 
+ Convergence with Other Schemes 
+ 
+ 
+ 
+ Lending Institutions 
+ 
+ Eligible Institutions 
+ Interest Rates 
+ Jurisdiction 
+ 
+ 
+ 
+ Scheme Monitoring 
+ 
+ Scheme Dashboard 
+ Sanctioned State And District Wise (MIS) 
+ Geo-Tagged Dashboard 
+ Geo-Tagged Progress (MIS) 
+ 
+ Monitoring Committees 
+ MIS Report 
+ Sanctioned Lending Institution Branch Wise (MIS) 
+ Sanctioned Lending Institution State Wise (MIS) 
+ Financial Year Wise (MIS) 
+ Claim Released by Ministry 
+ PM DDY State and District Wise Mis Report 
+
+
+
+
+
+ 
+ 
+ 
+ Resources 
+ 
+ Scheme SOP 
+ Circulars 
+ Document Checklists 
+
+ DPR Samples & Templates 
+ Presentations 
+ Video Tutorials 
+ Krishi Mapper App (Android) 
+ 
+ 
+ 
+ Assistance 
+ 
+ FAQs 
+ Help 
+ Support 
+ 
+ 
+
+ 
+ Benefit Calculator 
+ 
+
+
+ 
+ Announcement 
+ 
+ 
+ AIF FeedBack 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+ 
+ Login 
+ 
+ 
+ 
+
+
+
+
+ 
+ 
+
+ 
+ 
+ Twitter 
+ Facebook 
+ LinkedIn 
+ Instagram 
+ Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Announcement / Notice 
+ 
+ 
+ 
+ 
+ 
+ All interested stakeholders are hereby informed that the Request for Proposal (RFP) titled “ Hiring of Consultants - Milestone/Deliverable Based - Technology Consultants, Management Consultant ” has been issued by the Department of Agriculture & Farmers Welfare (DA&FW) .
+ 
+ The details are as follows:
+ 
+ Bid Number: GEM/2025/B/6816616 
+ Bid Start Date: 23-October-2025 
+ Bid End Date: 15-December-2025 
+ Service Title: Hiring of Consultants - Milestone/Deliverable Based - Technology Consultants, Management Consultant 
+ Mode of Submission: On-line through GeM Portal 
+ Bid Validity: 180 Days 
+ EMD Amount: ₹20,00,000 (Rupees Twenty Lakh Only) 
+ Duration of Contract: 3 Years (can be extended based on performance) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Beneficiary Corner 
+ 
+ 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/registration.svg" />
+ Beneficiary 
+ Registration 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/circles.svg" />
+ Benefit Under Other 
+ Schemes 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/Audience.svg"
+ width="50%"
+ height="50%" />
+ Common Users 
+ DCCBs 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/mou.svg"
+ width="50%"
+ height="50%" />
+ MoU with 
+ Banks 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/guidelines.svg"
+ width="50%"
+ height="50%" />
+ Scheme 
+ Guidelines 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/intrestRates.svg" />
+ Interest 
+ Rates 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Related Links 
+ 
+ 
+ 
+ 
+ 
+ 
+ Krishi Katha 
+ 
+ <a class="link p-2" href="https://krishinivesh.gov.in/" target="_blank"
+ 
+ Krishi Nivesh Portal 
+ 
+ 
+ 
+ Loan Application Process Video (English) 
+ 
+ 
+ 
+ Loan Application Process Video (Hindi) 
+ 
+ 
+ 
+ 
+
+ 
+ Download Krishi Mapper 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ | 
+ Support 
+ | 
+ FAQ 
+ | 
+ Sitemap 
+ | 
+ Website Policies 
+ | 
+ Web Information Manager 
+ 
+ 
+ 
+ 
+ This website belongs to and Website Content Managed by Department of Agriculture & Farmers Welfare
+ 
+ 
+ Visitor Counter :
+ Total Visitor : 3678312
+
+ 
+ | Today: 3121 
+ Last updated on 24,Oct,2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [].forEach.call(document.getElementsByClassName('mvc-grid'), function (element) {
+ new MvcGrid(element);
+ });
+ 
+
+ 
+ 
+ $(document).ready(function () {
+ document.getElementById("increase-font").addEventListener("click", () => adjustFontSize(2));
+ document.getElementById("decrease-font").addEventListener("click", () => adjustFontSize(-2));
+ document.getElementById("reset-font").addEventListener("click", resetFontSize);
+ function adjustFontSize(change) {
+ let root = document.documentElement;
+ let currentSize = parseInt(getComputedStyle(root).getPropertyValue('--font-size'));
+ let newSize = currentSize + change;
+ root.style.setProperty('--font-size', newSize + 'px');
+ }
+ function resetFontSize() {
+ document.documentElement.style.setProperty('--font-size', '16px');
+ }
+ });
+ 
+ 
+ 
+ 
+ 

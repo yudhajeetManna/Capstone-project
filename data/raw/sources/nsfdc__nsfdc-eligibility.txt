@@ -1,0 +1,1647 @@
+ 
+ 
+ 
+ 
+ 
+ Home - NSFDC 
+ 
+ 
+ 
+ 
+ 
+ -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ -->
+ 
+ 
+ 
+.link-blue {
+ color: #0D6EFD !important;
+}
+.link-blue:hover {
+ color: #0a58ca !important;
+}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ NSFDC 
+ -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <img src="https://nsfdc.nic.in/storage/uploads-image/header/20260416_173046_YNUqbG.png"
+ alt="logo">
+ 
+ 
+ 
+ नेशनल शेड्यूल्ड कास्ट्स फाइनेंस एंड डेवलपमेंट कॉर्पोरेशन
+ भारत सरकार का एक उपक्रम, सामाजिक न्याय और अधिकारिता मंत्रालय। 
+ आईएसओ 9001 : 2015 प्रमाणित कंपनी 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <input type="text" class="form-control"
+ placeholder="खोज..."
+ aria-label="Search term" id="search-input-header" onkeyup="searchPage()"
+ name="search" value="">
+ 
+ 
+ 
+ 
+ -->
+ 
+ 
+ 
+ 
+ 
+ <a href="https://swachhbharatmission.ddws.gov.in/" class="external-link"
+ data-url="https://swachhbharatmission.ddws.gov.in/"
+ onclick="handleExternalLink(event, this)">
+ <img src="https://nsfdc.nic.in/storage/uploads-image/header/20260513_223125_dlFHz7.jpg"
+ alt="Swachh Bharat">
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <svg width="32" height="32" aria-label="Skip to main Content icon"
+ viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+ <path
+ d="M27.0335 5.69397H8.61686C8.04223 5.69397 7.49113 5.92224 7.0848 6.32857C6.67847 6.7349 6.4502 7.286 6.4502 7.86064V12.194H8.08324V7.19397H27.7002V23.694H8.06142V18.694H6.4502V23.0273C6.4502 23.6019 6.67847 24.153 7.0848 24.5594C7.49113 24.9657 8.04223 25.194 8.61686 25.194H27.0335C27.6082 25.194 28.1593 24.9657 28.5656 24.5594C28.9719 24.153 29.2002 23.6019 29.2002 23.0273V7.86064C29.2002 7.286 28.9719 6.7349 28.5656 6.32857C28.1593 5.92224 27.6082 5.69397 27.0335 5.69397ZM10.7835 18.694V16.5754H3.2002V14.694H10.7835V12.194L14.5 15.5L10.7835 18.694ZM24.8669 16H17.2835V14.3606H24.8669V16ZM24.8669 12.194H17.2835V10.694H24.8669V12.194ZM21.6169 20.194H17.2835V18.694H21.6169V20.194Z">
+ 
+ 
+ 
+ 
+ 
+ 
+ <div type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown"
+ aria-expanded="false">
+ 
+ 
+ <div class="bhashini-plugin-container" style="float:right;" role="button"
+ tabindex="0" aria-label="Change language"> 
+ 
+ 
+ <a href="#" type="button" data-bs-toggle="offcanvas"
+ data-bs-target="#offcanvasRight" aria-controls="offcanvasRight">
+ <svg width="36" height="36" viewBox="0 0 24 24" fill="none"
+ xmlns="http://www.w3.org/2000/svg" aria-label="Accessibility">
+ <path
+ d="M9.10943 11.1621C8.04754 11.1621 7.02744 11.1639 6.00735 11.1603C5.80813 11.1603 5.60625 11.1532 5.41059 11.1212C4.5817 10.986 3.99295 10.2766 4.00006 9.43644C4.00718 8.61673 4.63684 7.89038 5.44883 7.77392C5.62403 7.74902 5.80279 7.74191 5.98067 7.74191C9.981 7.74013 13.9813 7.73836 17.9817 7.74458C18.2449 7.74458 18.5197 7.76591 18.7688 7.84326C19.5114 8.07352 19.9721 8.78121 19.9223 9.55912C19.8742 10.3113 19.2944 10.9789 18.5446 11.1096C18.2734 11.1567 17.9923 11.1576 17.7158 11.1594C16.7633 11.1647 15.8099 11.1612 14.7613 11.1612C14.82 12.0778 14.7666 12.9811 14.9543 13.831C15.3945 15.8225 15.9548 17.7873 16.4555 19.7654C16.6912 20.698 16.1994 21.6039 15.3207 21.9027C14.3264 22.2405 13.2796 21.6662 13.0279 20.6189C12.6864 19.1955 12.368 17.7659 12.039 16.3399C12.0256 16.2812 12.0061 16.2243 11.9243 16.1647C11.7597 16.8813 11.5943 17.5988 11.4289 18.3153C11.2546 19.0719 11.0918 19.8312 10.9033 20.5842C10.6516 21.5862 9.71508 22.148 8.73768 21.9053C7.79585 21.6706 7.22933 20.7122 7.47746 19.7298C7.92747 17.9446 8.35614 16.1532 8.86397 14.384C9.16635 13.3305 9.08898 12.2769 9.10854 11.1621H9.10943ZM11.9972 8.88256C10.0077 8.88256 8.01819 8.88256 6.0278 8.88256C5.8944 8.88256 5.75921 8.87989 5.62937 8.90123C5.33766 8.94746 5.14556 9.1715 5.14289 9.44799C5.14022 9.72982 5.32165 9.94942 5.61692 10.0019C5.73609 10.0232 5.8606 10.0214 5.98244 10.0214C7.01588 10.0232 8.0502 10.0161 9.08364 10.025C9.68307 10.0303 10.198 10.4046 10.2176 10.9389C10.2505 11.8582 10.3207 12.8006 10.1615 13.695C9.91074 15.0997 9.48385 16.4732 9.12988 17.8602C8.94846 18.5696 8.75547 19.2755 8.58026 19.9868C8.47976 20.3939 8.67898 20.7211 9.05162 20.8082C9.39669 20.8891 9.70708 20.6767 9.81469 20.2846C9.82359 20.2526 9.82625 20.2188 9.83337 20.1868C10.2336 18.4345 10.632 16.6822 11.0393 14.9316C11.0865 14.7298 11.1514 14.5173 11.2661 14.3502C11.4636 14.0639 11.7659 13.9475 12.1137 14.0124C12.5166 14.0879 12.7522 14.3413 12.8438 14.7387C13.2574 16.5444 13.6736 18.35 14.089 20.1557C14.0961 20.1877 14.0978 20.2224 14.1058 20.2544C14.2108 20.6704 14.5221 20.8945 14.876 20.8109C15.2602 20.7202 15.4479 20.3859 15.3394 19.9565C15.0744 18.9137 14.804 17.8717 14.5319 16.8306C14.0578 15.0179 13.5002 13.2247 13.6656 11.3043C13.7385 10.4517 14.1085 10.0232 14.9739 10.0205C15.9628 10.0179 16.9527 10.0205 17.9417 10.0197C18.0528 10.0197 18.1649 10.0214 18.2734 10.0028C18.5989 9.94764 18.7999 9.70493 18.7821 9.40443C18.7643 9.11193 18.5589 8.91456 18.2334 8.88611C18.1231 8.87634 18.011 8.87989 17.8999 8.87989C15.9326 8.87989 13.9653 8.87989 11.9972 8.87989V8.88256Z">
+ 
+ <path
+ d="M11.8695 6.62963C10.5689 6.62692 9.54837 5.59711 9.55472 4.29402C9.56106 3.02713 10.6124 1.9928 11.8867 2.00004C13.1574 2.00818 14.187 3.05065 14.1843 4.3275C14.1816 5.60707 13.1511 6.63144 11.8695 6.62872V6.62963ZM13.0251 4.31031C13.0206 3.67415 12.4858 3.1502 11.8514 3.15925C11.2287 3.16829 10.7148 3.68953 10.7139 4.31121C10.7121 4.96185 11.2197 5.46861 11.8704 5.46771C12.523 5.4668 13.0305 4.95733 13.0251 4.3094V4.31031Z">
+ 
+ 
+ 
+ 
+ 
+ Language 
+ 
+ English 
+ हिन्दी 
+ 
+ -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in"
+ class="header-nav-link ">
+ मुख्य पृष्ठ
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="javascript:void(0);"
+ class="header-nav-link ">
+ संगठन
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/about-us-3"
+ class="dropdown-menu-link ">
+ हमारे बारे में
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/awards-certifications"
+ class="dropdown-menu-link ">
+ पुरस्कार और प्रमाणन
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/board-of-directors"
+ class="dropdown-menu-link ">
+ निदेशक मंडल
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/our-channel-partners"
+ class="dropdown-menu-link ">
+ चैनल पार्टनर
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/nsfdc-executives"
+ class="dropdown-menu-link ">
+ एनएसएफडीसी के अधिकारी
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/head-office-organisation"
+ class="dropdown-menu-link ">
+ प्रधान कार्यालय
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/head-office-liaison-centre-organisation"
+ class="dropdown-menu-link ">
+ संपर्क केंद्र
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="javascript:void(0);"
+ class="header-nav-link ">
+ प्रस्ताव
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/scheme"
+ class="dropdown-menu-link ">
+ ऋण/क्रेडिट योजनाएँ
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="javascript:void(0);"
+ class="dropdown-menu-link ">
+ लाभार्थी दिशानिर्देश
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/eligibility-requirements"
+ class="dropdown-menu-link active">
+ पात्रता की जरूरतें
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/how-to-apply-2"
+ class="dropdown-menu-link ">
+ आवेदन कैसे करें
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/indicative-activities"
+ class="dropdown-menu-link ">
+ सांकेतक गतिविधियाँ
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/allocation-of-funds"
+ class="dropdown-menu-link ">
+ मार्गदर्शक सिद्धांत
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/skill-development-training-programmes"
+ class="dropdown-menu-link ">
+ कौशल विकास प्रशिक्षण कार्यक्रम
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/corporate-social-responsibility"
+ class="dropdown-menu-link ">
+ कॉर्पोरेट की सामाजिक जिम्मेदारी
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="javascript:void(0);"
+ class="header-nav-link ">
+ प्रलेख
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/annual-reports"
+ class="dropdown-menu-link ">
+ वार्षिक रिपोर्ट
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/publication"
+ class="dropdown-menu-link ">
+ प्रकाशन
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/mou"
+ class="dropdown-menu-link ">
+ सहमति ज्ञापन
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/moa"
+ class="dropdown-menu-link ">
+ एमओए
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/nsfdc-corporate-policies"
+ class="dropdown-menu-link ">
+ कॉर्पोरेट नीतियां
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/performance-data"
+ class="dropdown-menu-link ">
+ प्रदर्शन डेटा
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="javascript:void(0);"
+ class="header-nav-link ">
+ मीडिया
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/news"
+ class="dropdown-menu-link ">
+ समाचार एवं घटनाक्रम
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/photo-gallery"
+ class="dropdown-menu-link ">
+ फोटो गैलरी
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/video-gallery"
+ class="dropdown-menu-link ">
+ वीडियो गैलरी
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/success-stories"
+ class="dropdown-menu-link ">
+ सफलता की कहानियाँ
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="javascript:void(0);"
+ class="header-nav-link ">
+ जुड़ें
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/head-office"
+ class="dropdown-menu-link ">
+ प्रधान कार्यालय
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/head-office-liaison-centre"
+ class="dropdown-menu-link ">
+ संपर्क केंद्र
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/vacancies"
+ class="dropdown-menu-link ">
+ रिक्तियां
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/tenders-and-notices"
+ class="dropdown-menu-link ">
+ निविदा/सूचनाएँ
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/rti"
+ class="dropdown-menu-link ">
+ सूचना का अधिकार
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/contact-us"
+ class="dropdown-menu-link ">
+ हमसे संपर्क करें
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/faqs"
+ class="dropdown-menu-link ">
+ पूछे जाने वाले प्रश्न
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <button class="header-user-event-button navbar-toggler d-block d-lg-none"
+ type="button"
+ data-bs-toggle="offcanvas"
+ data-bs-target="#offcanvasManu">
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in"
+ class="">
+ मुख्य पृष्ठ
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="javascript:void(0);"
+ class="">
+ संगठन
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/about-us-3"
+ class="">
+ हमारे बारे में
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/awards-certifications"
+ class="">
+ पुरस्कार और प्रमाणन
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/board-of-directors"
+ class="">
+ निदेशक मंडल
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/our-channel-partners"
+ class="">
+ चैनल पार्टनर
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/nsfdc-executives"
+ class="">
+ एनएसएफडीसी के अधिकारी
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/head-office-organisation"
+ class="">
+ प्रधान कार्यालय
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/head-office-liaison-centre-organisation"
+ class="">
+ संपर्क केंद्र
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="javascript:void(0);"
+ class="">
+ प्रस्ताव
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/scheme"
+ class="">
+ ऋण/क्रेडिट योजनाएँ
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="javascript:void(0);"
+ class="">
+ लाभार्थी दिशानिर्देश
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/eligibility-requirements"
+ class="active">
+ पात्रता की जरूरतें
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/how-to-apply-2"
+ class="">
+ आवेदन कैसे करें
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/indicative-activities"
+ class="">
+ सांकेतक गतिविधियाँ
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/allocation-of-funds"
+ class="">
+ मार्गदर्शक सिद्धांत
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/skill-development-training-programmes"
+ class="">
+ कौशल विकास प्रशिक्षण कार्यक्रम
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/corporate-social-responsibility"
+ class="">
+ कॉर्पोरेट की सामाजिक जिम्मेदारी
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="javascript:void(0);"
+ class="">
+ प्रलेख
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/annual-reports"
+ class="">
+ वार्षिक रिपोर्ट
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/publication"
+ class="">
+ प्रकाशन
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/mou"
+ class="">
+ सहमति ज्ञापन
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/moa"
+ class="">
+ एमओए
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/nsfdc-corporate-policies"
+ class="">
+ कॉर्पोरेट नीतियां
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/performance-data"
+ class="">
+ प्रदर्शन डेटा
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="javascript:void(0);"
+ class="">
+ मीडिया
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/news"
+ class="">
+ समाचार एवं घटनाक्रम
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/photo-gallery"
+ class="">
+ फोटो गैलरी
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/video-gallery"
+ class="">
+ वीडियो गैलरी
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/success-stories"
+ class="">
+ सफलता की कहानियाँ
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="javascript:void(0);"
+ class="">
+ जुड़ें
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/head-office"
+ class="">
+ प्रधान कार्यालय
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/head-office-liaison-centre"
+ class="">
+ संपर्क केंद्र
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/vacancies"
+ class="">
+ रिक्तियां
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/tenders-and-notices"
+ class="">
+ निविदा/सूचनाएँ
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/rti"
+ class="">
+ सूचना का अधिकार
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/contact-us"
+ class="">
+ हमसे संपर्क करें
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a href="https://nsfdc.nic.in/faqs"
+ class="">
+ पूछे जाने वाले प्रश्न
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ पात्रता की जरूरतें
+ 
+ 
+ 
+ 
+ 
+ मुख्य पृष्ठ
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <a class="nav-link active "
+ href="https://nsfdc.nic.in/eligibility-requirements">
+ पात्रता की जरूरतें
+ 
+ 
+ 
+ 
+ <a class="nav-link "
+ href="https://nsfdc.nic.in/how-to-apply-2">
+ आवेदन कैसे करें
+ 
+ 
+ 
+ 
+ <a class="nav-link "
+ href="https://nsfdc.nic.in/indicative-activities">
+ सांकेतक गतिविधियाँ
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ The eligibility criteria for financial assistance under the National Scheduled Castes Finance and Development Corporation (NSFDC) schemes are as follows: Caste Requirement: &nbsp;The beneficiary(ies) must belong to the Scheduled Caste (SC) community. Eligible Entities: &nbsp;Individuals, Partnership Firms, and Co-operative Societies are eligible to undertake income-generating activities. Conditions for Partnership Firms and Co-operative Societies Proposals submitted by Partnership Firms and Co-operative Societies shall be considered subject to the following mandatory conditions: Membership Composition: &nbsp;All members of the Partnership Firm or Co-operative Society must belong to the Scheduled Caste community. Income Ceiling: &nbsp;The annual family income of each individual member/applicant must not exceed ₹ 5.00 lakh. Income Criteria Credit/Loan-Based Schemes: &nbsp;The annual family income of applicants must not exceed&nbsp; ₹ 5.00 lakh &nbsp;(applicable to both rural and urban areas, effective from January 7, 2026). Skill Development Training Programmes: &nbsp;There is&nbsp; no income criterion &nbsp;for participation in Skill Development Training Programmes. Application Process and Channelization Submission of Proposals: &nbsp;Applicants are required to apply for financial assistance from NSFDC through the concerned State Channelizing Agencies (SCAs) or Channelizing Agencies (CAs). Communication Protocol: &nbsp;Direct contact or correspondence from applicants or beneficiaries shall not be entertained by NSFDC under any circumstances. Verification Responsibility Primary Verification: &nbsp;The verification of eligibility criteria shall be the sole responsibility of the concerned SCAs/CAs. Right to Audit: &nbsp;Notwithstanding the above, NSFDC reserves the right to re-verify the eligibility of any applicant at its own discretion. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ उपयोगी लिंक 
+ 
+ 
+ <a href="https://nsfdc.nic.in/form" target="_self"
+ data-base="16" style="font-size: 16px;"><i
+ class="fa-sharp-duotone fa-solid fa-chevron-right"> 
+ Forms 
+ <a href="https://nsfdc.nic.in/website-policies" target="_self"
+ data-base="16" style="font-size: 16px;"><i
+ class="fa-sharp-duotone fa-solid fa-chevron-right"> 
+ Website Policies 
+ <a href="https://nsfdc.nic.in/about-us-3" target="_self"
+ data-base="16" style="font-size: 16px;"><i
+ class="fa-sharp-duotone fa-solid fa-chevron-right"> 
+ About Us 
+ <a href="https://nsfdc.nic.in/related-links" target="_self"
+ data-base="16" style="font-size: 16px;"><i
+ class="fa-sharp-duotone fa-solid fa-chevron-right"> 
+ Related Links 
+ <a href="https://nsfdc.nic.in/contact-us" target="_blank"
+ data-base="16" style="font-size: 16px;"><i
+ class="fa-sharp-duotone fa-solid fa-chevron-right"> 
+ Contact Us 
+ <a href="https://nsfdc.nic.in/feedback" target="_self"
+ data-base="16" style="font-size: 16px;"><i
+ class="fa-sharp-duotone fa-solid fa-chevron-right"> 
+ Feedback 
+ <a href="https://nsfdc.nic.in/screen-reader" target="_self"
+ data-base="16" style="font-size: 16px;"><i
+ class="fa-sharp-duotone fa-solid fa-chevron-right"> 
+ Screen Reader 
+ 
+ <a href="https://nsfdc.nic.in/sitemap" target="_self"
+ data-base="16" style="font-size: 16px;"><i
+ class="fa-sharp-duotone fa-solid fa-chevron-right"> 
+ साइटमैप 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ अद्यतन के लिए सदस्यता लें 
+ 
+ <a href="https://www.instagram.com/nsfdc_official/?utm_source=ig_embed&amp;ig_rid=6ae337ba-fa38-42fc-9f9f-e30105d39114"
+ data-url="https://www.instagram.com/nsfdc_official/?utm_source=ig_embed&amp;ig_rid=6ae337ba-fa38-42fc-9f9f-e30105d39114"
+ onclick="handleExternalLink(event, this)">
+ 
+ 
+ <a href="https://www.youtube.com/@nationalscfinanceanddevelo3931"
+ data-url="https://www.youtube.com/@nationalscfinanceanddevelo3931"
+ onclick="handleExternalLink(event, this)">
+ 
+ 
+ <a href="https://www.facebook.com/NSFDC.Delhi"
+ data-url="https://www.facebook.com/NSFDC.Delhi"
+ onclick="handleExternalLink(event, this)">
+ 
+ 
+ <a href="https://x.com/NSFDC_MOSJE"
+ data-url="https://x.com/NSFDC_MOSJE"
+ onclick="handleExternalLink(event, this)">
+ 
+ 
+ 
+ 
+ <a href="" data-url="https://www.india.gov.in"
+ onclick="handleExternalLink(event, this)"><img
+ src="https://nsfdc.nic.in/frontend/assets/images/img_02.png"> 
+ <a href="" data-url="https://www.india.gov.in"
+ onclick="handleExternalLink(event, this)"><img
+ src="https://nsfdc.nic.in/frontend/assets/images/indiaportal.svg"> 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ © 2026 नेशनल शेड्यूल्ड कास्ट्स फाइनेंस एंड डेवलपमेंट कॉर्पोरेशन । सर्वाधिकार सुरक्षित।
+ 
+ 
+ 
+ 
+ टोल फ्री / हेल्पलाइन नंबर : 1800110396 
+ अंतिम अपडेट:
+ 29.11.2026
+ 
+ विजिटर काउंट: 180,137 
+ <a href="" class="cookie-settings-link"
+ onclick="window.cookieConsentManager.showSettingsModal()"
+ style="display: none; color: #666; font-size: 0.85rem; margin-top: 5px; display: inline-block;">
+ कुकी सेटिंग्स
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Accessibility Controls 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Accessibility Options Reset 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Dark Contrast 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Invert 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Saturation 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Text Size Increase 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Text Size Decrease 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Highlight Links 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Hide Images 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Default Cursor 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ कुकी सहमति 
+ यह वेबसाइट बेहतर उपयोगकर्ता अनुभव प्रदान करने के लिए कुकीज़ का उपयोग करती है। स्वीकार करने पर क्लिक करके, आप कुकी सेटिंग्स में उल्लिखित नीतियों से सहमत होते हैं। 
+ 
+ 
+ 
+ 
+ कुकीज़ को अनुकूलित करें
+ 
+ 
+ वैकल्पिक कुकीज़ अस्वीकार करें
+ 
+ 
+ सभी कुकीज़ स्वीकार करें
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ कुकी प्राथमिकताएं 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ आवश्यक कुकीज़ 
+ ये कुकीज़ वेबसाइट के लिए आवश्यक हैं और इन्हें बंद नहीं किया जा सकता। 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ विश्लेषणात्मक कुकीज़ 
+ ये कुकीज़ हमें समझने में मदद करती हैं कि आगंतुक हमारी वेबसाइट के साथ कैसे इंटरैक्ट करते हैं। 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ मार्केटिंग कुकीज़ 
+ इन कुकीज़ का उपयोग आगंतुकों को वेबसाइटों पर ट्रैक करने और प्रासंगिक विज्ञापन दिखाने के लिए किया जाता है। 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ प्राथमिकता कुकीज़ 
+ ये कुकीज़ वेबसाइट को आपके द्वारा बनाई गई विकल्पों को याद रखने और उन्नत सुविधाएं प्रदान करने की अनुमति देती हैं। 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ प्राथमिकताएं सहेजें
+ 
+ 
+ सभी स्वीकार करें
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ const searchRoute = `https://nsfdc.nic.in/search-page`;
+ 
+ 
+ <!-- 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+document.addEventListener('DOMContentLoaded', function () {
+ function hideJavascriptHref() {
+ document.querySelectorAll('a[href^="javascript:"]').forEach(function (link) {
+ if (link.dataset.originalHref) {
+ return;
+ }
+ link.addEventListener('mouseenter', function () {
+ if (this.hasAttribute('href')) {
+ this.dataset.originalHref = this.getAttribute('href');
+ this.removeAttribute('href');
+ }
+ });
+ link.addEventListener('mouseleave', function () {
+ if (this.dataset.originalHref) {
+ this.setAttribute('href', this.dataset.originalHref);
+ delete this.dataset.originalHref;
+ }
+ });
+ });
+ }
+ hideJavascriptHref();
+ // Dynamically added links ke liye bhi
+ new MutationObserver(function () {
+ hideJavascriptHref();
+ }).observe(document.body, {
+ childList: true,
+ subtree: true
+ });
+});
+ 
+ 
+ let bashiniClass = document.querySelectorAll('.bhashini-skip-translation');
+ setTimeout(() => {
+ for (let index in bashiniClass) {
+ // Sirf numeric indices par hi kaam karein (skip 'length', 'item', etc.)
+ if (bashiniClass.hasOwnProperty(index) && !isNaN(parseInt(index))) {
+ let el = bashiniClass[index];
+ el.classList.remove('bhashini-skip-translation');
+ }
+ }
+ }, 4000); // 4 seconds
+ let isDragging = false;
+ /* Detect slider drag */
+ document.addEventListener('mousedown', () => isDragging = false);
+ document.addEventListener('mousemove', () => isDragging = true);
+ document.addEventListener('click', function(e) {
+ console.log('Click detected on:', e.target);
+ // Try multiple ways to find the banner link
+ let link = e.target.closest('.banner-link');
+ // If not found directly, try to find it through parent elements
+ if (!link) {
+ // Check if click is within slider viewport
+ const viewport = e.target.closest('.bx-viewport');
+ if (viewport) {
+ // Find all banner links in the viewport and check which one contains the click
+ const allLinks = viewport.querySelectorAll('.banner-link');
+ for (let bannerLink of allLinks) {
+ const rect = bannerLink.getBoundingClientRect();
+ if (e.clientX >= rect.left && e.clientX <= rect.right &&
+ e.clientY >= rect.top && e.clientY <= rect.bottom) {
+ link = bannerLink;
+ break;
+ }
+ }
+ }
+ }
+ if (!link) {
+ console.log('No banner link found');
+ return;
+ }
+ console.log('Banner link found:', link);
+ console.log('Data URL attribute:', link.getAttribute('data-url'));
+ // slider drag ignore
+ if (isDragging) {
+ console.log('Ignoring drag');
+ return;
+ }
+ e.preventDefault();
+ e.stopPropagation();
+ let url = link.getAttribute('data-url');
+ let home = "https://nsfdc.nic.in";
+ console.log('Final URL:', url);
+ // No URL or empty URL → Home
+ if (!url || url.trim() === '' || url === 'javascript:void(0)') {
+ console.log('No valid URL, going to home');
+ window.location.href = home;
+ return;
+ }
+ // Same domain → direct redirect
+ if (url.includes(window.location.hostname) || url.startsWith('/')) {
+ console.log('Same domain, direct redirect');
+ window.location.href = url;
+ return;
+ }
+ // External URL → popup
+ console.log('External URL, showing confirmation');
+ if (confirm(
+ "This would take you to an external website that opens in a new tab.\nDo you want to continue anyway?"
+ )) {
+ window.open(url, '_blank');
+ } else {
+ console.log('User cancelled external link');
+ }
+ });
+ 
+ 
+ 
+ 
+ 
+ function handleExternalLink(event, element) {
+ event.preventDefault();
+ event.stopPropagation();
+ let url = element.getAttribute('data-url');
+ let home = "https://nsfdc.nic.in";
+ console.log('Final URL:', url);
+ // No URL or empty URL → Home
+ if (!url || url.trim() === '' || url === 'javascript:void(0)') {
+ console.log('No valid URL, going to home');
+ window.location.href = home;
+ return;
+ }
+ // Same domain → direct redirect
+ if (url.includes(window.location.hostname) || url.startsWith('/')) {
+ console.log('Same domain, direct redirect');
+ window.location.href = url;
+ return;
+ }
+ // External URL → popup
+ console.log('External URL, showing confirmation');
+ if (confirm(
+ "This would take you to an external website that opens in a new tab.\nDo you want to continue anyway?"
+ )) {
+ window.open(url, '_blank');
+ } else {
+ console.log('User cancelled external link');
+ }
+ }
+ 
+ 
+ 

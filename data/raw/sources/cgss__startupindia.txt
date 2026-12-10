@@ -1,0 +1,416 @@
+SOURCE_URL: https://www.startupindia.gov.in/content/sih/en/credit-guarantee-scheme-for-startups.html
+FETCHED: 2026-12-10
+HTTP: (reprocessed)
+----
+
+ Credit Guarantee Scheme for Startups
+ Login
+ Dashboard
+ Dashboard
+ View
+ Profile
+ Edit Profile
+ My Connections
+ Notifications
+ Settings
+ Privacy Settings
+ Change Email ID
+ Change Password
+ Create
+ Password
+ Logout 
+ Our Toll Free Number:
+ 1800 115 565
+ (10:00 AM to 05:30 PM)
+ English
+English
+हिन्दी
+मराठी
+বাঙালি
+ગુજરાતી
+ਪੰਜਾਬੀ
+ନୀୟ
+தமிழ்
+తెలుగు
+മലയാളം
+ಕನ್ನಡ
+অসমীয়া
+कोंकणी
+ᱥᱟᱱᱛᱟᱲᱤ
+मैथिली
+संस्कृतम्
+बड़
+सिन्धी
+মণিপুরী
+नेपाली
+اردو
+کشمیری 
+डोगरी 
+Azərbaycan
+Беларус
+Suomalainen
+日本語
+한국어
+русский
+Dutch
+français
+português
+Қазақ
+Кыргызча
+Точик
+O'zbek
+Español
+ 简体中文
+中國傳統的
+فارسی
+ Login
+ 10
+ Dashboard
+ Dashboard
+ View
+ Profile
+ Edit Profile
+ My Connections
+ Notifications
+ Settings
+ Privacy
+ Settings
+ Change Email
+ ID
+ Change Password
+ Create
+ Password
+ Logout
+Menu
+ About 
+ Startup India Initiative
+ Apply for Startup India Logo
+ Newsletter
+ FAQs
+ Startup India Action Plan
+ Contact Us
+ Startup India Blogs
+ Partner with Us
+ Recognition 
+ Startup Playbook
+ Tax playbook
+ DPIIT Recognition and Benefits
+ Apply for DPIIT Recognition
+ Apply for Tax Exemptions
+ Verify/Download Certificate
+ Access/Modify Certificate Details
+ DPIIT Recognition Guidelines
+ Income Tax Exemption Notifications
+ Verify DPIIT Recognition Mapping
+ Self Certification
+ Edit Your Expired Application
+ Funding 
+ Startup India Seed Fund Scheme
+ Startup India Investor Connect
+ Credit Guarantee Scheme for Startups
+ Startup India Fund of Funds 2.0 Scheme 
+ Central Govt. Schemes and Policies
+ Schemes and Policies 
+ Startup Schemes Playbook
+ Startup India Regulatory Support
+ Central Govt. Schemes and Policies
+ Incubator Schemes
+ Know your State/UT Startup Policies
+ Market Access 
+ Programs and Challenges
+ India Go-to-Market Guide
+ International Engagement
+ Procurement by Government
+ Marquee Initiatives 
+ National Startup Awards 6.0
+ Startup India x I-STEM
+ TEJAS
+ National Startup Day 2026
+ Bharat Startup Grand Challenge
+ BRICS 2025
+ States’ Startup Ecosystem Ranking
+ Shanghai Cooperation Organisation (SCO) Startup Forum
+ Startup India Yatra
+ Startup India Seed Fund Scheme
+ Startup India Investor Connect
+ Mera Yuva Bharat
+ Resources 
+ List of Testing/Certification Labs in India
+ GFR 2017
+ Clarification on Relaxation of Public Procurement Norms for Startups by DoE
+ Online Learning
+ Partnered Services for Registered Startups
+ Market Research Reports
+ Intellectual Property Rights
+ Startup Idea Bank
+ Startup Guide Book
+ Get Featured 
+ Explore Startup Programs and Challenges
+ National Startup Awards
+ Network 
+ Bharat Startup Ecosystem Registry
+ Startups
+ Mentors
+ Incubators
+ Investors
+ Corporate/Accelerators 
+ Government Bodies
+ Ecosystem Map
+ English
+English
+हिन्दी
+मराठी
+বাঙালি
+ગુજરાતી
+ਪੰਜਾਬੀ
+ନୀୟ
+தமிழ்
+తెలుగు
+മലയാളം
+ಕನ್ನಡ
+অসমীয়া
+कोंकणी
+ᱥᱟᱱᱛᱟᱲᱤ
+मैथिली
+संस्कृतम्
+बड़
+सिन्धी
+মণিপুরী
+नेपाली
+اردو
+کشمیری 
+डोगरी 
+Azərbaycan
+Беларус
+Suomalainen
+日本語
+한국어
+русский
+Dutch
+français
+português
+Қазақ
+Кыргызча
+Точик
+O'zbek
+Español
+ 简体中文
+中國傳統的
+فارسی
+ New User
+ Logout 
+ Login
+ Register
+Credit GUARANTEE SCHEME FOR STARTUPS
+The Credit Guarantee Scheme for Startups (CGSS) is aimed at providing credit guarantee up to a specified limit against loans extended by Member Institutions (MIs) to finance eligible borrowers viz. Startups as defined in the Gazette Notification issued by the Department for Promotion of Industry and Internal Trade (DPIIT) and amended from time to time.
+Overview
+The Government of India established the Credit Guarantee Scheme for Startups with a fixed corpus for providing credit guarantees to loans extended to DPIIT recognised startups by Scheduled Commercial Banks, Non-Banking Financial Companies (NBFCs) and Venture Debt Funds (VDFs) under SEBI registered Alternative Investment Funds. The revised framework has enhanced guarantee coverage, increasing the maximum limit from ₹10 crore to ₹20 crore per eligible borrower.
+CGSS does not provide guarantee cover to DPIIT recognised startups directly, but through a Trustee (NCGTC), which in turn provides guarantee cover to MIs who provide loans to startups. The instruments of assistance would be in the form of Venture debt, working capital, subordinated debt/mezzanine debt, debentures, optionally convertible debt and other fund-based as well as non-fund-based facilities, which have crystallised as debt obligations. Credit guarantee coverage under this model would be either transaction-based or umbrella-based.
+Operational Guidelines
+Click here to view Guidelines
+Eligibility
+Borrower
+The eligibility criteria for an entity to borrow under the Credit Guarantee Scheme for Startups shall be as follows, wherein an entity should be:
+Startup as recognized by DPIIT as per Gazette Notifications issued from time to time, and
+Startup not in default to any lending/investing institution and not classified as Non-Performing Asset as per RBI guidelines, and 
+Startup whose eligibility is certified by the Member Institution for the purpose of guarantee cover.
+Lending/Investing Institutions
+The eligibility criteria for the lending/investing institutions under the Credit Guarantee Scheme for Startups shall be as follows:
+Scheduled Commercial Banks and Financial Institutions,
+RBI registered Non-Banking Financial Companies (NBFCs) having a rating of BBB and above as rated by external credit rating agencies accredited by RBI and having minimum networth of Rs. 100 crore. However, it may be noted that in case an NBFC subsequently becomes ineligible, due to a downgrade in the credit rating below BBB, the NBFC shall not be eligible for further guarantee cover till upgradation again to eligible category.
+SEBI registered Alternative Investment Funds (AIFs).
+How to Apply (For Startups)
+Online Application
+Visit the Jan Samarth Portal using the link below and complete the online application:
+ Apply on Jan Samarth Portal ( List of Member Institutions available on the Jan Samarth Portal )
+For step-by-step guidance, please refer to the Jan Samarth Portal instructional video:
+ Watch Instructional Video 
+Apply through Member Institutions:
+Axis Bank: Credit Guarantee Scheme for Startups (CGSS) 
+Bank of Baroda: Credit Guarantee Scheme for Start-ups (CGSS) 
+HDFC Bank: Credit Guarantee Scheme for Startups (CGSS)
+Offline Application
+Approach the nearest branch of any Member Institution (MI) directly and enquire about the required process.
+The list of eligible Member Lending Institutions (MLIs) is available at the link below:
+ View Eligible MLIs
+Details of the branches are provided below: View Bank MIs Branch Lists (PDF) 
+List of CGSS Single Point of Contacts of Member Institutions: View CGSS SPOC List (PDF) 
+Registration Process 
+All eligible institutions may register itself under the said scheme by submitting a signed undertaking (format given on website) and Board Resolution. Upon successful registration of the Member Institution (MI), login credentials of the MI shall be created whereafter it can apply for guarantee cover on NCGTC’s portal. To know more and register as an MI, visit the NCGTC's portal. 
+A startup needs to be recognised by DPIIT for it to be able to avail the benefits under the scheme. The Scheme by way of providing guarantee cover, supports eligible Banks, NBFCs and AIFs to lend to DPIIT recognised eligible startups. Eligible startups may approach these institutions for funding requirement, who would evaluate the same in accordance with general lending protocols and scheme and other guidelines.
+Frequently Asked Questions
+ 1 
+ What is the objective of CGSS and how would guarantee be issued?
+The broad objective of CGSS is to provide guarantee upto a specified limit against credit instruments extended by MIs to finance eligible startups. This Scheme would help provide the much-needed collateral free debt funding to startups. In this regard, an eligible startup shall approach an MI and seek credit assistance under this guarantee scheme. 
+The MI shall examine the feasibility and viability of the project from various aspects and after ensuring feasibility and viability of the project and compliance with eligibility parameters of the scheme guidelines, sanction need based assistance to the startup as per its guidelines. Simultaneously, the MI shall apply on the portal of NCGTC and seek guarantee cover for the credit extended. Issue of guarantee cover under CGSS shall be automatic based on meeting of eligibility parameters, which has to be ensured by the MI.
+ 2 
+ What is the quantum of assistance eligible for guarantee cover under the Scheme?
+The maximum amount of debt (fund-based or non-fund-based facilities) eligible for guarantee cover under the Scheme has been revised to ₹20 crore per borrower.
+ 3 
+ What is the extent of the guarantee cover under CGSS ?
+Extent of the guarantee:
+For transaction-based guarantee cover:
+The Trust shall provide guarantee cover, subject to a maximum of Rs. 20 crore per borrower, as per the details given below:
+85% of the amount in default for loan amount up to Rs. 10 crore
+75% of the amount in default for loan amount exceeding Rs. 10 crore
+For umbrella-based guarantee cover:
+The Trust shall provide guarantee cover of actual losses or up to a maximum of 5% of Pooled Investment on which cover is being taken from the fund in Startups, whichever is lower, subject to a maximum of Rs. 20 crore per borrower.
+Losses are defined as aggregate of principal investments of written off assets along with three months accrued interest from the date of default. In case of partially written off assets, only the principal portion written off along with three months accrued interest thereon from the date of default will be accounted for the loss assets.
+The umbrella-based guarantee cover will run through the life of the venture debt fund.
+Click here to know more Credit Guarantee Scheme for Startups
+ ×
+ ×
+ ×
+ ×
+ ×
+Please Login/Register to proceed further. 
+ ×
+ ×
+Error
+ There are some errors in registration form. Please correct those errors and re-submit the form.
+ Ok
+ ×
+Contact Us
+ Name
+ * 
+ Country
+ *
+ Select Country
+ India
+ Sweden
+ Your Role
+ *
+ Your Role
+ Entrepreneur
+ Investor
+ Incubators
+ Mentor
+ Government Body
+ E-mail Id
+ *
+ Type your Query
+ *
+Toll Free Number: 1800 115 565
+Working Hrs: 10:00 am - 5:30 pm
+Terms of Use
+Use Startup India Logo
+Request For Proposal
+Blogs
+Disclaimer
+Privacy Policy
+Contact Us
+Site map
+1,09,81,843
+users have visited the Startup India portal since inception
+© 2026 Startup India. All Rights Reserved.
+Last Updated:
+19-NOV-2026 | 09:54 PM
+Toll Free Number: 1800 115 565
+Working Hrs: 10:00 am - 5:30 pm
+Terms of Use
+Use Startup India Logo
+Request For Proposal
+Blogs
+Disclaimer
+Privacy Policy
+Contact Us
+Site map
+1,09,81,843 users have visited the Startup India portal since inception.
+© 2026 Startup India. All Rights Reserved.
+ ×
+Thank you for subscribing to Startup India
+ Click here to know more
+ if not yet registered with the same email address
+ ×
+ ×
+Please update your profile to join BHASKAR registry
+ Join BHASKAR
+ Cancel
+ ×
+Do you really want to logout?
+ Yes
+ No
+ ×
+ Notification Alert
+ Notification
+ Email Digest
+ Weekly
+ Biweekly
+ Monthly
+ Contact Details 
+ Only Me
+ Everyone
+ My Connections
+ Business Plan Visibility
+ Only Me
+ Everyone
+ My Connections
+ Save
+ Create Password
+ ×
+Your password must contain atleast:
+8 to 15 characters in length
+one lowercase letter
+one uppercase letter
+one numeric digit
+one special character (except dot, * and space)
+ ×
+ CREATE PASSWORD
+ Change Password
+ ×
+ ×
+ ×
+ Change Password
+* Your password must contain atleast:
+8 to 15 characters in length
+one lowercase letter
+one uppercase letter
+one numeric digit
+one special character (except dot, * and space)
+ Change Email ID
+ ×
+ ADD YOUR NEW EMAIL ID
+ SEND OTP
+ SUBMIT
+ ADD YOUR NEW EMAIL ID
+ CHANGE
+ ENTER OTP
+Haven't received OTP yet! 30 sec
+ RE-SEND OTP
+ CONFIRM LOGIN PASSWORD
+ SUBMIT
+ ×
+ Please Complete Your Profile to
+ Access This.
+ Ok
+ ×
+ Your profile is currently under moderation. It will be approved within 48 hours (you will be informed via email)
+ Ok
+ Startup India Portal is a one of its kind online platform for all stakeholders of the startup ecosystem in India.
+Log in to
+ Unable to Log in?
+ Don't have an account? Register Now
+ Log in
+Forgot your Password
+ SUBMIT
+Please Enter Your OTP Password sent on your Email Id
+ Submit
+ OTP not received? Resend button will 
+ be
+ enabled in
+ 30
+ seconds
+ Resend
+Please change your password
+ Password must contain 8 to 15 characters which contain at
+ least one lowercase letter, one uppercase letter, one numeric digit, and one
+ special character
+ Submit
+Congratulations!
+ Your Password has been changed successfully. 
+Login here
+ X
+ ×
+Do you really want to logout?
+ Yes
+ No

@@ -1,0 +1,201 @@
+profile_id,is_synthetic,full_name,age,gender,state,district,social_category,annual_family_income,disability_status,business_name,business_sector,business_type,registration_status,dpiit_recognised,business_stage,business_location,years_of_operation,number_of_employees,annual_turnover,funding_requirement,funding_purpose
+SYN-0001,True,Synthetic Profile 1,40,male,Punjab,,general,60000,False,,retail,fpo,udyam_registered,False,existing,rural,1.0,4,499000,580000,expansion
+SYN-0002,True,Synthetic Profile 2,45,female,Meghalaya,,obc,162000,False,,food_processing,other,gst_registered,False,existing,urban,2.5,6,1130000,300000,machinery_equipment
+SYN-0003,True,Synthetic Profile 3,38,male,Jharkhand,,obc,258000,False,,retail,one_person_company,unregistered,False,existing,urban,3.6,5,2075000,1080000,expansion
+SYN-0004,True,Synthetic Profile 4,30,female,Andaman and Nicobar Islands,,general,331000,False,,technology,self_help_group,udyam_registered,False,newly_established,rural,3.0,2,479000,150000,technology_upgradation
+SYN-0005,True,Synthetic Profile 5,38,female,Himachal Pradesh,,sc,170000,False,,food_processing,private_limited,unregistered,False,existing,urban,2.4,2,1308000,1120000,certification_quality
+SYN-0006,True,Synthetic Profile 6,30,male,Karnataka,,general,171000,,,education,proprietorship,udyam_registered,False,expanding,rural,5.6,1,570000,870000,expansion
+SYN-0007,True,Synthetic Profile 7,48,male,Mizoram,,sc,107000,False,,technology,partnership,unregistered,True,newly_established,urban,3.0,9,3726000,190000,technology_upgradation
+SYN-0008,True,Synthetic Profile 8,60,female,Madhya Pradesh,,obc,109000,True,,retail,not_yet_formed,unregistered,False,idea,rural,0.0,0,,720000,training_skill
+SYN-0009,True,Synthetic Profile 9,18,female,Tamil Nadu,,general,211000,False,,technology,proprietorship,unregistered,False,idea,urban,0.0,0,,620000,marketing
+SYN-0010,True,Synthetic Profile 10,42,,Jammu and Kashmir,,,196000,False,,food_processing,cooperative,shop_establishment,False,existing,rural,3.2,2,1245000,3060000,expansion
+SYN-0011,True,Synthetic Profile 11,47,female,Puducherry,,,93000,False,,agriculture,cooperative,udyam_registered,False,newly_established,urban,0.9,3,5771000,2530000,machinery_equipment
+SYN-0012,True,Synthetic Profile 12,18,male,West Bengal,,sc,121000,False,,healthcare,not_yet_formed,unregistered,False,idea,urban,0.0,0,,200000,infrastructure
+SYN-0013,True,Synthetic Profile 13,43,,Goa,,,560000,False,,manufacturing,proprietorship,unregistered,False,newly_established,rural,3.0,5,557000,690000,working_capital
+SYN-0014,True,Synthetic Profile 14,28,female,Sikkim,,obc,196000,False,,tourism,proprietorship,unregistered,False,idea,urban,0.0,0,,300000,machinery_equipment
+SYN-0015,True,Synthetic Profile 15,50,male,Kerala,,general,96000,,,handicrafts,not_yet_formed,unregistered,False,pre_startup,urban,0.0,0,,780000,machinery_equipment
+SYN-0016,True,Synthetic Profile 16,31,male,Kerala,,sc,,False,,agriculture,not_yet_formed,unregistered,False,idea,urban,0.0,0,,290000,training_skill
+SYN-0017,True,Synthetic Profile 17,33,,Himachal Pradesh,,minority,660000,False,,agriculture,proprietorship,shop_establishment,False,expanding,rural,4.4,11,191000,1490000,working_capital
+SYN-0018,True,Synthetic Profile 18,47,female,Puducherry,,obc,186000,False,,retail,proprietorship,unregistered,False,newly_established,,3.0,1,466000,1390000,infrastructure
+SYN-0019,True,Synthetic Profile 19,37,male,Tamil Nadu,,st,298000,False,,food_processing,private_limited,unregistered,False,newly_established,urban,3.0,2,790000,430000,certification_quality
+SYN-0020,True,Synthetic Profile 20,39,male,Bihar,,obc,108000,False,,technology,partnership,udyam_registered,False,existing,urban,3.4,6,325000,580000,working_capital
+SYN-0021,True,Synthetic Profile 21,41,male,Tamil Nadu,,obc,388000,False,,healthcare,not_yet_formed,unregistered,False,idea,urban,0.0,0,,690000,infrastructure
+SYN-0022,True,Synthetic Profile 22,47,male,Jharkhand,,general,123000,False,,food_processing,proprietorship,shop_establishment,False,newly_established,urban,3.0,13,739000,6990000,new_unit_setup
+SYN-0023,True,Synthetic Profile 23,19,male,Tamil Nadu,,,298000,False,,manufacturing,other,unregistered,False,existing,urban,4.9,2,133000,260000,technology_upgradation
+SYN-0024,True,Synthetic Profile 24,38,male,Bihar,,minority,,False,,services,not_yet_formed,unregistered,False,pre_startup,urban,0.0,0,,1340000,marketing
+SYN-0025,True,Synthetic Profile 25,43,,Uttarakhand,,general,209000,False,,handicrafts,proprietorship,unregistered,False,expanding,rural,8.2,2,267000,1300000,expansion
+SYN-0026,True,Synthetic Profile 26,29,male,Tamil Nadu,,general,138000,,,agriculture,proprietorship,unregistered,False,idea,urban,0.0,0,,430000,new_unit_setup
+SYN-0027,True,Synthetic Profile 27,44,male,Lakshadweep,,obc,200000,False,,healthcare,proprietorship,udyam_registered,False,existing,urban,4.3,4,8818000,770000,working_capital
+SYN-0028,True,Synthetic Profile 28,43,female,Manipur,,obc,280000,False,,retail,proprietorship,udyam_registered,False,newly_established,,2.4,7,911000,540000,new_unit_setup
+SYN-0029,True,Synthetic Profile 29,37,male,Uttar Pradesh,,obc,350000,False,,handicrafts,private_limited,udyam_registered,False,newly_established,urban,3.0,6,517000,370000,machinery_equipment
+SYN-0030,True,Synthetic Profile 30,37,male,Dadra and Nagar Haveli and Daman and Diu,,,304000,False,,other,proprietorship,udyam_registered,False,expanding,,0.7,4,821000,250000,working_capital
+SYN-0031,True,Synthetic Profile 31,47,male,Uttarakhand,,general,263000,False,,food_processing,proprietorship,unregistered,False,newly_established,rural,3.0,2,235000,290000,expansion
+SYN-0032,True,Synthetic Profile 32,35,male,Nagaland,,obc,360000,False,,handicrafts,fpo,udyam_registered,False,existing,urban,5.4,6,1422000,230000,machinery_equipment
+SYN-0033,True,Synthetic Profile 33,27,male,Uttar Pradesh,,sc,368000,False,,technology,proprietorship,unregistered,False,expanding,rural,2.9,5,1408000,200000,technology_upgradation
+SYN-0034,True,Synthetic Profile 34,24,female,Puducherry,,st,889000,False,,handicrafts,proprietorship,gst_registered,False,expanding,urban,1.1,5,967000,80000,other
+SYN-0035,True,Synthetic Profile 35,45,male,Andhra Pradesh,,st,140000,False,,handicrafts,private_limited,unregistered,False,newly_established,urban,3.0,1,1248000,110000,expansion
+SYN-0036,True,Synthetic Profile 36,36,male,Delhi,,obc,305000,False,,agriculture,self_help_group,udyam_registered,False,expanding,urban,2.1,1,3742000,340000,working_capital
+SYN-0037,True,Synthetic Profile 37,40,male,Gujarat,,sc,247000,False,,education,not_yet_formed,unregistered,False,pre_startup,rural,0.0,0,,460000,new_unit_setup
+SYN-0038,True,Synthetic Profile 38,24,female,Puducherry,,obc,274000,,,food_processing,not_yet_formed,unregistered,False,idea,rural,0.0,0,,650000,new_unit_setup
+SYN-0039,True,Synthetic Profile 39,18,male,Tamil Nadu,,general,307000,False,,services,not_yet_formed,unregistered,False,pre_startup,urban,0.0,0,,50000,training_skill
+SYN-0040,True,Synthetic Profile 40,37,male,Telangana,,minority,389000,,,technology,not_yet_formed,unregistered,False,pre_startup,rural,0.0,0,,2140000,working_capital
+SYN-0041,True,Synthetic Profile 41,29,male,Andaman and Nicobar Islands,,general,273000,False,,agriculture,proprietorship,unregistered,False,newly_established,urban,2.7,1,50000,190000,expansion
+SYN-0042,True,Synthetic Profile 42,32,female,Kerala,,obc,217000,False,,manufacturing,not_yet_formed,unregistered,False,pre_startup,urban,0.0,0,,170000,technology_upgradation
+SYN-0043,True,Synthetic Profile 43,44,female,Kerala,,,77000,False,,manufacturing,private_limited,udyam_registered,False,existing,urban,1.5,8,1023000,570000,working_capital
+SYN-0044,True,Synthetic Profile 44,44,male,Chhattisgarh,,sc,60000,,,manufacturing,proprietorship,company_registered,False,existing,urban,3.6,7,6306000,380000,marketing
+SYN-0045,True,Synthetic Profile 45,37,female,Uttarakhand,,general,342000,False,,handicrafts,not_yet_formed,unregistered,False,pre_startup,rural,0.0,0,,1080000,technology_upgradation
+SYN-0046,True,Synthetic Profile 46,46,male,Madhya Pradesh,,,253000,True,,services,proprietorship,unregistered,False,pre_startup,,0.0,0,,830000,new_unit_setup
+SYN-0047,True,Synthetic Profile 47,34,male,Chhattisgarh,,sc,102000,True,,services,not_yet_formed,unregistered,False,idea,rural,0.0,0,,230000,machinery_equipment
+SYN-0048,True,Synthetic Profile 48,26,male,Karnataka,,obc,279000,False,,manufacturing,partnership,udyam_registered,False,expanding,rural,4.4,4,2730000,430000,machinery_equipment
+SYN-0049,True,Synthetic Profile 49,23,male,Lakshadweep,,general,601000,,,manufacturing,private_limited,udyam_registered,False,existing,rural,1.1,4,78000,50000,marketing
+SYN-0050,True,Synthetic Profile 50,50,male,Rajasthan,,,,False,,manufacturing,partnership,unregistered,False,idea,rural,0.0,0,,560000,new_unit_setup
+SYN-0051,True,Synthetic Profile 51,30,female,Nagaland,,,414000,False,,technology,other,udyam_registered,False,newly_established,urban,3.0,6,741000,180000,new_unit_setup
+SYN-0052,True,Synthetic Profile 52,36,,West Bengal,,,364000,,,manufacturing,cooperative,gst_registered,False,newly_established,urban,3.0,4,69000,690000,working_capital
+SYN-0053,True,Synthetic Profile 53,18,female,Mizoram,,,122000,False,,technology,not_yet_formed,unregistered,False,pre_startup,urban,0.0,0,,340000,machinery_equipment
+SYN-0054,True,Synthetic Profile 54,32,female,Goa,,sc,142000,,,handicrafts,proprietorship,unregistered,False,newly_established,rural,3.0,4,157000,990000,machinery_equipment
+SYN-0055,True,Synthetic Profile 55,18,female,Gujarat,,obc,119000,,,manufacturing,proprietorship,udyam_registered,False,newly_established,urban,3.0,18,597000,580000,new_unit_setup
+SYN-0056,True,Synthetic Profile 56,42,male,Lakshadweep,,obc,254000,False,,manufacturing,not_yet_formed,unregistered,False,pre_startup,,0.0,0,,920000,marketing
+SYN-0057,True,Synthetic Profile 57,38,male,Karnataka,,general,97000,,,retail,proprietorship,gst_registered,False,existing,urban,1.8,22,408000,620000,working_capital
+SYN-0058,True,Synthetic Profile 58,31,female,Telangana,,general,256000,False,,agriculture,partnership,udyam_registered,False,newly_established,urban,3.0,11,209000,890000,new_unit_setup
+SYN-0059,True,Synthetic Profile 59,39,,Kerala,,sc,156000,False,,handicrafts,private_limited,udyam_registered,False,expanding,urban,6.1,12,6282000,610000,working_capital
+SYN-0060,True,Synthetic Profile 60,30,male,Meghalaya,,,286000,False,,healthcare,not_yet_formed,unregistered,False,idea,urban,0.0,0,,2640000,machinery_equipment
+SYN-0061,True,Synthetic Profile 61,37,,Rajasthan,,general,292000,False,,manufacturing,not_yet_formed,unregistered,False,idea,,0.0,0,,50000,machinery_equipment
+SYN-0062,True,Synthetic Profile 62,29,female,Sikkim,,,438000,,,agriculture,llp,udyam_registered,False,existing,rural,2.1,1,1644000,230000,other
+SYN-0063,True,Synthetic Profile 63,34,male,Rajasthan,,general,83000,False,,handicrafts,proprietorship,udyam_registered,False,existing,rural,8.8,5,1194000,320000,working_capital
+SYN-0064,True,Synthetic Profile 64,31,female,Gujarat,,,115000,False,,agriculture,proprietorship,unregistered,False,existing,rural,4.0,2,21232000,860000,working_capital
+SYN-0065,True,Synthetic Profile 65,34,male,West Bengal,,st,249000,False,,technology,proprietorship,udyam_registered,False,newly_established,urban,3.0,10,1320000,1040000,machinery_equipment
+SYN-0066,True,Synthetic Profile 66,23,male,Madhya Pradesh,,general,235000,False,,handicrafts,proprietorship,unregistered,False,existing,urban,3.5,6,472000,230000,working_capital
+SYN-0067,True,Synthetic Profile 67,31,female,Tamil Nadu,,st,577000,False,,tourism,partnership,gst_registered,False,expanding,urban,2.9,4,785000,50000,working_capital
+SYN-0068,True,Synthetic Profile 68,42,female,Haryana,,st,148000,False,,food_processing,proprietorship,unregistered,False,existing,rural,5.5,14,730000,360000,expansion
+SYN-0069,True,Synthetic Profile 69,23,male,Madhya Pradesh,,obc,202000,False,,agriculture,not_yet_formed,unregistered,False,idea,urban,0.0,0,,490000,new_unit_setup
+SYN-0070,True,Synthetic Profile 70,33,male,Rajasthan,,general,176000,False,,agriculture,proprietorship,shop_establishment,False,existing,urban,4.4,14,615000,4530000,working_capital
+SYN-0071,True,Synthetic Profile 71,33,female,West Bengal,,general,137000,False,,manufacturing,cooperative,unregistered,False,newly_established,rural,1.8,6,11273000,240000,technology_upgradation
+SYN-0072,True,Synthetic Profile 72,41,male,Bihar,,,,False,,retail,other,unregistered,False,existing,rural,4.9,7,365000,140000,working_capital
+SYN-0073,True,Synthetic Profile 73,47,male,Andaman and Nicobar Islands,,,108000,,,manufacturing,not_yet_formed,unregistered,False,pre_startup,urban,0.0,0,,300000,machinery_equipment
+SYN-0074,True,Synthetic Profile 74,26,male,Tamil Nadu,,st,132000,False,,technology,proprietorship,gst_registered,False,newly_established,,2.0,16,696000,1290000,new_unit_setup
+SYN-0075,True,Synthetic Profile 75,47,male,Haryana,,general,285000,False,,agriculture,private_limited,unregistered,False,existing,rural,2.0,15,355000,50000,machinery_equipment
+SYN-0076,True,Synthetic Profile 76,30,male,Mizoram,,obc,60000,False,,manufacturing,cooperative,udyam_registered,False,newly_established,rural,3.0,2,110000,50000,new_unit_setup
+SYN-0077,True,Synthetic Profile 77,23,male,Chhattisgarh,,sc,136000,False,,retail,private_limited,udyam_registered,False,newly_established,urban,3.0,3,6605000,230000,working_capital
+SYN-0078,True,Synthetic Profile 78,18,male,Maharashtra,,,,False,,manufacturing,partnership,unregistered,False,idea,rural,0.0,0,,720000,expansion
+SYN-0079,True,Synthetic Profile 79,37,female,Karnataka,,minority,106000,False,,retail,other,unregistered,False,newly_established,rural,3.0,9,302000,130000,new_unit_setup
+SYN-0080,True,Synthetic Profile 80,42,male,Assam,,,401000,False,,retail,self_help_group,gst_registered,False,newly_established,urban,2.4,13,188000,1340000,new_unit_setup
+SYN-0081,True,Synthetic Profile 81,45,male,Bihar,,general,175000,False,,services,proprietorship,gst_registered,False,expanding,urban,2.9,12,816000,250000,new_unit_setup
+SYN-0082,True,Synthetic Profile 82,44,male,Arunachal Pradesh,,sc,,,,services,llp,udyam_registered,False,expanding,,2.8,8,363000,950000,machinery_equipment
+SYN-0083,True,Synthetic Profile 83,42,female,Tamil Nadu,,sc,224000,False,,manufacturing,proprietorship,unregistered,False,idea,urban,0.0,0,,420000,technology_upgradation
+SYN-0084,True,Synthetic Profile 84,25,male,Kerala,,,69000,False,,services,not_yet_formed,unregistered,False,idea,urban,0.0,0,,490000,working_capital
+SYN-0085,True,Synthetic Profile 85,32,male,Mizoram,,,,False,,manufacturing,llp,company_registered,False,newly_established,rural,3.0,2,504000,340000,expansion
+SYN-0086,True,Synthetic Profile 86,38,,Tamil Nadu,,general,225000,False,,food_processing,llp,unregistered,False,expanding,urban,1.0,1,131000,50000,working_capital
+SYN-0087,True,Synthetic Profile 87,35,male,Andaman and Nicobar Islands,,general,378000,False,,retail,not_yet_formed,unregistered,False,pre_startup,rural,0.0,0,,1410000,expansion
+SYN-0088,True,Synthetic Profile 88,36,female,Goa,,obc,361000,False,,retail,not_yet_formed,unregistered,False,idea,urban,0.0,0,,280000,machinery_equipment
+SYN-0089,True,Synthetic Profile 89,35,,Mizoram,,,322000,,,food_processing,llp,udyam_registered,False,existing,rural,6.2,5,96000,60000,new_unit_setup
+SYN-0090,True,Synthetic Profile 90,18,male,Tamil Nadu,,general,324000,False,,agriculture,not_yet_formed,unregistered,False,idea,rural,0.0,0,,1590000,other
+SYN-0091,True,Synthetic Profile 91,41,,West Bengal,,minority,204000,False,,services,proprietorship,unregistered,False,expanding,urban,8.2,1,86000,240000,marketing
+SYN-0092,True,Synthetic Profile 92,35,,Manipur,,general,98000,False,,services,not_yet_formed,unregistered,False,pre_startup,urban,0.0,0,,260000,technology_upgradation
+SYN-0093,True,Synthetic Profile 93,20,male,Goa,,general,224000,False,,food_processing,proprietorship,company_registered,False,existing,urban,6.8,11,1104000,470000,training_skill
+SYN-0094,True,Synthetic Profile 94,37,male,Maharashtra,,general,275000,False,,education,proprietorship,udyam_registered,False,existing,rural,4.0,4,202000,380000,machinery_equipment
+SYN-0095,True,Synthetic Profile 95,34,female,Jharkhand,,general,318000,False,,manufacturing,not_yet_formed,unregistered,False,pre_startup,urban,0.0,0,,70000,infrastructure
+SYN-0096,True,Synthetic Profile 96,48,male,Arunachal Pradesh,,,,False,,tourism,other,gst_registered,False,expanding,rural,7.0,5,269000,70000,technology_upgradation
+SYN-0097,True,Synthetic Profile 97,20,male,Lakshadweep,,general,202000,False,,agriculture,not_yet_formed,unregistered,False,pre_startup,urban,0.0,0,,440000,working_capital
+SYN-0098,True,Synthetic Profile 98,40,male,Jammu and Kashmir,,obc,1168000,,,services,cooperative,udyam_registered,False,existing,rural,1.2,11,6311000,730000,machinery_equipment
+SYN-0099,True,Synthetic Profile 99,42,female,Dadra and Nagar Haveli and Daman and Diu,,,132000,False,,food_processing,proprietorship,unregistered,False,existing,urban,2.7,2,213000,290000,training_skill
+SYN-0100,True,Synthetic Profile 100,22,male,Manipur,,obc,158000,False,,services,private_limited,udyam_registered,False,existing,rural,14.0,1,931000,700000,marketing
+SYN-0101,True,Synthetic Profile 101,32,female,Karnataka,,general,240000,False,,technology,partnership,unregistered,False,pre_startup,,0.0,0,,300000,working_capital
+SYN-0102,True,Synthetic Profile 102,29,male,Haryana,,sc,225000,False,,tourism,proprietorship,unregistered,False,idea,urban,0.0,0,,520000,working_capital
+SYN-0103,True,Synthetic Profile 103,30,,Chhattisgarh,,obc,313000,False,,manufacturing,proprietorship,udyam_registered,False,existing,rural,1.0,2,287000,230000,expansion
+SYN-0104,True,Synthetic Profile 104,23,male,Karnataka,,obc,141000,False,,agriculture,private_limited,udyam_registered,False,existing,,1.3,1,613000,320000,new_unit_setup
+SYN-0105,True,Synthetic Profile 105,47,female,Sikkim,,obc,,False,,technology,partnership,shop_establishment,True,newly_established,urban,3.0,8,224000,1650000,new_unit_setup
+SYN-0106,True,Synthetic Profile 106,30,male,Andhra Pradesh,,general,299000,,,services,proprietorship,unregistered,False,idea,urban,0.0,0,,340000,technology_upgradation
+SYN-0107,True,Synthetic Profile 107,18,female,Maharashtra,,minority,218000,False,,other,self_help_group,udyam_registered,False,existing,,3.8,9,1618000,1250000,other
+SYN-0108,True,Synthetic Profile 108,34,female,Punjab,,,293000,False,,handicrafts,proprietorship,udyam_registered,False,expanding,rural,5.1,3,949000,540000,new_unit_setup
+SYN-0109,True,Synthetic Profile 109,28,male,Andaman and Nicobar Islands,,minority,178000,False,,food_processing,not_yet_formed,unregistered,False,idea,urban,0.0,0,,910000,new_unit_setup
+SYN-0110,True,Synthetic Profile 110,36,male,Andhra Pradesh,,general,,False,,handicrafts,not_yet_formed,unregistered,False,idea,rural,0.0,0,,1130000,new_unit_setup
+SYN-0111,True,Synthetic Profile 111,40,male,Odisha,,sc,595000,False,,retail,llp,udyam_registered,False,expanding,rural,0.7,2,4018000,160000,machinery_equipment
+SYN-0112,True,Synthetic Profile 112,20,female,Chandigarh,,,160000,False,,manufacturing,proprietorship,unregistered,False,idea,,0.0,0,,290000,working_capital
+SYN-0113,True,Synthetic Profile 113,37,male,Odisha,,obc,313000,False,,services,proprietorship,gst_registered,False,existing,rural,5.0,10,3043000,1670000,machinery_equipment
+SYN-0114,True,Synthetic Profile 114,30,female,Nagaland,,,543000,False,,manufacturing,not_yet_formed,unregistered,False,idea,,0.0,0,,3150000,machinery_equipment
+SYN-0115,True,Synthetic Profile 115,30,male,Kerala,,obc,,,,other,proprietorship,unregistered,False,existing,rural,1.7,19,256000,260000,working_capital
+SYN-0116,True,Synthetic Profile 116,31,male,Dadra and Nagar Haveli and Daman and Diu,,obc,131000,False,,retail,proprietorship,udyam_registered,False,expanding,urban,4.7,3,655000,600000,machinery_equipment
+SYN-0117,True,Synthetic Profile 117,28,female,Puducherry,,st,184000,False,,food_processing,one_person_company,unregistered,False,newly_established,rural,1.7,2,925000,980000,infrastructure
+SYN-0118,True,Synthetic Profile 118,28,,Sikkim,,general,262000,False,,agriculture,partnership,shop_establishment,False,expanding,urban,3.1,7,3037000,530000,infrastructure
+SYN-0119,True,Synthetic Profile 119,35,female,Manipur,,general,86000,False,,services,proprietorship,shop_establishment,False,newly_established,rural,0.8,5,50000,1110000,machinery_equipment
+SYN-0120,True,Synthetic Profile 120,51,female,Manipur,,st,83000,False,,food_processing,partnership,unregistered,False,newly_established,,1.4,5,1325000,1930000,expansion
+SYN-0121,True,Synthetic Profile 121,20,female,West Bengal,,general,265000,False,,education,proprietorship,shop_establishment,False,existing,urban,4.4,10,592000,370000,machinery_equipment
+SYN-0122,True,Synthetic Profile 122,25,male,Himachal Pradesh,,st,,False,,food_processing,partnership,udyam_registered,False,newly_established,urban,3.0,10,882000,270000,technology_upgradation
+SYN-0123,True,Synthetic Profile 123,26,male,Madhya Pradesh,,general,,False,,manufacturing,one_person_company,gst_registered,False,existing,urban,9.1,2,93000,2520000,machinery_equipment
+SYN-0124,True,Synthetic Profile 124,34,male,Bihar,,obc,255000,False,,retail,proprietorship,udyam_registered,False,newly_established,,3.0,1,769000,6120000,technology_upgradation
+SYN-0125,True,Synthetic Profile 125,30,male,Gujarat,,general,397000,False,,tourism,private_limited,udyam_registered,False,expanding,rural,4.2,3,650000,250000,working_capital
+SYN-0126,True,Synthetic Profile 126,39,female,Chandigarh,,,124000,,,services,fpo,udyam_registered,False,expanding,urban,5.4,7,390000,2130000,machinery_equipment
+SYN-0127,True,Synthetic Profile 127,23,male,Manipur,,general,227000,False,,retail,proprietorship,udyam_registered,False,newly_established,urban,3.0,3,1503000,170000,machinery_equipment
+SYN-0128,True,Synthetic Profile 128,34,female,Delhi,,obc,60000,False,,food_processing,not_yet_formed,unregistered,False,idea,urban,0.0,0,,540000,new_unit_setup
+SYN-0129,True,Synthetic Profile 129,29,male,Assam,,,336000,False,,retail,proprietorship,udyam_registered,False,expanding,rural,2.3,12,2363000,540000,marketing
+SYN-0130,True,Synthetic Profile 130,35,male,Uttarakhand,,general,1014000,False,,agriculture,proprietorship,unregistered,False,expanding,rural,4.1,1,200000,510000,expansion
+SYN-0131,True,Synthetic Profile 131,28,,Kerala,,obc,130000,False,,manufacturing,not_yet_formed,unregistered,False,pre_startup,urban,0.0,0,,1940000,new_unit_setup
+SYN-0132,True,Synthetic Profile 132,38,female,West Bengal,,obc,126000,False,,technology,partnership,gst_registered,False,newly_established,,3.0,8,1293000,850000,working_capital
+SYN-0133,True,Synthetic Profile 133,18,male,Bihar,,,221000,False,,technology,proprietorship,unregistered,False,pre_startup,urban,0.0,0,,730000,working_capital
+SYN-0134,True,Synthetic Profile 134,30,female,Tripura,,general,420000,False,,education,proprietorship,unregistered,False,idea,urban,0.0,0,,230000,new_unit_setup
+SYN-0135,True,Synthetic Profile 135,51,male,Assam,,obc,542000,False,,handicrafts,private_limited,udyam_registered,False,newly_established,urban,3.0,13,1019000,390000,machinery_equipment
+SYN-0136,True,Synthetic Profile 136,18,female,Maharashtra,,st,247000,False,,manufacturing,private_limited,unregistered,False,newly_established,rural,3.0,5,113000,11340000,machinery_equipment
+SYN-0137,True,Synthetic Profile 137,25,male,Haryana,,st,135000,,,technology,not_yet_formed,unregistered,False,idea,rural,0.0,0,,1230000,machinery_equipment
+SYN-0138,True,Synthetic Profile 138,44,,Andaman and Nicobar Islands,,general,659000,False,,manufacturing,partnership,unregistered,False,newly_established,urban,1.4,26,1298000,200000,training_skill
+SYN-0139,True,Synthetic Profile 139,27,male,Tripura,,,206000,False,,agriculture,partnership,shop_establishment,False,existing,urban,2.7,2,115000,1120000,new_unit_setup
+SYN-0140,True,Synthetic Profile 140,32,female,West Bengal,,obc,331000,,,agriculture,llp,udyam_registered,False,newly_established,rural,2.3,2,1022000,80000,working_capital
+SYN-0141,True,Synthetic Profile 141,21,female,Ladakh,,obc,567000,False,,manufacturing,proprietorship,unregistered,False,newly_established,urban,1.8,3,1528000,1880000,marketing
+SYN-0142,True,Synthetic Profile 142,25,male,Ladakh,,obc,67000,False,,handicrafts,partnership,udyam_registered,False,newly_established,,1.4,4,2408000,1210000,marketing
+SYN-0143,True,Synthetic Profile 143,38,male,Delhi,,general,164000,False,,agriculture,proprietorship,unregistered,False,pre_startup,urban,0.0,0,,1610000,machinery_equipment
+SYN-0144,True,Synthetic Profile 144,30,male,Chhattisgarh,,sc,349000,False,,manufacturing,llp,company_registered,False,newly_established,rural,3.0,6,433000,50000,technology_upgradation
+SYN-0145,True,Synthetic Profile 145,32,male,Himachal Pradesh,,sc,397000,,,agriculture,proprietorship,unregistered,False,newly_established,urban,3.0,4,961000,230000,expansion
+SYN-0146,True,Synthetic Profile 146,43,male,Nagaland,,obc,,False,,manufacturing,proprietorship,unregistered,False,idea,urban,0.0,0,,1480000,working_capital
+SYN-0147,True,Synthetic Profile 147,35,male,Madhya Pradesh,,general,221000,False,,other,fpo,unregistered,False,existing,urban,8.6,3,93000,420000,working_capital
+SYN-0148,True,Synthetic Profile 148,36,male,Assam,,st,194000,False,,food_processing,proprietorship,shop_establishment,False,newly_established,rural,3.0,7,104000,370000,machinery_equipment
+SYN-0149,True,Synthetic Profile 149,33,,Madhya Pradesh,,,60000,False,,food_processing,fpo,company_registered,False,existing,rural,4.4,9,58000,560000,machinery_equipment
+SYN-0150,True,Synthetic Profile 150,39,male,Himachal Pradesh,,obc,249000,False,,manufacturing,proprietorship,unregistered,False,pre_startup,urban,0.0,0,,820000,expansion
+SYN-0151,True,Synthetic Profile 151,38,male,Jammu and Kashmir,,obc,232000,False,,technology,self_help_group,udyam_registered,False,existing,urban,8.5,1,1542000,90000,marketing
+SYN-0152,True,Synthetic Profile 152,44,male,Ladakh,,obc,109000,False,,food_processing,proprietorship,udyam_registered,False,newly_established,rural,2.9,1,147000,70000,machinery_equipment
+SYN-0153,True,Synthetic Profile 153,35,,Nagaland,,general,197000,True,,tourism,proprietorship,shop_establishment,False,existing,urban,8.2,4,273000,540000,training_skill
+SYN-0154,True,Synthetic Profile 154,33,male,Delhi,,general,112000,False,,retail,proprietorship,shop_establishment,False,existing,urban,8.6,2,5222000,60000,new_unit_setup
+SYN-0155,True,Synthetic Profile 155,24,female,Punjab,,obc,172000,False,,handicrafts,proprietorship,unregistered,False,newly_established,rural,0.8,3,841000,1150000,new_unit_setup
+SYN-0156,True,Synthetic Profile 156,45,female,Jharkhand,,obc,441000,False,,tourism,proprietorship,unregistered,False,idea,rural,0.0,0,,100000,marketing
+SYN-0157,True,Synthetic Profile 157,30,male,West Bengal,,general,428000,False,,services,proprietorship,unregistered,False,idea,,0.0,0,,630000,new_unit_setup
+SYN-0158,True,Synthetic Profile 158,18,female,Ladakh,,general,202000,False,,tourism,proprietorship,udyam_registered,False,existing,urban,3.2,1,666000,640000,expansion
+SYN-0159,True,Synthetic Profile 159,25,male,Madhya Pradesh,,obc,797000,False,,retail,proprietorship,udyam_registered,False,existing,urban,1.0,16,152000,190000,machinery_equipment
+SYN-0160,True,Synthetic Profile 160,43,female,Puducherry,,general,195000,False,,education,proprietorship,unregistered,False,pre_startup,rural,0.0,0,,160000,new_unit_setup
+SYN-0161,True,Synthetic Profile 161,40,male,Punjab,,minority,,False,,manufacturing,private_limited,company_registered,False,expanding,rural,1.8,9,384000,3710000,machinery_equipment
+SYN-0162,True,Synthetic Profile 162,29,male,Mizoram,,minority,108000,False,,agriculture,proprietorship,gst_registered,False,newly_established,,3.0,10,1330000,500000,expansion
+SYN-0163,True,Synthetic Profile 163,28,male,Jammu and Kashmir,,general,183000,False,,handicrafts,other,udyam_registered,False,newly_established,urban,3.0,10,534000,600000,machinery_equipment
+SYN-0164,True,Synthetic Profile 164,34,female,Mizoram,,,78000,False,,retail,proprietorship,shop_establishment,False,newly_established,,3.0,1,2006000,540000,working_capital
+SYN-0165,True,Synthetic Profile 165,25,male,Tamil Nadu,,general,203000,False,,manufacturing,proprietorship,shop_establishment,False,expanding,urban,5.0,5,3065000,1200000,working_capital
+SYN-0166,True,Synthetic Profile 166,36,male,Uttar Pradesh,,general,661000,False,,tourism,not_yet_formed,unregistered,False,pre_startup,rural,0.0,0,,620000,machinery_equipment
+SYN-0167,True,Synthetic Profile 167,38,male,Puducherry,,general,229000,False,,technology,other,unregistered,False,existing,rural,5.0,1,323000,120000,certification_quality
+SYN-0168,True,Synthetic Profile 168,38,female,Gujarat,,sc,166000,False,,manufacturing,one_person_company,company_registered,False,expanding,urban,2.5,4,1209000,260000,machinery_equipment
+SYN-0169,True,Synthetic Profile 169,29,female,Uttarakhand,,sc,226000,False,,manufacturing,cooperative,gst_registered,False,newly_established,urban,3.0,7,173000,50000,new_unit_setup
+SYN-0170,True,Synthetic Profile 170,28,male,Bihar,,sc,412000,False,,technology,not_yet_formed,unregistered,False,idea,urban,0.0,0,,730000,marketing
+SYN-0171,True,Synthetic Profile 171,18,male,Punjab,,sc,,,,manufacturing,cooperative,unregistered,False,newly_established,urban,2.4,12,5236000,690000,machinery_equipment
+SYN-0172,True,Synthetic Profile 172,18,female,Karnataka,,,107000,False,,food_processing,not_yet_formed,unregistered,False,pre_startup,rural,0.0,0,,610000,working_capital
+SYN-0173,True,Synthetic Profile 173,46,male,Jammu and Kashmir,,,910000,False,,manufacturing,not_yet_formed,unregistered,False,pre_startup,rural,0.0,0,,1670000,other
+SYN-0174,True,Synthetic Profile 174,28,female,Maharashtra,,sc,206000,False,,healthcare,proprietorship,udyam_registered,False,newly_established,rural,3.0,1,995000,3090000,machinery_equipment
+SYN-0175,True,Synthetic Profile 175,23,male,West Bengal,,general,389000,False,,food_processing,proprietorship,company_registered,False,newly_established,rural,2.5,19,1664000,60000,technology_upgradation
+SYN-0176,True,Synthetic Profile 176,28,male,Jharkhand,,,286000,False,,manufacturing,proprietorship,unregistered,False,pre_startup,urban,0.0,0,,300000,machinery_equipment
+SYN-0177,True,Synthetic Profile 177,40,male,Rajasthan,,sc,121000,False,,manufacturing,proprietorship,unregistered,False,pre_startup,urban,0.0,0,,480000,machinery_equipment
+SYN-0178,True,Synthetic Profile 178,45,female,Kerala,,obc,117000,False,,healthcare,partnership,udyam_registered,False,existing,,2.2,7,465000,1610000,new_unit_setup
+SYN-0179,True,Synthetic Profile 179,31,male,Manipur,,st,252000,False,,agriculture,other,unregistered,False,expanding,urban,14.7,4,514000,210000,working_capital
+SYN-0180,True,Synthetic Profile 180,43,male,Telangana,,sc,101000,False,,food_processing,proprietorship,shop_establishment,False,newly_established,urban,3.0,8,414000,1560000,expansion
+SYN-0181,True,Synthetic Profile 181,52,female,Andhra Pradesh,,general,107000,False,,healthcare,proprietorship,shop_establishment,False,expanding,urban,2.2,4,2579000,130000,machinery_equipment
+SYN-0182,True,Synthetic Profile 182,26,female,Assam,,general,277000,,,agriculture,not_yet_formed,unregistered,False,pre_startup,rural,0.0,0,,1150000,infrastructure
+SYN-0183,True,Synthetic Profile 183,40,male,Jharkhand,,general,227000,False,,healthcare,llp,gst_registered,False,expanding,urban,2.0,12,189000,430000,marketing
+SYN-0184,True,Synthetic Profile 184,36,female,Madhya Pradesh,,,116000,False,,education,proprietorship,udyam_registered,False,existing,urban,4.5,2,351000,250000,training_skill
+SYN-0185,True,Synthetic Profile 185,25,female,Jharkhand,,general,462000,False,,services,proprietorship,udyam_registered,False,newly_established,urban,3.0,8,764000,1070000,working_capital
+SYN-0186,True,Synthetic Profile 186,30,male,Andaman and Nicobar Islands,,minority,81000,False,,agriculture,llp,udyam_registered,False,existing,urban,1.6,4,176000,1660000,working_capital
+SYN-0187,True,Synthetic Profile 187,36,male,Punjab,,obc,,,,agriculture,proprietorship,udyam_registered,False,existing,rural,2.1,8,677000,120000,new_unit_setup
+SYN-0188,True,Synthetic Profile 188,28,male,Nagaland,,general,210000,False,,agriculture,other,shop_establishment,False,newly_established,urban,3.0,14,425000,980000,working_capital
+SYN-0189,True,Synthetic Profile 189,38,male,Bihar,,obc,121000,False,,agriculture,proprietorship,unregistered,False,pre_startup,urban,0.0,0,,1410000,working_capital
+SYN-0190,True,Synthetic Profile 190,26,female,Dadra and Nagar Haveli and Daman and Diu,,minority,236000,False,,food_processing,not_yet_formed,unregistered,False,pre_startup,urban,0.0,0,,770000,expansion
+SYN-0191,True,Synthetic Profile 191,31,female,Gujarat,,sc,168000,False,,technology,partnership,udyam_registered,False,existing,urban,0.4,1,2311000,290000,expansion
+SYN-0192,True,Synthetic Profile 192,29,female,Madhya Pradesh,,,146000,,,agriculture,partnership,company_registered,False,existing,rural,5.2,3,677000,1510000,working_capital
+SYN-0193,True,Synthetic Profile 193,29,male,Nagaland,,general,194000,False,,retail,proprietorship,shop_establishment,False,existing,rural,3.7,4,2054000,90000,training_skill
+SYN-0194,True,Synthetic Profile 194,34,female,Telangana,,,60000,,,retail,llp,unregistered,False,existing,urban,2.4,3,520000,360000,expansion
+SYN-0195,True,Synthetic Profile 195,38,male,Puducherry,,obc,,False,,manufacturing,proprietorship,shop_establishment,False,newly_established,urban,3.0,1,1964000,2160000,working_capital
+SYN-0196,True,Synthetic Profile 196,34,male,Kerala,,sc,271000,True,,food_processing,proprietorship,unregistered,False,idea,urban,0.0,0,,400000,other
+SYN-0197,True,Synthetic Profile 197,31,female,Nagaland,,,,False,,services,one_person_company,gst_registered,False,existing,rural,4.2,4,326000,90000,new_unit_setup
+SYN-0198,True,Synthetic Profile 198,18,male,Kerala,,general,290000,False,,retail,private_limited,gst_registered,False,newly_established,urban,3.0,1,2577000,360000,training_skill
+SYN-0199,True,Synthetic Profile 199,30,male,Meghalaya,,sc,230000,False,,agriculture,private_limited,udyam_registered,False,existing,rural,3.6,12,859000,180000,other
+SYN-0200,True,Synthetic Profile 200,34,female,Chandigarh,,general,317000,False,,services,partnership,udyam_registered,False,expanding,urban,1.9,18,518000,350000,working_capital

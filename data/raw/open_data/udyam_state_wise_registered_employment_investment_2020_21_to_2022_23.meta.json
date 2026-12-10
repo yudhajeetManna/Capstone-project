@@ -1,0 +1,51 @@
+{
+  "title": "State/UT-wise Total MSME Registered & Classified, their Employment and Investment under Udyam from 2020-21 to 2022-23",
+  "resource_url": "https://www.data.gov.in/resource/stateut-wise-total-msme-registered-classified-their-employment-and-investment-under-udyam",
+  "resource_uuid": "88b408ec-39d6-458d-a3fc-bd4678003211",
+  "catalog_title": "Answers Data of Rajya Sabha Questions for Session 259",
+  "catalog_url": "https://www.data.gov.in/catalog/answers-data-rajya-sabha-questions-session-259",
+  "catalog_uuid": "646eeed7-710f-4e3f-bf09-6b410bbc7d19",
+  "publisher_ministry": "Not shown on page as a ministry field; catalog is 'Answers Data of Rajya Sabha Questions' (data published by Rajya Sabha Secretariat on data.gov.in); scheme-level source stated in note",
+  "source_note_as_shown": "Source - RAJYA SABHA SESSION - 259 UNSTARRED QUESTION No 1392. ANSWERED ON, 13TH March 2023. Data Figures are in Number. Data from (01-07-2020 to 07-03-2023).",
+  "reference_url": "https://sansad.in/rs/questions/questions-and-answers",
+  "published_date_as_shown": {
+    "resource_published_epoch": "1690186922",
+    "resource_published_iso": "2023-07-24",
+    "catalog_published_epoch": "1685421159",
+    "catalog_published_iso": "2023-05-30",
+    "updated_date_resource": "24/07/2023",
+    "updated_date_catalog": "23/01/2024"
+  },
+  "frequency": "Quarterly",
+  "granularity": "Quarterly",
+  "sector": "Industries",
+  "jurisdiction": "All India",
+  "file_format": "text/csv",
+  "file_size_bytes_as_shown": "3503",
+  "api_available_flag": "1",
+  "direct_file_url_as_shown_in_page": "https://www.data.gov.in/files/ogd20/ogdpv2dms/s3fs-public/RS_Session_259_AU_1392_A.csv",
+  "api_download_url_pattern": "https://api.data.gov.in/resource/88b408ec-39d6-458d-a3fc-bd4678003211?api-key=<YOUR_KEY>&format=csv&offset=0&limit=all",
+  "licence": {
+    "name": "Government Open Data License - India (GODL-India)",
+    "url": "https://data.gov.in/government-open-data-license-india",
+    "gazette_pdf": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "local_copy": "GODL_India_Gazette_Notification.pdf",
+    "attribution_template": "Published under Government Open Data License - India: https://data.gov.in/government-open-data-license-india"
+  },
+  "columns": [
+    "Sl. No.",
+    "States/UTs",
+    "2020-21 - Total MSMEs Registered & Classified",
+    "2020-21 - Total Employment",
+    "2020-21 - Total Investment",
+    "2021-22 - Total MSME Registered & Classified",
+    "2021-22 - Total Employment",
+    "2021-22 - Total Investment",
+    "202-23 - Total MSME Registered & Classified",
+    "202-23 - Total Employment",
+    "202-23 - Total Investment"
+  ],
+  "download_status": "NOT DOWNLOADED. The resource page lists a direct file URL (www.data.gov.in/files/ogd20/.../*.csv) which returned HTTP 403 to an anonymous client, and the data.gov.in download/API route (api.data.gov.in) requires an api-key. The sample key quoted in the task brief (579b...ac571b) was NOT found on any current data.gov.in page (help pages that used to document it now return 'Page Not Found'), so it was not used. Re-run the api_download_url_pattern with a key obtained by registering at data.gov.in (the official route per the platform) to obtain the CSV. Metadata here was read from the public resource page (server-side-rendered __NUXT__ state).",
+  "row_count": null,
+  "retrieved_on": "2026-12-10"
+}

@@ -1,0 +1,60 @@
+# Startup India - Government Schemes page (https://www.startupindia.gov.in/content/sih/en/government-schemes.html), fetched once 2026-12-10
+# 14 ministry/department groups, 43 scheme entries as rendered in the server HTML (one entry, under MNRE, is a visibly concatenated rendering artifact on the page itself).
+
+## Ministry of Science & Technology Schemes
+- High Risk - High Reward Research 9
+- Promoting Innovations in Individuals, Startups and MSMEs (PRISM)
+- NewGen Innovation and Entrepreneurship Development Centre
+- Biotechnology Ignition Grant
+- Small Business Innovation Research Initiative(SBIRI)
+- Name of the Scheme: Assistanceto Professional Bodies & Seminars/Symposia
+- Extra Mural Research Funding
+- Technology Development Programme
+- Drugs and Pharmaceutical Research
+- Biotechnology Industry Partnership Program (BIPP)
+## Ministry of Electronics and Information Technology Schemes
+- Scheme to Support IPR Awareness Workshop/Seminars in E&IT Sector
+- Support for International Patent Protection in Electronics & Information Technology (SIP-EIT)
+## Ministry of Finance Schemes
+- Sustainable Finance Scheme
+- 4E (End to End Energy Efficiency)
+## Ministry of Food Processing Industries Schemes
+- Research & Development in Processed Food
+- Agro Processing Cluster Scheme
+## Ministry of Heavy Industries Schemes
+- Enhancement of Competitiveness in the Indian Capital goods Sector
+## Ministry of Housing and Urban Affairs Schemes
+- National Urban Livelihoods Mission
+## Ministry of Micro, Small and Medium Enterprises Schemes
+- Raw Material Assistance Scheme
+- Aspire - A Scheme for Promotion of Innovation, Rural Industries and Entrepreneurship
+- Entrepreneurial and Managerial Development of SMEs through Incubators
+- Science and Technology (S&T) for Coir Institutions
+- Trade Related Entrepreneurship Assistance and Development (TREAD) Scheme for Women
+## Ministry of New and Renewable Energy Sources Schemes
+- Research, Design, Development, Demonstration (RDD&D) and Manufacture of New and Renewable EnergyHigh Risk - High Reward Research 9
+## Ministry of Textiles Schemes
+- Research and Development
+## Ministry of Agriculture Schemes
+- Venture Capital Assistance Scheme
+## Ministry of Commerce and Industry Schemes
+- Duty Exemption and Remission Scheme
+- Participation in International Fairs and Exhibitions with Tea Board
+## Ministry of Defence Schemes
+- Technology Development Fund
+## Ministry of Development of Northeastern Region Schemes
+- Working Capital Term Loan (WCTL) for Contract Finance
+- Initiative for Development of Entrepreneurs in Agriculture (IDEA)
+- Equipment Finance (Northeastern Development Finance Corporation Ltd Scheme
+- Women Enterprise Development (WED)
+- NEDFi Opportunity Scheme for Small Enterprises (NoSSE)
+- Micro Finance (NEDFL Scheme)
+- Equity Fund Scheme (NEDFi)
+- Rupee Term Loan (RTL)
+## Central Public Sector Undertaking Schemes
+- Venture Capital by SIDBI Venture Capital Ltd. (SVLC)
+- Samridhi Fund
+- Pradhan Mantri Mudra Yojana
+- Stand-Up India
+- Self Employment and Talent Utilisation (SETU) Scheme
+- The Women Entrepreneurship Platform (WEP)

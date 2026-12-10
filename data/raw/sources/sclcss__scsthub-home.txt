@@ -1,0 +1,2522 @@
+
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * html--front.tpl.php
+ * html--node.tpl.php
+ x html.tpl.php
+-->
+ 
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML+RDFa 1.0//EN"
+ "http://www.w3.org/MarkUp/DTD/xhtml-rdfa-1.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" version="XHTML+RDFa 1.0" dir="ltr"
+ xmlns:content="http://purl.org/rss/1.0/modules/content/"
+ xmlns:dc="http://purl.org/dc/terms/"
+ xmlns:foaf="http://xmlns.com/foaf/0.1/"
+ xmlns:og="http://ogp.me/ns#"
+ xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+ xmlns:sioc="http://rdfs.org/sioc/ns#"
+ xmlns:sioct="http://rdfs.org/sioc/types#"
+ xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+ xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+ 
+ 
+ 
+ 
+ 
+ 
+ SC ST Hub 
+ 
+@import url("https://www.scsthub.in/modules/system/system.base.css?tpqhoo");
+@import url("https://www.scsthub.in/modules/system/system.menus.css?tpqhoo");
+@import url("https://www.scsthub.in/modules/system/system.messages.css?tpqhoo");
+@import url("https://www.scsthub.in/modules/system/system.theme.css?tpqhoo");
+ 
+ 
+@import url("https://www.scsthub.in/modules/aggregator/aggregator.css?tpqhoo");
+@import url("https://www.scsthub.in/sites/all/modules/contribute/calendar/css/calendar_multiday.css?tpqhoo");
+@import url("https://www.scsthub.in/modules/comment/comment.css?tpqhoo");
+@import url("https://www.scsthub.in/modules/field/theme/field.css?tpqhoo");
+@import url("https://www.scsthub.in/modules/node/node.css?tpqhoo");
+@import url("https://www.scsthub.in/modules/search/search.css?tpqhoo");
+@import url("https://www.scsthub.in/modules/user/user.css?tpqhoo");
+@import url("https://www.scsthub.in/modules/forum/forum.css?tpqhoo");
+@import url("https://www.scsthub.in/sites/all/modules/contribute/views/css/views.css?tpqhoo");
+@import url("https://www.scsthub.in/sites/all/modules/contribute/ckeditor/css/ckeditor.css?tpqhoo");
+ 
+ 
+@import url("https://www.scsthub.in/sites/all/modules/contribute/ctools/css/ctools.css?tpqhoo");
+@import url("https://www.scsthub.in/sites/all/modules/contribute/nice_menus/css/nice_menus.css?tpqhoo");
+@import url("https://www.scsthub.in/sites/all/modules/contribute/nice_menus/css/nice_menus_default.css?tpqhoo");
+@import url("https://www.scsthub.in/modules/locale/locale.css?tpqhoo");
+ 
+ 
+@import url("https://www.scsthub.in/sites/all/themes/scsthub/css/animate.css?tpqhoo");
+@import url("https://www.scsthub.in/sites/all/themes/scsthub/css/animate.min.css?tpqhoo");
+@import url("https://www.scsthub.in/sites/all/themes/scsthub/css/bootstrap.min.css?tpqhoo");
+@import url("https://www.scsthub.in/sites/all/themes/scsthub/css/font-awesome.css?tpqhoo");
+@import url("https://www.scsthub.in/sites/all/themes/scsthub/css/style.css?tpqhoo");
+@import url("https://www.scsthub.in/sites/all/themes/scsthub/css/lightbox.min.css?tpqhoo");
+ 
+ 
+ 
+ <!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","setHasJsCookie":0,"ajaxPageState":{"theme":"scsthub","theme_token":"z9_yLlcMFE64tjZgeT-1BMcyGG82f2kVAKgz4S0Dp7U","js":{"sites\/all\/themes\/scsthub\/js\/event-popup.js":1,"\/\/platform.twitter.com\/widgets.js":1,"misc\/jquery.js":1,"misc\/jquery-extend-3.4.0.js":1,"misc\/jquery-html-prefilter-3.5.0-backport.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"misc\/form-single-submit.js":1,"sites\/all\/modules\/contribute\/entityreference\/js\/entityreference.js":1,"sites\/all\/modules\/contribute\/captcha\/captcha.js":1,"sites\/all\/modules\/contribute\/fb_likebox\/fb_likebox.js":1,"sites\/all\/themes\/scsthub\/js\/jquery-core.min.js":1,"sites\/all\/themes\/scsthub\/js\/lightbox-plus-jquery.min.js":1,"sites\/all\/themes\/scsthub\/js\/owl.carousel.min.js":1,"sites\/all\/themes\/scsthub\/js\/bootstrap.js":1,"sites\/all\/themes\/scsthub\/js\/bootstrap.min.js":1,"sites\/all\/themes\/scsthub\/js\/waypoints.min.js":1,"sites\/all\/themes\/scsthub\/js\/jquery.counterup.min.js":1,"sites\/all\/themes\/scsthub\/js\/jquery.easy-ticker.min.js":1,"sites\/all\/themes\/scsthub\/js\/paira.js":1,"sites\/all\/themes\/scsthub\/js\/custom.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"modules\/aggregator\/aggregator.css":1,"sites\/all\/modules\/contribute\/calendar\/css\/calendar_multiday.css":1,"modules\/comment\/comment.css":1,"modules\/field\/theme\/field.css":1,"modules\/node\/node.css":1,"modules\/search\/search.css":1,"modules\/user\/user.css":1,"modules\/forum\/forum.css":1,"sites\/all\/modules\/contribute\/views\/css\/views.css":1,"sites\/all\/modules\/contribute\/ckeditor\/css\/ckeditor.css":1,"sites\/all\/modules\/contribute\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/contribute\/nice_menus\/css\/nice_menus.css":1,"sites\/all\/modules\/contribute\/nice_menus\/css\/nice_menus_default.css":1,"modules\/locale\/locale.css":1,"sites\/all\/themes\/scsthub\/css\/animate.css":1,"sites\/all\/themes\/scsthub\/css\/animate.min.css":1,"sites\/all\/themes\/scsthub\/css\/bootstrap.min.css":1,"sites\/all\/themes\/scsthub\/css\/font-awesome.css":1,"sites\/all\/themes\/scsthub\/css\/style.css":1,"sites\/all\/themes\/scsthub\/css\/lightbox.min.css":1}},"urlIsAjaxTrusted":{"\/":true},"fb_likebox_app_id":"328791717800391","fb_likebox_language":"en_EN"});
+//--> 
+ 
+ 
+ 
+ 
+ /* The Bhashini widget normally injects itself as a fixed, floating
+ button. #bhashini-header-slot (the header "lang" list item) is
+ where the script below relocates it, so it renders inline as a
+ header icon instead of floating over the page. */
+ #bhashini-header-slot #bhashini-translation {
+ position: static !important;
+ z-index: auto !important;
+ }
+ /* Shrink the button down to just its icon, dropping the "English"
+ label and the chevron, to match the other small header icons. */
+ #bhashini-header-slot .bhashini-dropdown-btn {
+ background: transparent !important;
+ padding: 0 !important;
+ border: none !important;
+ box-shadow: none !important;
+ width:Auto!important;
+ padding:0 15px!important;
+ outline: none !important;
+ }
+ #bhashini-header-slot .bhashini-dropdown-btn-text,
+ #bhashini-header-slot .bhashini-dropdown-btn > svg {
+ display: none !important;
+ }
+ #bhashini-header-slot .bhashini-dropdown-btn-icon img {
+ width: 30px;
+ height: 24px;
+}
+ #bhashini-header-slot .bhashini-dropdown-content {
+ left: auto;
+ right: 0;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to main content 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ x page--front.tpl.php
+ * page--node.tpl.php
+ * page.tpl.php
+-->
+ 
+ -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--top-menu.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--menu--menu-top-menu.tpl.php
+ * block--menu.tpl.php
+ * block--top-menu.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ Home 
+ Sitemap 
+ Contact Us 
+ Feedback 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Skip to Main Content 
+ Screen Reader Access 
+ A + A A - 
+ 
+ 
+ 
+	 
+ English 
+ Hindi -->
+ 
+ Udyam Registration 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+			 
+	 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ सूक्ष्म , लघु और मध्यम उद्यम मंत्रालय Ministry of Micro, small &amp; Medium Enterprises 
+	 
+ 
+ 
+ 
+ NATIONAL SCHEDULED CASTE & 
+SCHEDULED TRIBE HUB -->
+ 
+ 
+ 
+ 
+ 
+ -->
+ 
+						
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--search-box.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--search--form.tpl.php
+ * block--search.tpl.php
+ * block--search-box.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search form 
+ 
+ Search 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+						 
+						 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--nsic-logo.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--27.tpl.php
+ * block--block.tpl.php
+ * block--nsic-logo.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+ 
+ .modal-dialog {
+ margin-top: 100px;
+ }
+ .modal-header {
+ padding: 2px 2px !important;
+ }
+ 
+ .img-popup {
+ width: 100%;
+ width: -moz-available;
+ width: -webkit-fill-available;
+ width: stretch; 
+ }
+ 
+ .modal.fade {
+ opacity: 1;
+ background: #000000c4;
+ }
+ button.close-button {
+ width: 40px;
+ height: 40px;
+ background: #fd9902;
+ color: #fff;
+ border: none;
+ font-size: 20px;
+ border-radius: 4px;
+ }
+ 
+ 
+ 
+ 
+ 
+ X 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ -->
+ 
+ jQuery(window).on('load',function(){
+ jQuery('#myModal').modal('show');
+ });
+ setTimeout(function(){
+ jQuery('#myModal').modal('hide');
+ });
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--3.tpl.php
+ * block--block.tpl.php
+ * block--nsic-logo.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+ 
+ul.nice-menu-right li li.menuparent{
+ background: #f17022 url("../images/arrow-down.png") right center no-repeat;
+}
+.event-detail-page .event-discription strong {
+ float: none !important;
+ }
+@media screen and (min-width: 1200px) {
+.container {
+ max-width: 1180px !important;
+}
+}
+.displaynone{
+display:none;
+}
+#Sch_86 .displaynone{
+display:block;
+}
+ .node-type-training-calender .links{display:inline !important;}
+ .node-type-training-calender li.comment_forbidden.first.last {display: none;}
+.view-id-nssho_tentative_calendar .form-submit {margin-top: 29px !important;}
+.view-id-training_calendar .form-submit {margin-top: 29px !important;}
+.view-id-training_calendar .view-header {color: #000 !important;}
+.view-id-training_calendar table{
+ display: block;
+ width: 100%;
+ overflow-x: auto;
+ -webkit-overflow-scrolling: touch;
+ -ms-overflow-style: -ms-autohiding-scrollbar;}
+.view-id-training_calendar .archived-upcoming{background: #f17022 !important;}
+.view-id-nssho_tentative_calendar .archived-upcoming{background: #f17022 !important;}
+.view-id-training_calendar div#edit-combine-wrapper {
+ margin: 10px;
+ margin-right: 30px;
+ margin-top: 2px;
+}
+.view-id-training_calendar .views-exposed-widget.views-widget-per-page label {display:block;}
+.view-id-training_calendar .views-exposed-widget.views-widget-per-page {float: inline-end;}
+.view-id-training_calendar input#edit-combine {height: 30px;}
+.home-slider-sec a.left.carousel-control {display: none;}
+.home-slider-sec a.right.carousel-control {display: none;}
+.home-slider-sec ul.carousel-indicators.list-inline.custom-navigation {display: none;}
+.view-id-nssho_tentative_calendar .views-exposed-widget.views-widget-per-page label {display:block;}
+.view-id-nssho_tentative_calendar .views-exposed-widget.views-widget-per-page {float: inline-end;}
+.cutm-tbl thead tr th{vertical-align: middle;} 
+.view-id-nssho_tentative_calendar #edit-field-tentative-date-value-1-wrapper .views-widget{display:flex;}
+.view-id-nssho_tentative_calendar #edit-field-tentative-date-value-min-inside-wrapper .container-inline-date .date-padding{display:flex; float:none}
+.view-id-nssho_tentative_calendar #edit-field-tentative-date-value-max-wrapper .container-inline-date .date-padding{display:flex; float:none}
+.view-id-nssho_tentative_calendar #edit-field-tentative-date-value-max-wrapper .description, #edit-field-tentative-date-value-min-inside-wrapper .description {border-bottom: 0px solid #c3c3c3;}
+.view-id-nssho_tentative_calendar .form-submit {padding: 7px 10px;}
+#myNavbar .container {max-width: 1300px !important;}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+			 
+				 
+		 	 
+			 
+			 
+ 
+							 
+							
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--main-menu.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--nice-menus--1.tpl.php
+ * block--nice-menus.tpl.php
+ * block--main-menu.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ Home 
+ About Us NSSH 
+ Structure 
+ Key Objectives 
+ NSSH Guidelines 
+ 
+ Sub Schemes Special Credit Linked Capital Subsidy Scheme 
+ Single Point Registration Scheme 
+ Special Marketing Assistance Scheme (SMAS) 
+ Bank Loan Processing Reimbursement Scheme 
+ Bank Guarantee Charges Reimbursement Scheme 
+ Testing Fee Reimbursement Scheme 
+ Export Promotion Council Membership Reimbursement Scheme 
+ Top 50 NIRF Rated Management Institution&#039;s Short Term Training Program Fee Reimbursement Scheme 
+ Membership fee of Government promoted e-commerce portals 
+ 
+ Training Programs Capacity Building Training Programs 
+ Training Calendar 
+ Register for BAP 
+ 
+ CPSE Connect Special Vendor Development Program (SVDP) 
+ Nodal Officer 
+ CPSE Product/Services 
+ CPSEs Best Practices 
+ 
+ Dashboard NSSH Dashboard 
+ Entrepreneur Awareness &amp; Special Vendor Development Programme 
+ Capacity Building Training 
+ Special Credit Linked Capital Subsidy Scheme (SCLCSS) 
+ Reimbursement Schemes 
+ Mega Events 
+ SMAS Awareness Campaign Dashboard 
+ SVDP Dashboard 
+ e-Tendering Dashboard 
+ 
+ 
+ Success Stories 
+ Reports FY 2025-26 
+ FY 2024-25 
+ FY 2023-24 
+ 
+ More									 Our offices National SC ST Hub Offices (NSSHO) 
+ Branch Locator 
+ Download NSSHO Contact Detail 
+ 
+ Photo Gallery 
+ Support 
+ 
+ Important Links PMEGP Scheme 
+ Udyam Registration Portal 
+ MSME Samadhaan Portal 
+ MSME Sambandh Portal 
+ MSME Databank 
+ IFCI Venture Capital Fund 
+ Archives 
+ 
+ FAQs 
+ Application Centre 
+ MIS Login 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+						 
+ 
+ 
+			 
+			 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+							
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--hub-facilitation.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--23.tpl.php
+ * block--block.tpl.php
+ * block--hub-facilitation.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ Calendar of Event Till September 2024 -->
+ Invitation for Training Proposals under Capacity Building Training Programs for FY 2026-27 -->
+ Apply for Business Accelerator Programme for FY 2026–27 
+ Issuance of Certificate by DIC for release of SCLCSS Subsidy --> 
+ Revised Guidelines of National SC-ST Hub 
+ 
+ 
+.nohover:hover {
+ text-decoration: none;
+}
+.banner-schemesection {
+ background: linear-gradient(45deg, #f56f0d, #6309de);
+ padding: 15px;
+ border-radius: 10px;
+ border: 2px solid #ef6b16;
+ text-align: center;
+ color: #ffffff;
+ margin-top: 13px;
+ 
+animation: blinkingBackground 2s infinite;
+}
+@keyframes blinkingBackground{
+ 0% { background: linear-gradient(45deg, #f56f0d, #6309de);}
+ 25% { background: linear-gradient(45deg, #6309de, #f56f0d);}
+ 50% { background: linear-gradient(45deg, #f56f0d, #6309de);}
+ 75% { background: linear-gradient(45deg, #6309de, #f56f0d);}
+ 100% { background: linear-gradient(45deg, #f56f0d, #6309de);}
+ }
+.bannerschemesection2 {
+ background: linear-gradient(45deg, #1d72c5, #1567b8);
+ padding: 15px;
+ border-radius: 10px;
+ border: 2px solid #007df5;
+ text-align: center;
+ color: #ffffff;
+ margin-top: 13px;
+}
+.clickheredesign {
+ display: block;
+ color: #ff0;
+ font-weight: bold;
+ text-decoration: underline;
+}
+.scroll-left {
+height: 50px; 
+overflow: hidden;
+position: relative;
+}
+.scroll-left p {
+position: absolute;
+width: 100%;
+height: 100%;
+margin: 0;
+line-height: 50px;
+text-align: center;
+/* Starting position */
+-moz-transform:translateX(100%);
+-webkit-transform:translateX(100%); 
+transform:translateX(100%);
+/* Apply animation to this element */ 
+-moz-animation: scroll-left 10s linear infinite;
+-webkit-animation: scroll-left 10s linear infinite;
+animation: scroll-left 19s linear infinite;
+}
+/* Move it (define the animation) */
+@-moz-keyframes scroll-left {
+0% { -moz-transform: translateX(100%); }
+100% { -moz-transform: translateX(-100%); }
+}
+@-webkit-keyframes scroll-left {
+0% { -webkit-transform: translateX(100%); }
+100% { -webkit-transform: translateX(-100%); }
+}
+@keyframes scroll-left {
+0% { 
+-moz-transform: translateX(100%); /* Browser bug fix */
+-webkit-transform: translateX(100%); /* Browser bug fix */
+transform: translateX(100%); 
+}
+100% { 
+-moz-transform: translateX(-100%); /* Browser bug fix */
+-webkit-transform: translateX(-100%); /* Browser bug fix */
+transform: translateX(-100%); 
+}
+}
+ 
+ 
+.home-banner-left-sec {
+ padding-top: 1% !important;
+}
+ 
+#block-block-18 {
+ padding-top: 12px !important;
+} 
+ .blinking{
+ animation:blinkingText 1.2s infinite;
+}
+@keyframes blinkingText{
+ 0%{ color: #000; }
+ 49%{ color: #000; }
+ 60%{ color: transparent; }
+ 99%{ color:transparent; }
+ 100%{ color: #000; }
+}
+#minimal-bootstrap-carousel .carousel-control {
+ 
+ background: #e66b20 !important;
+}
+#myNavbar .container {
+ max-width: 1300px !important;
+ }
+ .menu-1205 .blinking {
+ color:#fff !important;
+ }
+ .menu-1205{
+	background: #027ac6 !important;
+ }
+ .banner-schemesectiond {
+ background: linear-gradient(45deg, #f56f0d, #6309de);
+ padding: 15px;
+ 
+ animation: blinkingBackground 2s infinite;
+ }
+.news-update .mt-3,.my-3 {margin-top: 9.82rem!important;}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--18.tpl.php
+ * block--block.tpl.php
+ * block--hub-facilitation.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+ National SC-ST Hub
+ Key Highlights 
+ 					
+ 
+ 
+ 2,02,569 --> 
+ Total SC-ST 
+ Beneficiaries Assisted as on 31 October 2026 
+ &nbsp; 
+							 
+							 
+							 
+							 
+							 
+								 54, 623 
+								 Total SC-ST 
+ Candidates Trained as on 31 October 2026 
+ 
+ &nbsp; 
+	 
+							 
+							 
+							 
+									 Rs. 2,377.76 Crores 
+								 from 7,384 SC/ST Owned MSEs (FY 2026-27) 
+							 
+							 
+							 
+ 
+.facility-box{padding:15px;border-top-left-radius: 35px;border-bottom-right-radius: 35px;height: 100% !important;!i;!;}
+.facility-box2 p{font-size: 15px !important;!i;!; font-family: 'FontAwesome' !important; color:#000;}
+.latest-update h3{font-weight: bold;}
+.modal-body img {
+ border: 6px solid #241a1abf;
+ padding: 11px;
+ border-image: url(border.png) 30 round;
+}
+ 
+ 
+ 
+ 
+ 
+ 
+							
+							
+							 
+							 
+							 
+							 
+								
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--existing-entrepreneur.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--17.tpl.php
+ * block--block.tpl.php
+ * block--existing-entrepreneur.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ Existing Entrepreneur 
+ The Hub supports existing SC/ST entrepreneurs and enterprises in technological upgradation and capacity building thereby enabling them to effectively participate in government. procurement process. This would involve active participation by CPSEs/Central Ministries, States, Industry Associations such as DICCI and others. Selected entrepreneurs would be provided with support and mentoring by industry experts, CPSEs, &amp; incubators. 
+ Credit Facilitation --> Public Procurement policy 
+ Special Vendor Development programmes 
+ Private Affirmative action 
+ 
+ 
+ 
+ 
+								
+							 
+							 
+								
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--budding-entrepreneur.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--16.tpl.php
+ * block--block.tpl.php
+ * block--budding-entrepreneur.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ Budding Entrepreneur 
+ The National Scheduled Tribe and Scheduled Caste Hub aimed to promote entrepreneurship at the grass root level enabling economic empowerment and subsequent job creation for SC/ST groups. A number of schemes have been launched by the Ministry of MSME. In addition to this, the Hon’ble Prime Minister has also launched Start-Up India initiative to create a sound ecosystem, to generate entrepreneurs, which is strongly supported by Stand Up India initiative, working towards provision of loan at an affordable cost. 
+ Looking to Setup a New Enterprise? 
+ Seeking Financial Help? 
+ 
+ 
+ 
+ 
+ 
+								
+							 
+							 
+							 
+							 
+							 
+							 
+								 Existing Entrepreneur 
+							 
+							 
+								 Budding Entrepreneur 
+							 
+							 
+							 
+							
+ 
+							
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+							
+ 
+							 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--hub-facilitation.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--hub-facilitation.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--23.tpl.php
+ * block--block.tpl.php
+ * block--hub-facilitation.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ Calendar of Event Till September 2024 -->
+ Invitation for Training Proposals under Capacity Building Training Programs for FY 2026-27 -->
+ Apply for Business Accelerator Programme for FY 2026–27 
+ Issuance of Certificate by DIC for release of SCLCSS Subsidy --> 
+ Revised Guidelines of National SC-ST Hub 
+ 
+ 
+.nohover:hover {
+ text-decoration: none;
+}
+.banner-schemesection {
+ background: linear-gradient(45deg, #f56f0d, #6309de);
+ padding: 15px;
+ border-radius: 10px;
+ border: 2px solid #ef6b16;
+ text-align: center;
+ color: #ffffff;
+ margin-top: 13px;
+ 
+animation: blinkingBackground 2s infinite;
+}
+@keyframes blinkingBackground{
+ 0% { background: linear-gradient(45deg, #f56f0d, #6309de);}
+ 25% { background: linear-gradient(45deg, #6309de, #f56f0d);}
+ 50% { background: linear-gradient(45deg, #f56f0d, #6309de);}
+ 75% { background: linear-gradient(45deg, #6309de, #f56f0d);}
+ 100% { background: linear-gradient(45deg, #f56f0d, #6309de);}
+ }
+.bannerschemesection2 {
+ background: linear-gradient(45deg, #1d72c5, #1567b8);
+ padding: 15px;
+ border-radius: 10px;
+ border: 2px solid #007df5;
+ text-align: center;
+ color: #ffffff;
+ margin-top: 13px;
+}
+.clickheredesign {
+ display: block;
+ color: #ff0;
+ font-weight: bold;
+ text-decoration: underline;
+}
+.scroll-left {
+height: 50px; 
+overflow: hidden;
+position: relative;
+}
+.scroll-left p {
+position: absolute;
+width: 100%;
+height: 100%;
+margin: 0;
+line-height: 50px;
+text-align: center;
+/* Starting position */
+-moz-transform:translateX(100%);
+-webkit-transform:translateX(100%); 
+transform:translateX(100%);
+/* Apply animation to this element */ 
+-moz-animation: scroll-left 10s linear infinite;
+-webkit-animation: scroll-left 10s linear infinite;
+animation: scroll-left 19s linear infinite;
+}
+/* Move it (define the animation) */
+@-moz-keyframes scroll-left {
+0% { -moz-transform: translateX(100%); }
+100% { -moz-transform: translateX(-100%); }
+}
+@-webkit-keyframes scroll-left {
+0% { -webkit-transform: translateX(100%); }
+100% { -webkit-transform: translateX(-100%); }
+}
+@keyframes scroll-left {
+0% { 
+-moz-transform: translateX(100%); /* Browser bug fix */
+-webkit-transform: translateX(100%); /* Browser bug fix */
+transform: translateX(100%); 
+}
+100% { 
+-moz-transform: translateX(-100%); /* Browser bug fix */
+-webkit-transform: translateX(-100%); /* Browser bug fix */
+transform: translateX(-100%); 
+}
+}
+ 
+ 
+.home-banner-left-sec {
+ padding-top: 1% !important;
+}
+ 
+#block-block-18 {
+ padding-top: 12px !important;
+} 
+ .blinking{
+ animation:blinkingText 1.2s infinite;
+}
+@keyframes blinkingText{
+ 0%{ color: #000; }
+ 49%{ color: #000; }
+ 60%{ color: transparent; }
+ 99%{ color:transparent; }
+ 100%{ color: #000; }
+}
+#minimal-bootstrap-carousel .carousel-control {
+ 
+ background: #e66b20 !important;
+}
+#myNavbar .container {
+ max-width: 1300px !important;
+ }
+ .menu-1205 .blinking {
+ color:#fff !important;
+ }
+ .menu-1205{
+	background: #027ac6 !important;
+ }
+ .banner-schemesectiond {
+ background: linear-gradient(45deg, #f56f0d, #6309de);
+ padding: 15px;
+ 
+ animation: blinkingBackground 2s infinite;
+ }
+.news-update .mt-3,.my-3 {margin-top: 9.82rem!important;}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--18.tpl.php
+ * block--block.tpl.php
+ * block--hub-facilitation.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+ National SC-ST Hub
+ Key Highlights 
+ 					
+ 
+ 
+ 2,02,569 --> 
+ Total SC-ST 
+ Beneficiaries Assisted as on 31 October 2026 
+ &nbsp; 
+							 
+							 
+							 
+							 
+							 
+								 54, 623 
+								 Total SC-ST 
+ Candidates Trained as on 31 October 2026 
+ 
+ &nbsp; 
+	 
+							 
+							 
+							 
+									 Rs. 2,377.76 Crores 
+								 from 7,384 SC/ST Owned MSEs (FY 2026-27) 
+							 
+							 
+							 
+ 
+.facility-box{padding:15px;border-top-left-radius: 35px;border-bottom-right-radius: 35px;height: 100% !important;!i;!;}
+.facility-box2 p{font-size: 15px !important;!i;!; font-family: 'FontAwesome' !important; color:#000;}
+.latest-update h3{font-weight: bold;}
+.modal-body img {
+ border: 6px solid #241a1abf;
+ padding: 11px;
+ border-image: url(border.png) 30 round;
+}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+							 
+ 
+							 
+							 
+							 
+							 
+							 
+							 
+								
+								
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--existing-entrepreneur.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--existing-entrepreneur.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--17.tpl.php
+ * block--block.tpl.php
+ * block--existing-entrepreneur.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ Existing Entrepreneur 
+ The Hub supports existing SC/ST entrepreneurs and enterprises in technological upgradation and capacity building thereby enabling them to effectively participate in government. procurement process. This would involve active participation by CPSEs/Central Ministries, States, Industry Associations such as DICCI and others. Selected entrepreneurs would be provided with support and mentoring by industry experts, CPSEs, &amp; incubators. 
+ Credit Facilitation --> Public Procurement policy 
+ Special Vendor Development programmes 
+ Private Affirmative action 
+ 
+ 
+ 
+ 
+ 
+ 
+							 
+							 
+							 
+								
+								
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--budding-entrepreneur.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--budding-entrepreneur.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--16.tpl.php
+ * block--block.tpl.php
+ * block--budding-entrepreneur.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ Budding Entrepreneur 
+ The National Scheduled Tribe and Scheduled Caste Hub aimed to promote entrepreneurship at the grass root level enabling economic empowerment and subsequent job creation for SC/ST groups. A number of schemes have been launched by the Ministry of MSME. In addition to this, the Hon’ble Prime Minister has also launched Start-Up India initiative to create a sound ecosystem, to generate entrepreneurs, which is strongly supported by Stand Up India initiative, working towards provision of loan at an affordable cost. 
+ Looking to Setup a New Enterprise? 
+ Seeking Financial Help? 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+							 
+							 
+							 
+							 
+								 Existing Entrepreneur 
+							 
+							 
+								 Budding Entrepreneur 
+							 
+							 
+							 
+							
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Previous 
+ 
+ 
+ 
+ Next 
+ 
+		
+ 
+ <!--
+ --> <!--
+ -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Latest Updates 
+ 
+ 
+ 
+ -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Domestic Calendar of Exhibition Calendar for EA&SVDP Product/Services required by CPSEs 
+ 
+ 
+ 
+ 
+ 
+ View all 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Single Point 
+Registration Scheme 
+ 
+ 
+ 
+ Special Marketing Assistance Scheme 
+ 
+ 
+ 
+ Testing Fee Reimbursement 
+Scheme 
+ 
+ 
+ 
+ Export Promotion Council Membership Reimbursement Scheme 
+ 
+ 
+ 
+ Bank Loan Processing Reimbursement Scheme 
+ 
+ 
+ 
+ Bank Guarantee Charges Reimbursement 
+Scheme 
+ 
+ 
+ 
+ Capacity Building Management Fee Reimbursement Scheme 
+ 
+ 
+ 
+ Membership fee of Government promoted e-commerce portals 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--single-point-registration-scheme.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--7.tpl.php
+ * block--block.tpl.php
+ * block--single-point-registration-scheme.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+ NATIONAL SC-ST Hub Schemes 
+ Single Point Registration Scheme (SPRS) 
+ The Government is the single largest buyer of a variety of goods. With a view to increase the share of purchases from the small-scale sector, the Government Stores Purchase Programme was launched in 1955-56. NSIC registers Micro & small Enterprises (MSEs) under Single Point Registration scheme (SPRS) for participation in Government Purchases. 
+ Benefits of Registration 
+ 
+	 1. Issue of the Tender Sets free of cost; 
+	 2. Exemption from payment of Earnest Money Deposit (EMD), 
+	 3. In tender participating MSEs quoting price within price band of L1+15 per cent shall also be allowed to supply a portion upto 20% of requirement by bringing down their price to L1 Price where L1 is non MSEs. 
+ 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--special-marketing-assistance-scheme.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--8.tpl.php
+ * block--block.tpl.php
+ * block--special-marketing-assistance-scheme.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+ NATIONAL SC-ST Hub Schemes 
+ Special Marketing Assistance Scheme (SMAS) 
+ Under the above scheme, marketing support is provided to the SC/ST enterprises for enhancement of competitiveness and marketability of their products through National SC-ST Hub by way of the following type event:: 
+ 1. Organizing Visit to International Exhibitions/Trade Fairs/Seminars Abroad 
+ 2. Participation in International Exhibitions/Trade Fairs Abroad 
+ 3. Organizing Visit to Domestic Exhibitions/Trade Fairs 
+ 4. Participation in Domestic Exhibitions/Trade Fairs 
+ 5. Vendor Development Programmes 
+ 6. Organizing Workshops/Seminars/Awareness Campaigns 
+ 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--testing-fee-reimbursement-schemes.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--9.tpl.php
+ * block--block.tpl.php
+ * block--testing-fee-reimbursement-schemes.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+	 NATIONAL SC-ST Hub Schemes 
+ Testing Fee Reimbursement Schemes 
+ Reimbursement of 80% or Rs 1,00,000/- (excluding GST and other applicable taxes), whichever is lower, charged as Testing fee, for availing testing services from NABL accredited laboratories & license or certification fee from BIS, in a financial year. 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--export-promotion-council-membership-reimbursement-scheme.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--10.tpl.php
+ * block--block.tpl.php
+ * block--export-promotion-council-membership-reimbursement-scheme.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+	 NATIONAL SC-ST Hub Schemes 
+ Export Promotion Council Membership Reimbursement Scheme 
+ Reimbursement of 80% or Rs 20,000/- (excluding GST and other applicable taxes), whichever is less, in a financial year to SC/ST MSEs on membership fees charged by Export Promotion Councils (EPCs) . 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--bank-loan-processing-reimbursement-scheme.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--11.tpl.php
+ * block--block.tpl.php
+ * block--bank-loan-processing-reimbursement-scheme.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+ NATIONAL SC-ST Hub Schemes 
+ Bank Loan Processing Reimbursement Scheme 
+ Reimbursement of 80% or Rs. 1,00,000/- (excluding GST and other applicable taxes), whichever is less, on Bank loan processing chargespaid by SC/ST MSEs in availing business loans. 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--bank-guarantee-charges-reimbursement-scheme.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--12.tpl.php
+ * block--block.tpl.php
+ * block--bank-guarantee-charges-reimbursement-scheme.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+	 NATIONAL SC-ST Hub Schemes 
+ Bank Guarantee Charges Reimbursement 
+Scheme 
+ Reimbursement of 80% or Rs. 1,00,000/- (excluding GST and other applicable taxes), whichever is less, on Performance Bank guarantee charges paid by SC/ST MSEs for participation in tenders of Central/ State Govt. and PSEs. 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--capacity-building-management-fee-reimbursement-scheme-scheme.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--13.tpl.php
+ * block--block.tpl.php
+ * block--capacity-building-management-fee-reimbursement-scheme-scheme.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+ NATIONAL SC-ST Hub Schemes 
+ Capacity Building Management Fee Reimbursement Scheme
+Scheme 
+ Reimbursement of course fees for SC/ST entrepreneurs and their ward, for attending short term (1-30 days duration) training programs from top 50 management institutes identified by Ministry of Human Resource Development under the National Institute Ranking Framework (NIRF). 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--membership-stc-b2b-portal-scheme.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--14.tpl.php
+ * block--block.tpl.php
+ * block--membership-stc-b2b-portal-scheme.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+ NATIONAL SC-ST Hub Scheme 
+ Membership fee of Government promoted e-commerce portals 
+ The component has provision for Reimbursement of Membership fee of Government promoted e-commerce portals such as GeM, e-khadi, TRIFED, Tribes India, MSME Mart, etc. to SC/ST MSEs. 
+ The financial assistance may be provided 80% or maximum of Rs. 25,000/- (excluding applicable taxes) whichever is less, per financial year for new as well as renewals for SC/ST MSE. 
+ 
+ Read More 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--scheme-section.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--6.tpl.php
+ * block--block.tpl.php
+ * block--scheme-section.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ INVITATION OF PROPOSALS FOR CONDUCTING CAPACITY BUILDING TRAINING PROGRAMS UNDER NATIONAL SC-ST HUB SCHEME 
+					 
+						Capacity building is one of the key interventions to meet the objectives of National SC-ST Hub (NSSH). Various entrepreneurship and skill development training programs are being conducted for promoting entrepreneurship among SC/ST entrepreneurs and enhance their participation in the public procurement of Govt. of India.
+					 
+ Know More 
+					
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ &nbsp; 
+ &nbsp; 
+ 
+ Public 
+Procurement Policy 
+ 
+ 
+ MSME 
+Data Bank 
+ 
+ 
+ 
+ Finance 
+Facilitation 
+ -->
+ 
+ Udyam 
+Registration 
+ -->
+ 
+ MSME 
+Samadhan Portal 
+ 
+ 
+ MSME 
+Sambandh Portal 
+ 
+ 
+ 
+ 
+ 
+		 
+ 
+		 
+ &times; 
+		 
+		 
+		 
+ 
+ 
+ 
+			 
+			 
+			 
+ 
+#block-block-6 .welcome-sec-left h3:after {
+ 
+ height: 0px !important;
+ 
+}
+.wel-slider-img img {
+ height: 204px;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Latest Updates 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Product/Services required by CPSEs 
+ 
+ 
+ Know More 
+ 
+ 
+ 
+ 
+ 
+ PHOTOS 
+ View All Photos 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 		
+ Facebook 
+ 	
+ 
+ 
+ 
+		
+ Twitter 
+ 	
+ 
+ 
+ 
+ 
+ -->
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--facebook-feed.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--fb-likebox--0.tpl.php
+ * block--fb-likebox.tpl.php
+ * block--facebook-feed.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ Like us on Facebook 
+ 
+ 
+ 
+ 
+ 
+ 
+	 -->
+	
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--twitter-profile.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--twitter-block--1.tpl.php
+ * block--twitter-block.tpl.php
+ * block--twitter-profile.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ Tweets by scsthub 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Success Story 
+ 
+ 
+ -->
+ 
+ Success Story 
+ 
+ 
+ 
+ <img
+ src="/sites/all/themes/scsthub/images/unnamed_4.jpg"
+ alt="Mr Sukumar.jpg">
+ 
+ Mr. Sukumar 
+ Mr. Sukumar from Bangalore has been running a logistics business since 2005, catering to the private sector. Though initially skeptical about public procurement, he learned about the National SC-ST Hub (NSSH) scheme and participated in its Awareness and Special Vendor Development Programs. With support from the NSSH Office in Bangalore, he successfully tendered for the Food Corporation of India, securing an order worth Rs 7.23 Crore. He also benefited from the Reimbursement of Bank Charges on Performance Bank Guarantee. 
+ 
+ 
+ 
+ 
+ <img
+ src="/sites/all/themes/scsthub/images/unnamed_3.png"
+ alt="Ms. K Paone">
+ 
+ Ms. K Paone 
+ Ms. K Paone, a woman entrepreneur from Manipur, turned her small embroidery and sewing shop into a successful business. Her unit, Skill Trader, availed a benefit of Rs. 1.72 lakh under SCLCSS component and also participated in domestic exhibitions under SMAS component of National SC-ST Hub. With the support from NSSH, she was able to increase her turnover from Rs. 5 lakh to Rs. 30 lakh and presently employs 12 people in her unit. 
+ 
+ 
+ 
+ 
+ <img
+ src="/sites/all/themes/scsthub/images/unnamed_2.png"
+ alt="Ms_Hemlata">
+ 
+ Ms. Hemlata 
+ Smt. Hemlata Chandra, Co-founder of M/s Athom Electric Pvt. Ltd., boosted her business through National SC-ST Hub and PSUs like IOCL and GAIL. With support from NSSH, including Rs 1 lakh testing fee reimbursement subsidy and participation in IIM Jammu's Business Accelerator Program, her company's turnover soared from Rs 23 lakhs in 2019 to over Rs 1 crore in 2024. She also expanded her workforce from 4 to 15 employees. 
+ 
+ 
+ 
+ 
+ <img
+ src="/sites/all/themes/scsthub/images/unnamed_1.jpg"
+ alt="Ms_Krishna_Kumari.jpg">
+ 
+ Ms. Krishna Kumari 
+ Smt. Krishna Kumari, the owner of Krishna Creation, has built a successful apparel manufacturing business. Starting with her own savings and just two helpers, Krishna focused on producing high quality, customized clothing. Through the National SC-ST Hub, she attended awareness campaigns, registered on e-commerce portals and participated in 8 domestic and 2 international exhibitions. These opportunities led to a significant growth in her business. Further, through SMAS, she was able to secure reimbursements for stall and travel charges. Today, Krishna employs 10 people and continues to grow, with her venture. 
+ 
+ 
+ 
+ 
+ <img
+ src="/sites/all/themes/scsthub/images/unnamed.jpg"
+ alt="Sh. Dinesh Rajvanshi.jpg">
+ 
+ Sh. Dinesh Rajvanshi 
+ Sh. Dinesh Rajvanshi's journey from humble
+ beginnings in Gujarat to entrepreneurial
+ success is inspiring. Born into a modest
+ family, he joined the family business of
+ industrial compressors in 1986, focusing on
+ R&D. His dedication to society was evident
+ when he repaired ventilators for a hospital.
+ Seeking to scale his business, he secured a
+ Rs 25 Lakh subsidy under the NSSH's
+ Special Credit Linked Capital Subsidy
+ Scheme and attended Special Vendor
+ Development Programs. This support led to
+ work orders from DRDO and ISRO. His
+ firm's compressors now play a crucial role
+ in the Chandrayan-3 mission. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+		
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--footer-logo.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--4.tpl.php
+ * block--block.tpl.php
+ * block--footer-logo.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ window.onload = function() {
+ if (window.NsshChatbot) {
+ window.NsshChatbot.init({
+ // CRITICAL: Explicitly point to the new server, NOT the old one
+ apiUrl: 'https://dashboard.scsthub.in' 
+ });
+ }
+ };
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--footer-menu.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--menu--menu-footer-menu.tpl.php
+ * block--menu.tpl.php
+ * block--footer-menu.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ Privacy Policy 
+ Hyperlinking Policy 
+ Disclaimer 
+ Login 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * region--copy-right-message.tpl.php
+ x region.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 
+<!-- FILE NAME SUGGESTIONS:
+ * block--block--5.tpl.php
+ * block--block.tpl.php
+ * block--copy-right-message.tpl.php
+ x block.tpl.php
+-->
+ 
+ 
+ 
+ 
+ 	 
+ 
+ 
+ 
+ 
+					 
+						 &copy;Content Owned by National SCST HUB, Ministry MSME, Government of India. 
+					 
+					
+ 
+ 
+ Total Visitors : 6,07,865 Page last updated on : 09-Dec-2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+		 
+ 
+		 
+ &times; 
+		 
+		 
+		 
+ 
+ 
+			 
+			 
+			 -->
+			
+			
+ 
+ $(window).on('load', function () { 
+		 $('#myModal').modal('show'); 
+		 }); 
+ 
+ 
+ 
+ /* Number Counter */
+	$('.candidate-rained-count').each(function () {
+ $(this).prop('Counter',0).animate({
+ Counter: $(this).text()
+ }, {
+ duration: 10000,
+ easing: 'swing',
+ step: function (now) {
+ $(this).text(Math.ceil(now));
+ }
+ });
+});
+$('.order-given-count').each(function () {
+ $(this).prop('Counter',0).animate({
+ Counter: $(this).text()
+ }, {
+ duration: 8000,
+ easing: 'swing',
+ step: function (now) {
+ $(this).text(Math.ceil(now));
+ }
+ });
+});
+			$('.entrepreneurs-assisted-count').each(function () {
+ $(this).prop('Counter',0).animate({
+ Counter: $(this).text()
+ }, {
+ duration: 5000,
+ easing: 'swing',
+ step: function (now) {
+ $(this).text(Math.ceil(now));
+ }
+ });
+});
+								 
+ 
+$(function() {
+ /* Initialize Carousel */
+ var paused = false;
+ $('#news-slider').carousel({
+ interval: 2500,
+ pause: false
+ });
+ /* Play trigger */
+ $('#toggleCarousel1').click(function() {
+ var state = (paused) ? 'cycle' : 'pause';
+ paused = (paused) ? false : true;
+ $('#news-slider').carousel(state);
+ $(this).find('i').toggleClass('fa-play fa-pause');
+ });
+});
+ 
+ 
+(function() {
+ var Util,
+ __bind = function(fn, me){ return function(){ return fn.apply(me, arguments); }; };
+ Util = (function() {
+ function Util() {}
+ Util.prototype.extend = function(custom, defaults) {
+ var key, value;
+ for (key in custom) {
+ value = custom[key];
+ if (value != null) {
+ defaults[key] = value;
+ }
+ }
+ return defaults;
+ };
+ Util.prototype.isMobile = function(agent) {
+ return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(agent);
+ };
+ return Util;
+ })();
+ this.WOW = (function() {
+ WOW.prototype.defaults = {
+ boxClass: 'wow',
+ animateClass: 'animated',
+ offset: 0,
+ mobile: true
+ };
+ function WOW(options) {
+ if (options == null) {
+ options = {};
+ }
+ this.scrollCallback = __bind(this.scrollCallback, this);
+ this.scrollHandler = __bind(this.scrollHandler, this);
+ this.start = __bind(this.start, this);
+ this.scrolled = true;
+ this.config = this.util().extend(options, this.defaults);
+ }
+ WOW.prototype.init = function() {
+ var _ref;
+ this.element = window.document.documentElement;
+ if ((_ref = document.readyState) === "interactive" || _ref === "complete") {
+ return this.start();
+ } else {
+ return document.addEventListener('DOMContentLoaded', this.start);
+ }
+ };
+ WOW.prototype.start = function() {
+ var box, _i, _len, _ref;
+ this.boxes = this.element.getElementsByClassName(this.config.boxClass);
+ if (this.boxes.length) {
+ if (this.disabled()) {
+ return this.resetStyle();
+ } else {
+ _ref = this.boxes;
+ for (_i = 0, _len = _ref.length; _i < _len; _i++) {
+ box = _ref[_i];
+ this.applyStyle(box, true);
+ }
+ window.addEventListener('scroll', this.scrollHandler, false);
+ window.addEventListener('resize', this.scrollHandler, false);
+ return this.interval = setInterval(this.scrollCallback, 50);
+ }
+ }
+ };
+ WOW.prototype.stop = function() {
+ window.removeEventListener('scroll', this.scrollHandler, false);
+ window.removeEventListener('resize', this.scrollHandler, false);
+ if (this.interval != null) {
+ return clearInterval(this.interval);
+ }
+ };
+ WOW.prototype.show = function(box) {
+ this.applyStyle(box);
+ return box.className = "" + box.className + " " + this.config.animateClass;
+ };
+ WOW.prototype.applyStyle = function(box, hidden) {
+ var delay, duration, iteration;
+ duration = box.getAttribute('data-wow-duration');
+ delay = box.getAttribute('data-wow-delay');
+ iteration = box.getAttribute('data-wow-iteration');
+ return box.setAttribute('style', this.customStyle(hidden, duration, delay, iteration));
+ };
+ WOW.prototype.resetStyle = function() {
+ var box, _i, _len, _ref, _results;
+ _ref = this.boxes;
+ _results = [];
+ for (_i = 0, _len = _ref.length; _i < _len; _i++) {
+ box = _ref[_i];
+ _results.push(box.setAttribute('style', 'visibility: visible;'));
+ }
+ return _results;
+ };
+ WOW.prototype.customStyle = function(hidden, duration, delay, iteration) {
+ var style;
+ style = hidden ? "visibility: hidden; -webkit-animation-name: none; -moz-animation-name: none; animation-name: none;" : "visibility: visible;";
+ if (duration) {
+ style += "-webkit-animation-duration: " + duration + "; -moz-animation-duration: " + duration + "; animation-duration: " + duration + ";";
+ }
+ if (delay) {
+ style += "-webkit-animation-delay: " + delay + "; -moz-animation-delay: " + delay + "; animation-delay: " + delay + ";";
+ }
+ if (iteration) {
+ style += "-webkit-animation-iteration-count: " + iteration + "; -moz-animation-iteration-count: " + iteration + "; animation-iteration-count: " + iteration + ";";
+ }
+ return style;
+ };
+ WOW.prototype.scrollHandler = function() {
+ return this.scrolled = true;
+ };
+ WOW.prototype.scrollCallback = function() {
+ var box;
+ if (this.scrolled) {
+ this.scrolled = false;
+ this.boxes = (function() {
+ var _i, _len, _ref, _results;
+ _ref = this.boxes;
+ _results = [];
+ for (_i = 0, _len = _ref.length; _i < _len; _i++) {
+ box = _ref[_i];
+ if (!(box)) {
+ continue;
+ }
+ if (this.isVisible(box)) {
+ this.show(box);
+ continue;
+ }
+ _results.push(box);
+ }
+ return _results;
+ }).call(this);
+ if (!this.boxes.length) {
+ return this.stop();
+ }
+ }
+ };
+ WOW.prototype.offsetTop = function(element) {
+ var top;
+ top = element.offsetTop;
+ while (element = element.offsetParent) {
+ top += element.offsetTop;
+ }
+ return top;
+ };
+ WOW.prototype.isVisible = function(box) {
+ var bottom, offset, top, viewBottom, viewTop;
+ offset = box.getAttribute('data-wow-offset') || this.config.offset;
+ viewTop = window.pageYOffset;
+ viewBottom = viewTop + this.element.clientHeight - offset;
+ top = this.offsetTop(box);
+ bottom = top + box.clientHeight;
+ return top = viewTop;
+ };
+ WOW.prototype.util = function() {
+ return this._util || (this._util = new Util());
+ };
+ WOW.prototype.disabled = function() {
+ return !this.config.mobile && this.util().isMobile(navigator.userAgent);
+ };
+ return WOW;
+ })();
+}).call(this);
+wow = new WOW(
+ {
+ animateClass: 'animated',
+ offset: 100
+ }
+);
+wow.init();
+		
+ 
+ 
+ function fontNormal() {
+	jQuery('body').css('font-size', 14);
+}
+function fontDecrease() {
+	curSize = parseInt(jQuery('body').css('font-size')) - 1;	
+	if(curSize < 12) {
+	 return false;
+	 }
+	 jQuery('body').css('font-size', curSize);
+}
+function fontIncrease() {
+	curSize = parseInt(jQuery('body').css('font-size')) + 1;	
+	if(curSize > 16) {
+	 return false;
+	}
+	jQuery('body').css('font-size', curSize);
+} 	
+ 
+ 
+ jQuery(document).ready(function() {
+ var owl = jQuery('#welcome-slider');
+ owl.owlCarousel({
+ items: 2,
+ loop: true,
+ margin: 5,
+ autoplay: true,
+ autoplayTimeout: 2000, 
+ autoplayHoverPause: true,
+				 nav:true,
+				 responsive: {
+ 0: {
+ items: 1
+ },
+ 600: {
+ items: 2
+ },
+ 1199: { 
+ items: 2
+ }
+ }
+ });
+ 
+ })
+ 
+ 
+ jQuery(document).ready(function() {
+ var owl = jQuery('.success-story-slider');
+ owl.owlCarousel({
+ items: 2,
+ loop: true,
+ margin: 5,
+ autoplay: true,
+ autoplayTimeout: 2000, 
+ autoplayHoverPause: true,
+				 nav:true,
+				 responsive: {
+ 0: {
+ items: 1
+ },
+ 600: {
+ items: 1
+ },
+		 1200: { 
+ items: 2
+ }
+ }
+ });
+ 
+ })
+			
+			var baseURL = 'https://www.scsthub.in';
+			
+			
+ 
+ 
+ 
+		 
+ 
+		
+ MsgElem = document.getElementById("msg");
+ TokenElem = document.getElementById("token");
+ NotisElem = document.getElementById("notis");
+ ErrElem = document.getElementById("err");
+ // Initialize Firebase
+ // TODO: Replace with your project's customized code snippet
+ var config = {
+		
+			/* apiKey: "AIzaSyDs1I-esHc17J_rQy6qgmFpYQyLMUUx5n4",
+			authDomain: "scsthub-b644f.firebaseapp.com",
+			databaseURL: "https://scsthub-b644f.firebaseio.com",
+			projectId: "scsthub-b644f",
+			storageBucket: "scsthub-b644f.appspot.com",
+			messagingSenderId: "865853428273",
+			appId: "1:865853428273:web:34c281994457874a"	 */
+			apiKey: "AIzaSyAAsG6cDGrk_ax3vkD8WOnukHmZSAMcoRk",
+		 authDomain: "fcm-test-8cae7.firebaseapp.com",
+		 databaseURL: "https://fcm-test-8cae7.firebaseio.com",
+		 projectId: "fcm-test-8cae7",
+		 storageBucket: "fcm-test-8cae7.appspot.com",
+		 messagingSenderId: "508896189079",
+	
+ 
+ };
+		//////////////////////////
+		
+		firebase.initializeApp(config);
+//Retrieve Firebase Messaging object
+ // Retrieve Firebase Messaging object.
+ const messaging = firebase.messaging();
+ messaging.requestPermission()
+ .then(function() {
+ console.log('Notification permission granted.');
+ // TODO(developer): Retrieve an Instance ID token for use with FCM.
+ if(isTokenSentToServer()) {
+ console.log('Token already saved.');
+ } else {
+ getRegToken();
+ }
+ })
+ .catch(function(err) {
+ console.log('Unable to get permission to notify.', err);
+ });
+ function getRegToken(argument) {
+ messaging.getToken()
+ .then(function(currentToken) {
+ if (currentToken) {
+ //saveToken(currentToken);
+ var token = currentToken;
+ var device_id = '';
+ console.log(token, device_id);
+ saveToken(token, device_id);
+ } else {
+ console.log('No Instance ID token available. Request permission to generate one.');
+ //setTokenSentToServer(false);
+ }
+ })
+ .catch(function(err) {
+ console.log('An error occurred while retrieving token. ', err);
+ // setTokenSentToServer(false);
+ });
+ }
+ function setTokenSentToServer(token, device_id) {
+ window.localStorage.setItem('sentToServer', sent ? 1 : 0);
+ }
+ function isTokenSentToServer() {
+ return window.localStorage.getItem('sentToServer') == 1;
+ }
+ function saveToken(currentToken, deviceid) {
+ $.ajax({
+ //url: 'server url',
+	 url: baseURL +"/tokenInsert.php",
+ method: 'post',
+ data: {'device_id':deviceid, 'token':currentToken}
+ }).done(function(result){
+ console.log(result);
+ })
+ }
+ messaging.onMessage(function(payload) {
+ console.log("Message received. ", payload);
+ var notificationTitle = payload.data.title;
+ const notificationOptions = {
+ body: payload.data.body,
+ icon: payload.data.icon,
+ image: payload.data.image,
+ click_action: "https://www.scsthub.in/"+ payload.data.url, // To handle notification click when notification is moved to notification tray
+ data: {
+ click_action: "https://www.scsthub.in/"+ payload.data.url
+ }
+ };
+ var notification = new Notification(notificationTitle,notificationOptions);
+ });
+		//////////////////////
+		
+		
+ /* firebase.initializeApp(config);
+ const messaging = firebase.messaging();
+ messaging
+ .requestPermission()
+ .then(function () {
+ //MsgElem.innerHTML = "Notification permission granted." 
+ console.log("Notification permission granted.");
+ 
+ // get the token in the form of promise
+ return messaging.getToken()
+ })
+ .then(function(token) {
+				console.log(token);
+ //TokenElem.innerHTML = "token is : " + token
+				
+					$.ajax({
+					method: "POST",
+					url: baseURL +"/tokenInsert.php",
+					data: { token: token }
+					})
+					.done(function( msg ) {
+						console.log(msg);
+					});
+ })
+ .catch(function (err) {
+ 
+ console.log("Unable to get permission to notify.", err);
+ });
+ messaging.onMessage(function(payload) {
+ console.log("Message received. ", payload);
+ NotisElem.innerHTML = NotisElem.innerHTML + JSON.stringify(payload) 
+ });
+ */
+ 
+ 
+ 
+$('#new_sucess_story').owlCarousel({
+ loop: true,
+ margin: 30,
+ responsiveClass: true,
+ dots: false,
+ autoplay: true,
+ nav: true,
+		autoplayTimeout: 5000,
+ autoplaySpeed: 2000,
+ responsive: {
+ 0: {
+ items: 1,
+ },
+ 600: {
+ items: 2,
+ },
+ 1000: {
+ items: 3,
+ nav: true,
+ }
+ }
+ })
+ 
+	 
+	$(document).ready(function() {
+ $('#minimal-bootstrap-carousel').carousel({
+ pause: true,
+ interval: 40000,
+ });
+});
+	 
+	
+	
+	
+ 
+ 
+ 
+ 
+ // The Bhashini script builds #bhashini-translation asynchronously and
+ // appends it to . Move it into the header's language slot as
+ // soon as it appears, instead of leaving it floating on the page.
+ (function () {
+ var slot = document.getElementById('bhashini-header-slot');
+ if (!slot) {
+ return;
+ }
+ var widget = document.getElementById('bhashini-translation');
+ if (widget) {
+ slot.appendChild(widget);
+ return;
+ }
+ var observer = new MutationObserver(function () {
+ var widget = document.getElementById('bhashini-translation');
+ if (widget) {
+ slot.appendChild(widget);
+ observer.disconnect();
+ }
+ });
+ observer.observe(document.body, { childList: true });
+ })();
+(function ($) {
+ $(document).ready(function () {
+ $('.appcenter-box').css('cursor', 'pointer');
+ $('.app-box-sclcss').click(function () {
+ window.open('https://sclcss.msme.gov.in/Common/Home.aspx', '_blank');
+ });
+ $('.app-box-training').click(function () {
+ window.open('https://www.scsthub.in/training-calendar', '_blank');
+ });
+ $('.app-box-exhibition').click(function () {
+ window.open('https://exhibitions.nsicnet.in/', '_blank');
+ });
+ $('.app-box-reimbursement').click(function () {
+ window.open('https://scsthub.in/nssh-schemes/', '_blank');
+ });
+ $('.app-box-b2b').click(function () {
+ window.open('https://www.msmemart.com/membership', '_blank');
+ });
+ $('.app-box-sprs').click(function () {
+ window.open('https://www.nsicspronline.com/appAdministrator/NewUnitRegistrationIntro.aspx', '_blank');
+ });
+ });
+})(jQuery);
+ 
+ 
+ 
+ 
+ 
+ 

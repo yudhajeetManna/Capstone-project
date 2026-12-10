@@ -1,0 +1,939 @@
+SOURCE URL: https://zed.msme.gov.in/eligibility
+FETCHED: 2026-12-10 via curl -sL (browser UA), text extracted from HTML/PDF
+----------------------------------------
+
+ An Example | ZED - Zero Defect Zero Effect
+Skip to main content
+ Toggle navigation
+ Accessibility options
+ Accessibility options
+ Ctrl+F2
+ ×
+ Bigger Text
+ 100% 
+ Smaller Text
+ 100% 
+ Text Spacing
+ Line Height
+ Dyslexia Friendly
+ Reading Mask
+ Saturation
+ Normal 
+ High Contrast
+ Invert Colours
+ Highlight Links
+ Read Aloud
+ Large Cursor
+ Pause Animation
+ Hide Images
+ Preferences are saved in this browser. They do not change the site for anyone else.
+ Reset all
+About Scheme 
+ Brief History
+ Introduction
+ Objective
+ Components
+ ZED Certification Levels
+ Eligibility
+ Subsidy on Cost of Certification
+ Certification Process
+ Gap Analysis & Handholding
+ Surveillance
+ Renewal after expiry of ZED Certificate
+ZED Standard 
+ Certification Requirements
+ Assessment Framework
+ Guidance Document
+Benefits/Incentives
+ZED Certified Companies 
+ ZED Certified MSMEs
+ Verify ZED Certificate
+Documents
+Eligibility
+Home
+About Scheme
+Eligibility
+ About SchemeEligibility
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+About Scheme
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+All MSMEs registered with the UDYAM registration portal (of the MoMSME) will be eligible to participate in MSME Sustainable (ZED) Certification and avail related benefits/incentives.
+ Last updated on 27 Apr 2022
+Contact Us
+Ministry of MSME
+Ministry of MSME , Kartavya Bhawan 3, Kartavya Path, New Delhi – 110001, India 
+zed[dot]support[at]qcin[dot]org 
+Important Links
+ Copyright Policy
+ Hyperlinking Policy
+ Privacy Policy
+ Terms and Conditions
+ FAQs
+Visitor count
+ 127843 
+ZED © 2022 All Rights Reserved
+ Website content owned and managed by the Ministry of Micro, Small and Medium Enterprises, Government of India. Last updated: 05 Nov 2026 National Portal of India 
+Contact Us
+HTTP_STATUS:200
+
+
+SOURCE URL: https://zed.msme.gov.in/subsidy-on-cost-of-certification
+FETCHED: 2026-12-10 via curl -sL (browser UA), text extracted from HTML/PDF
+----------------------------------------
+
+ Subsidy on Cost of Certification | ZED - Zero Defect Zero Effect
+Skip to main content
+ Toggle navigation
+ Accessibility options
+ Accessibility options
+ Ctrl+F2
+ ×
+ Bigger Text
+ 100% 
+ Smaller Text
+ 100% 
+ Text Spacing
+ Line Height
+ Dyslexia Friendly
+ Reading Mask
+ Saturation
+ Normal 
+ High Contrast
+ Invert Colours
+ Highlight Links
+ Read Aloud
+ Large Cursor
+ Pause Animation
+ Hide Images
+ Preferences are saved in this browser. They do not change the site for anyone else.
+ Reset all
+About Scheme 
+ Brief History
+ Introduction
+ Objective
+ Components
+ ZED Certification Levels
+ Eligibility
+ Subsidy on Cost of Certification
+ Certification Process
+ Gap Analysis & Handholding
+ Surveillance
+ Renewal after expiry of ZED Certificate
+ZED Standard 
+ Certification Requirements
+ Assessment Framework
+ Guidance Document
+Benefits/Incentives
+ZED Certified Companies 
+ ZED Certified MSMEs
+ Verify ZED Certificate
+Documents
+Subsidy on Cost of Certification
+Home
+About Scheme
+Subsidy on Cost of Certification
+ About SchemeSubsidy on Cost of Certification
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+About Scheme
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+Any number of Units registered under one Udyam Registration can apply for subsidy under this Scheme. Each Unit (under one Udyam Registration) will need to apply for Certification separately to avail subsidy/benefits/incentives.
+a) MSMEs will be given financial assistance/subsidy for obtaining for a ZED Certification Level.
+b) An MSME unit will get subsidy as per the following structure, on the cost of certification:
+              i. Micro Enterprises: 80%
+              ii. Small Enterprises: 60%
+              iii. Medium Enterprises: 50%
+Additional Subsidy:
+There will be 100% subsidy to the MSMEs
+owned by Women Entrepreneurs for all the certification levels
+There will be an additional subsidy of 10% for the MSMEs owned by SC/ST Entrepreneurs OR MSMEs in NER/Himalayan/LWE/Island territories/aspirational districts. 
+In addition to above, there will be an additional subsidy of 5% for MSMEs which are also a part of the SFURTI OR Micro & Small Enterprises - Cluster Development Programme (MSE-CDP) of the Ministry.
+MSMEs may opt for upgrading their Certification Level at any point of time before the expiry of validity of their existing ZED Certification. Cost and subsidy will remain the same for the applied Level. 
+c) A limited-purpose joining reward of Rs. 10,000/- will be offered to each MSME once they take the ZED Pledge which needs to be utilized within a defined time period for the purpose defined as per the following modalities:
+This joining reward may be used by an applicant MSME only once while applying for a ZED Certification (Bronze, Silver, Gold). 
+If the joining reward is used for any Certification, then the cost of the reward will be first deducted from the cost of Certification and then the Subsidy may apply if applicable. For example, if an MSME uses the reward for applying for Bronze Certification, the effective cost to MSME becomes zero, while in case an MSME applies for the Silver or Gold Certification, the reward amount will be adjusted in the Certification Cost and the subsidy will apply on the balance amount as per the type of the MSME (Micro, Small or Medium). 
+This joining reward will be valid only for 1 year after taking the ZED Pledge.
+ Last updated on 05 Nov 2026
+Contact Us
+Ministry of MSME
+Ministry of MSME , Kartavya Bhawan 3, Kartavya Path, New Delhi – 110001, India 
+zed[dot]support[at]qcin[dot]org 
+Important Links
+ Copyright Policy
+ Hyperlinking Policy
+ Privacy Policy
+ Terms and Conditions
+ FAQs
+Visitor count
+ 127844 
+ZED © 2022 All Rights Reserved
+ Website content owned and managed by the Ministry of Micro, Small and Medium Enterprises, Government of India. Last updated: 05 Nov 2026 National Portal of India 
+Contact Us
+HTTP_STATUS:200
+
+
+SOURCE URL: https://zed.msme.gov.in/introduction
+FETCHED: 2026-12-10 via curl -sL (browser UA), text extracted from HTML/PDF
+----------------------------------------
+
+ ZED PARAMETERS | ZED - Zero Defect Zero Effect
+Skip to main content
+ Toggle navigation
+ Accessibility options
+ Accessibility options
+ Ctrl+F2
+ ×
+ Bigger Text
+ 100% 
+ Smaller Text
+ 100% 
+ Text Spacing
+ Line Height
+ Dyslexia Friendly
+ Reading Mask
+ Saturation
+ Normal 
+ High Contrast
+ Invert Colours
+ Highlight Links
+ Read Aloud
+ Large Cursor
+ Pause Animation
+ Hide Images
+ Preferences are saved in this browser. They do not change the site for anyone else.
+ Reset all
+About Scheme 
+ Brief History
+ Introduction
+ Objective
+ Components
+ ZED Certification Levels
+ Eligibility
+ Subsidy on Cost of Certification
+ Certification Process
+ Gap Analysis & Handholding
+ Surveillance
+ Renewal after expiry of ZED Certificate
+ZED Standard 
+ Certification Requirements
+ Assessment Framework
+ Guidance Document
+Benefits/Incentives
+ZED Certified Companies 
+ ZED Certified MSMEs
+ Verify ZED Certificate
+Documents
+Introduction
+Home
+About Scheme
+Introduction
+ About SchemeIntroduction
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+About Scheme
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+As the MSMEs are amongst the strongest drivers of economic development, innovation and employment, it becomes imperative to strengthen their ecosystem. The Government of India envisioned the Zero Defect Zero Effect (ZED) initiative to enhance MSME competitiveness, make them sustainable and transform them as National and International Champions. 
+MSME Sustainable (ZED) Certification is an extensive drive to create awareness amongst MSMEs about Zero Defect Zero Effect (ZED) practices and motivate & incentivise them for ZED Certification while also encouraging them to become MSME Champions. Through the journey of ZED Certification, MSMEs can reduce wastage substantially, increase productivity, enhance environmental consciousness, save energy, optimally use natural resources, expand their markets, etc. MSMEs will also be motivated to adopt best practices in work culture, standardisation of products, processes, systems etc. in order to enhance their global competitiveness and sustainability. The ZED Certification aims at enhancing the competitiveness of an MSME through assessment, handholding, managerial and technological intervention etc., hence it is not just a Certification. 
+This Scheme is proposed to be implemented in 2 Phases: 
+Phase 1: For Manufacturing MSMEs with UDYAM Registration. This phase will focus largely on maximizing inclusion of manufacturing MSMEs and taking them through the journey of ZED. 
+Phase 2: Inclusion of Service Sector MSMEs. This phase will also strive to integrate those MSMEs (manufacturing and Service Sectors) who are registered under a State Government protocol/system but not on UDYAM. From this phase onwards, additional information regarding MSME operations/performance may be collected so as to create a National MSME Competitiveness Index. 
+In phase 2, it is also envisaged to provide funding to the ZED Certified MSMEs to obtain international certifications, as necessary for international market and further, making provisions to align ZED Certification with the international certifications for its global acceptance.
+ Last updated on 27 Apr 2022
+Contact Us
+Ministry of MSME
+Ministry of MSME , Kartavya Bhawan 3, Kartavya Path, New Delhi – 110001, India 
+zed[dot]support[at]qcin[dot]org 
+Important Links
+ Copyright Policy
+ Hyperlinking Policy
+ Privacy Policy
+ Terms and Conditions
+ FAQs
+Visitor count
+ 127845 
+ZED © 2022 All Rights Reserved
+ Website content owned and managed by the Ministry of Micro, Small and Medium Enterprises, Government of India. Last updated: 05 Nov 2026 National Portal of India 
+Contact Us
+HTTP_STATUS:200
+
+
+SOURCE URL: https://zed.msme.gov.in/objective
+FETCHED: 2026-12-10 via curl -sL (browser UA), text extracted from HTML/PDF
+----------------------------------------
+
+ ZED MATURITY ASSESSMENT MODEL | ZED - Zero Defect Zero Effect
+Skip to main content
+ Toggle navigation
+ Accessibility options
+ Accessibility options
+ Ctrl+F2
+ ×
+ Bigger Text
+ 100% 
+ Smaller Text
+ 100% 
+ Text Spacing
+ Line Height
+ Dyslexia Friendly
+ Reading Mask
+ Saturation
+ Normal 
+ High Contrast
+ Invert Colours
+ Highlight Links
+ Read Aloud
+ Large Cursor
+ Pause Animation
+ Hide Images
+ Preferences are saved in this browser. They do not change the site for anyone else.
+ Reset all
+About Scheme 
+ Brief History
+ Introduction
+ Objective
+ Components
+ ZED Certification Levels
+ Eligibility
+ Subsidy on Cost of Certification
+ Certification Process
+ Gap Analysis & Handholding
+ Surveillance
+ Renewal after expiry of ZED Certificate
+ZED Standard 
+ Certification Requirements
+ Assessment Framework
+ Guidance Document
+Benefits/Incentives
+ZED Certified Companies 
+ ZED Certified MSMEs
+ Verify ZED Certificate
+Documents
+Objective
+Home
+About Scheme
+Objective
+ About SchemeObjective
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+About Scheme
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+The ZED Certification envisages promotion of Zero Defect Zero Effect (ZED) practices amongst MSMEs so as to: 
+Encourage and enable MSMEs for manufacturing of quality products using latest technology, tools & to constantly upgrade their processes for achievement of high quality and high productivity with the least effect on the environment 
+Develop an Ecosystem for ZED Manufacturing in MSMEs, for enhancing competitiveness and enabling exports 
+Promote adoption of ZED practices and recognising the efforts of successful MSMEs 
+Encourage MSMEs to achieve higher ZED Certification levels through graded incentives 
+Increase public awareness on demanding Zero Defect and Zero Effect products through the MSME Sustainable (ZED) Certification 
+Identify areas to improve upon, thereby assisting the Government in policy decisions and investment prioritization
+ Last updated on 27 Apr 2022
+Contact Us
+Ministry of MSME
+Ministry of MSME , Kartavya Bhawan 3, Kartavya Path, New Delhi – 110001, India 
+zed[dot]support[at]qcin[dot]org 
+Important Links
+ Copyright Policy
+ Hyperlinking Policy
+ Privacy Policy
+ Terms and Conditions
+ FAQs
+Visitor count
+ 127846 
+ZED © 2022 All Rights Reserved
+ Website content owned and managed by the Ministry of Micro, Small and Medium Enterprises, Government of India. Last updated: 05 Nov 2026 National Portal of India 
+Contact Us
+HTTP_STATUS:200
+
+
+SOURCE URL: https://zed.msme.gov.in/zed-certification-levels
+FETCHED: 2026-12-10 via curl -sL (browser UA), text extracted from HTML/PDF
+----------------------------------------
+
+ ZED Rating | ZED - Zero Defect Zero Effect
+Skip to main content
+ Toggle navigation
+ Accessibility options
+ Accessibility options
+ Ctrl+F2
+ ×
+ Bigger Text
+ 100% 
+ Smaller Text
+ 100% 
+ Text Spacing
+ Line Height
+ Dyslexia Friendly
+ Reading Mask
+ Saturation
+ Normal 
+ High Contrast
+ Invert Colours
+ Highlight Links
+ Read Aloud
+ Large Cursor
+ Pause Animation
+ Hide Images
+ Preferences are saved in this browser. They do not change the site for anyone else.
+ Reset all
+About Scheme 
+ Brief History
+ Introduction
+ Objective
+ Components
+ ZED Certification Levels
+ Eligibility
+ Subsidy on Cost of Certification
+ Certification Process
+ Gap Analysis & Handholding
+ Surveillance
+ Renewal after expiry of ZED Certificate
+ZED Standard 
+ Certification Requirements
+ Assessment Framework
+ Guidance Document
+Benefits/Incentives
+ZED Certified Companies 
+ ZED Certified MSMEs
+ Verify ZED Certificate
+Documents
+ZED Certification Levels
+Home
+About Scheme
+ZED Certification Levels
+ About SchemeZED Certification Levels
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+About Scheme
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+MSME Sustainable (ZED) Certification can
+be attained in THREE Levels after registering and taking the ZED Pledge: 
+ZED Pledge
+Certification Level 1: BRONZE
+Certification Level 2: SILVER
+Certification Level 3: GOLD
+Every MSME that embarks on the journey of ZED will
+have to take a “ZED Pledge” before applying for a ZED Certification Level (Bronze,
+Silver, Gold).
+After taking the ZED Pledge, the MSME can apply for any Certification Level if it feels that it can fulfil the requirements mentioned in each level. The intent of taking a ZED Pledge is to take a “pre-commitment” or a solemn promise by MSMEs to uphold the values of Zero Defect Zero Effect in their practices and to urge them to move ahead on the journey of ZED.
+ Last updated on 05 Nov 2026
+Contact Us
+Ministry of MSME
+Ministry of MSME , Kartavya Bhawan 3, Kartavya Path, New Delhi – 110001, India 
+zed[dot]support[at]qcin[dot]org 
+Important Links
+ Copyright Policy
+ Hyperlinking Policy
+ Privacy Policy
+ Terms and Conditions
+ FAQs
+Visitor count
+ 127847 
+ZED © 2022 All Rights Reserved
+ Website content owned and managed by the Ministry of Micro, Small and Medium Enterprises, Government of India. Last updated: 05 Nov 2026 National Portal of India 
+Contact Us
+HTTP_STATUS:200
+
+
+SOURCE URL: https://zed.msme.gov.in/certification-process
+FETCHED: 2026-12-10 via curl -sL (browser UA), text extracted from HTML/PDF
+----------------------------------------
+
+ ZED Certification Process | ZED - Zero Defect Zero Effect
+Skip to main content
+ Toggle navigation
+ Accessibility options
+ Accessibility options
+ Ctrl+F2
+ ×
+ Bigger Text
+ 100% 
+ Smaller Text
+ 100% 
+ Text Spacing
+ Line Height
+ Dyslexia Friendly
+ Reading Mask
+ Saturation
+ Normal 
+ High Contrast
+ Invert Colours
+ Highlight Links
+ Read Aloud
+ Large Cursor
+ Pause Animation
+ Hide Images
+ Preferences are saved in this browser. They do not change the site for anyone else.
+ Reset all
+About Scheme 
+ Brief History
+ Introduction
+ Objective
+ Components
+ ZED Certification Levels
+ Eligibility
+ Subsidy on Cost of Certification
+ Certification Process
+ Gap Analysis & Handholding
+ Surveillance
+ Renewal after expiry of ZED Certificate
+ZED Standard 
+ Certification Requirements
+ Assessment Framework
+ Guidance Document
+Benefits/Incentives
+ZED Certified Companies 
+ ZED Certified MSMEs
+ Verify ZED Certificate
+Documents
+Certification Process
+Home
+About Scheme
+Certification Process
+ About SchemeCertification Process
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+About Scheme
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+ZED Certification can be attained on 3 levels after taking the ZED Pledge:
+           ZED Pledge
+Certification Level 1: BRONZE 
+Certification Level 2: SILVER 
+Certification Level 3: GOLD 
+a) After taking the ZED Pledge, an MSME can apply online for any Certification Level (Bronze, Silver, Gold) and would need to conform to all the requirements of the level applied for, in order to obtain the Certification. 
+b) Every MSME embarking on the journey of ZED must submit an Undertaking. 
+c) In case of a non-conformity, the applicant MSME would be given an opportunity to close the non-conformity(ies), in a defined time period, in order to be eligible for the desired level/Certification. 
+d) The Final ZED Certificate will be issued based upon the findings and recommendation of the Accredited Assessment Agencies. 
+Ministry of MSME reserves the right to visit & inspect any MSME after Certification, which has availed any subsidy, benefit or incentives under this Scheme. 
+The process flow and requirement for each level is highlighted in subsequent pages. 
+ Last updated on 27 Apr 2022
+Contact Us
+Ministry of MSME
+Ministry of MSME , Kartavya Bhawan 3, Kartavya Path, New Delhi – 110001, India 
+zed[dot]support[at]qcin[dot]org 
+Important Links
+ Copyright Policy
+ Hyperlinking Policy
+ Privacy Policy
+ Terms and Conditions
+ FAQs
+Visitor count
+ 127848 
+ZED © 2022 All Rights Reserved
+ Website content owned and managed by the Ministry of Micro, Small and Medium Enterprises, Government of India. Last updated: 05 Nov 2026 National Portal of India 
+Contact Us
+HTTP_STATUS:200
+
+
+SOURCE URL: https://zed.msme.gov.in/components
+FETCHED: 2026-12-10 via curl -sL (browser UA), text extracted from HTML/PDF
+----------------------------------------
+
+ How It Works | ZED - Zero Defect Zero Effect
+Skip to main content
+ Toggle navigation
+ Accessibility options
+ Accessibility options
+ Ctrl+F2
+ ×
+ Bigger Text
+ 100% 
+ Smaller Text
+ 100% 
+ Text Spacing
+ Line Height
+ Dyslexia Friendly
+ Reading Mask
+ Saturation
+ Normal 
+ High Contrast
+ Invert Colours
+ Highlight Links
+ Read Aloud
+ Large Cursor
+ Pause Animation
+ Hide Images
+ Preferences are saved in this browser. They do not change the site for anyone else.
+ Reset all
+About Scheme 
+ Brief History
+ Introduction
+ Objective
+ Components
+ ZED Certification Levels
+ Eligibility
+ Subsidy on Cost of Certification
+ Certification Process
+ Gap Analysis & Handholding
+ Surveillance
+ Renewal after expiry of ZED Certificate
+ZED Standard 
+ Certification Requirements
+ Assessment Framework
+ Guidance Document
+Benefits/Incentives
+ZED Certified Companies 
+ ZED Certified MSMEs
+ Verify ZED Certificate
+Documents
+Components
+Home
+About Scheme
+Components
+ About SchemeComponents
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+About Scheme
+Brief History
+Introduction
+Objective
+Components
+ZED Certification Levels
+Eligibility
+Subsidy on Cost of Certification
+Certification Process
+Gap Analysis & Handholding
+Surveillance
+Renewal after expiry of ZED Certificate
+Industry Awareness Programmes/Workshop: MSMEs will be made aware of the MSME Sustainable (ZED) Certification through nation-wide awareness programmes (online and/or face-to-face, as appropriate) with the assistance of stakeholders like Industry Associations, Implementing Agencies, MSME-DIs, District Industries Centres (DICs), Large Enterprises/OEMs, BEE.
+Training Programmes: Stakeholders like the MSME Officers, Assessors and Consultants will be trained on the MSME Sustainable (ZED) Certification to enable an effective implementation by partners like QCI, BIS, NPC.
+Assessment & Certification: MSMEs will be assessed (desktop verification, remote assessment, onsite assessment; as applicable) and awarded relevant Certification Level for which they have applied for after fulfilling the requirements of that Level. 
+Handholding: MSMEs will be provided handholding to help them achieve higher ZED Certification levels and also towards technology upgradation for moving towards zero effect solutions/pollution control measures/cleaner technology.
+Benefits/Incentives: Graded incentives will be announced by the Ministry of MSME for MSMEs so as to motivate them to achieve higher ZED Certification levels. These incentives will also include assistance to MSMEs in their preparedness & response to COVID-19 pandemic, called MSME KAWACH (Knowledge Acquisition through WASH for an Accelerated COVID-19 Handling)which is based on the WASH (Workplace Assessment for Safety & Hygiene) Standard.
+PR campaign, Advertising & Brand Promotion: For popularizing the MSME Sustainable (ZED) Certification and brand promotion of ZED, a nation-wide publicity will be done.
+Digital Platform: MSME Sustainable (ZED) Certification process will be e-enabled through a single window digital platform and minimum use of paper.
+ Last updated on 05 Nov 2026
+Contact Us
+Ministry of MSME
+Ministry of MSME , Kartavya Bhawan 3, Kartavya Path, New Delhi – 110001, India 
+zed[dot]support[at]qcin[dot]org 
+Important Links
+ Copyright Policy
+ Hyperlinking Policy
+ Privacy Policy
+ Terms and Conditions
+ FAQs
+Visitor count
+ 127849 
+ZED © 2022 All Rights Reserved
+ Website content owned and managed by the Ministry of Micro, Small and Medium Enterprises, Government of India. Last updated: 05 Nov 2026 National Portal of India 
+Contact Us
+HTTP_STATUS:200
+
+
+SOURCE URL: https://zed.msme.gov.in/
+FETCHED: 2026-12-10 via curl -sL (browser UA), text extracted from HTML/PDF
+----------------------------------------
+
+ ZED | Zero Defect Zero Effect
+Skip to main content
+ Toggle navigation
+ Accessibility options
+ Accessibility options
+ Ctrl+F2
+ ×
+ Bigger Text
+ 100% 
+ Smaller Text
+ 100% 
+ Text Spacing
+ Line Height
+ Dyslexia Friendly
+ Reading Mask
+ Saturation
+ Normal 
+ High Contrast
+ Invert Colours
+ Highlight Links
+ Read Aloud
+ Large Cursor
+ Pause Animation
+ Hide Images
+ Preferences are saved in this browser. They do not change the site for anyone else.
+ Reset all
+About Scheme 
+ Brief History
+ Introduction
+ Objective
+ Components
+ ZED Certification Levels
+ Eligibility
+ Subsidy on Cost of Certification
+ Certification Process
+ Gap Analysis & Handholding
+ Surveillance
+ Renewal after expiry of ZED Certificate
+ZED Standard 
+ Certification Requirements
+ Assessment Framework
+ Guidance Document
+Benefits/Incentives
+ZED Certified Companies 
+ ZED Certified MSMEs
+ Verify ZED Certificate
+Documents
+MSME Sustainable (ZED) Certification 
+MSME Sustainable (ZED) Certification is an extensive drive to create awareness amongst MSMEs about Zero Defect Zero Effect (ZED) practices and motivate and incentivise them for ZED Certification while also encouraging them to become MSME Champions. 
+ START WITH ZED READ MORE 
+IMPORTANT ANNOUNCEMENT
+ Beware of Fake Sites and unauthorized agencies or individuals. ZED Registration is Free of Cost and paperless. 
+ No online or offline agency, institution, assessor, or consultant is authorised to charge any fee or money for registration. 
+ The Fee for Certification or Handholding (Consultancy) is prescribed in the scheme guidelines.
+ Payment if any, shall be made only through online mode as defined in the user manuals. 
+ For any complaints, please write us at zed[dot]support[at]qcin[dot]org
+ Free ZED Certification For Women Owned MSMEs
+ Training on Basic Information and Document Upload for Bronze Level under ZED Certification Scheme
+ ZED Registration User Manual
+ MSME Sustainable (ZED) Scheme Guidelines
+Our Initiatives 
+ZED Certification
+ (For MSMEs)
+ register now 
+Awareness Programmes
+ (For MSMEs)
+ Register Now 
+Handholding/ Consultancy 
+ (For MSMEs)
+ Register Now 
+Training Programmes
+ (For Professionals)
+ Register Now 
+Benefits/Incentives 
+Ministry of MSME
+ (Incentives by MoMSME through its schemes) 
+ View 
+States/UTs
+ (Incentives by States/UTs ) 
+ View 
+Financial Institutions
+ (Incentives by Banks) 
+ View 
+Other Incentives
+ (Incentives by Central Ministries/Other Organizations) 
+ View 
+About ZED
+Addressing the nation on India's 68th Independence Day, Hon'ble Prime Minister Shri Narendra Modi urged the industry, especially the Micro, Small and Medium Enterprises (MSMEs) of India, to manufacture goods in the country with "zero defects" and to ensure that the goods have "zero effect" on the environment.
+"We should manufacture goods in such a way that they carry zero defect and that our exported goods are never returned to us. We should manufacture goods with zero effect that they should not have a negative impact on the environment".
+ Read More 
+Steps to Avail ZED Incentives 
+ 1
+ or
+Step 1: Free online registration & pledge
+Quick and simple process to get your ZED ID & Pledge Certificate. 
+ 2
+Step 2: Basic Information & Document Upload
+Provide Systems & Processes information. 
+ 3
+ or
+Step 3: Desktop/ Onsite Assessment
+Third-party assessment based on Documents uploaded / Information provided. 
+ 4
+Step 4: Get Certified!
+You can download your Certificate online or from this mobile app. 
+ 5
+Step 5: Avail Incentives
+Check under “My Incentives”. 
+Dashboard 
+ 11,21,199
+MSME Registered
+ 11,21,199
+Pledge
+ ₹1,145.38 Cr 
+Financial Support
+ 7,96,753
+Bronze Certified
+ 12,177
+Silver Certified
+ 6,714
+Gold Certified
+Testimonials
+“We have tried to inculcate concept of quality vs cost of doing business and that is perhaps one of the most important point of this upscale zed scheme.”
+ Dr. Ravi P. Singh 
+Former Secretary General 
+QCI, New Delhi
+“The adoption of ZED principles will bring in credibility & recognition, sustainability & competitiveness in the MSME fibre. It will lead to superior quality & reduced rejections and most importantly increase in social benefits.”
+ Shri Ateesh Singh 
+Joint Secretary (AFI) 
+Ministry of MSME, New Delhi
+“The ZED Scheme has been divided in 2 phases; first phase is for manufacturing MSMEs and the second phase will include MSMEs from service sector also.”
+ Shri Vinamra Mishra 
+Director 
+Ministry of MSME, New Delhi
+“I am happy to see that lot of changes have been done in the upscaled ZED Scheme, and this will help improve our suppliers’ capability”
+ Shri K. P. Sharma 
+VP (Quality) 
+Schneider Electric, New Delhi
+“I am pleased to see that the ZED scheme has captured all the good points of best practices like lean manufacturing, waste reduction, 5-S, Swachh Bharat, social responsibilities etc.”
+ Shri Sanjiv Singh 
+Managing Director 
+Gilard Electronics Pvt. Ltd, Punjab
+"As part of implementation of ZED, we carried out Kaizen on our ETP plant and saved - 1.39 Lakhs worth of electricity, annually. Also, ZED enhanced our productivity and efficiency multi-fold. I am extremely thankful to the ZED system."
+ Mr. Shivang Pandya 
+Century Pharmaceuticals Ltd. 
+Vadodara, Gujarat
+आत्म निर्भर भारत की एक और नयी उड़ान, "ZED" - भारतीय मानक अब बना हमारी पहचान, विश्व स्तरीय उत्पादन करने को हम तैयार, ‘"फ़ैक्टरी of world" - अब हैं हिंदुस्तान
+ Shri Sanjeev Sehgal 
+Managing Director 
+Samriddhi automations Pvt. Ltd., Haridwar, Uttarakhand
+"ZED certificate has various different certificates combined together in one place which otherwise we have to get from different agencies and different certificates. If we take ZED certificate then we won't need to go for various multiple certificates and there are many processes which are not available in other certificates but are available in ZED."
+ Mr. Satyavir Singh 
+The Vending Company 
+Rudrapur, Uttarakhand
+"Awareness is the highlight of this program. There were a lot of techniques that we didn't know existed and if implemented correctly, these will give you huge profits. We got to know this because of ZED. I highly recommend ZED certification to all MSMEs."
+ Mr. Naveen Gupta 
+Star Safety Hub 
+Faridabad, Haryana
+Gallery
+Training on Basic Information and Document Upload for Bronze Level under ZED Certification Scheme (HINDI)
+Training on Basic Information and Document Upload for Bronze Level under ZED Certification Scheme 
+Training on Basic Information and Document Upload for Bronze Level under ZED Certification Scheme (ENGLISH)
+Training on Basic Information and Document Upload for Bronze Level under ZED Certification Scheme 
+Process for availing incentives offered by Jharkhand Government for ZED Certified MSMEs
+Process for availing incentives offered by Jharkhand Government for ZED Certified MSMEs 
+Process for availing incentives offered by Tamil Nadu Government for ZED Certified MSMEs
+Process for availing incentives offered by Tamil Nadu Government for ZED Certified MSMEs 
+Process for availing incentives offered by Punjab Government for ZED Certified MSMEs
+Process for availing incentives offered by Punjab Government for ZED Certified MSMEs 
+Launch of MSME Sustainable (ZED) Certification Scheme
+Union Minister for Micro, Small and Medium Enterprises Shri Narayan Rane launched the MSME Sustainable (ZED) Certification Scheme on April 28, 2022, 11:00 AM. 
+ZED Anthem
+ZED Scheme Video (Full Video) | Ministry of MSME | MSME Sustainable (ZED) Certification Scheme 
+Contact Us
+Ministry of MSME
+Ministry of MSME , Kartavya Bhawan 3, Kartavya Path, New Delhi – 110001, India 
+zed[dot]support[at]qcin[dot]org 
+Important Links
+ Copyright Policy
+ Hyperlinking Policy
+ Privacy Policy
+ Terms and Conditions
+ FAQs
+Visitor count
+ 127834 
+ZED © 2022 All Rights Reserved
+ Website content owned and managed by the Ministry of Micro, Small and Medium Enterprises, Government of India. Last updated: 05 Nov 2026 National Portal of India 
+Contact Us
+HTTP_STATUS:200
+
+

@@ -1,0 +1,138 @@
+S. No. NIC Code & Description of activities/machinery/equipment*
+     1 01462-Production of eggs
+     2 01612-Operation of agricultural irrigation equipment
+     3 01639-Other post-harvest crop activities, n.e.c.
+       10104-Poultry and other slaughtering, preparation, 10109-Production, processing and
+     4
+       preserving of other meat and meat products n.e.c.
+     5 10612-Rice milling
+       10719-Manufacture of other bakery products n.e.c., 10796-Manufacture of papads, appalam
+     6
+       and similar food products
+       10719-Manufacture of other bakery products n.e.c., 10799-Other semi-processed, processed
+       or instant foods n.e.c. except farinaceous products and malted foods and manufacturing
+     7
+       activities like manufacture of egg powder, sambar powder etc. (this excludes the activities
+       covered under 10619)
+       10791-Processing and blending of tea including manufacture of instant tea, 32909-
+     8
+       Manufacture of other articles n.e.c.
+     9 10795-Grinding and processing of spices
+       10799-Other semi-processed, processed or instant foods n.e.c. except farinaceous products
+    10 and malted foods and manufacturing activities like manufacture of egg powder, sambar
+       powder etc. (this excludes the activities covered under 10619)
+    11 11049-Manufacture of other non-alcoholic beverages n.e.c.
+       13113-Preparation and spinning of wool, including other animal hair and blended* wool
+    12
+       including other animal hair
+    13 13121-Weaving, manufacture of cotton and cotton mixture fabrics.
+       13121-Weaving, manufacture of cotton and cotton mixture fabrics., 13122-Weaving,
+    14
+       manufacture of silk and silk mixture fabrics.
+       13121-Weaving, manufacture of cotton and cotton mixture fabrics., 13999-Manufacture of
+    15
+       other textiles/textile products n.e.c.
+    16 13122-Weaving, manufacture of silk and silk mixture fabrics.
+       13123-Weaving, manufacture of wool and wool mixture fabrics., 13991-Embroidery work and
+    17
+       making of laces and fringes
+    18 13124-Weaving, manufacturing of man-made fiber and man-made mixture fabrics.
+       13124-Weaving, manufacturing of man-made fiber and man-made mixture fabrics., 13991-
+    19
+       Embroidery work and making of laces and fringes
+       13124-Weaving, manufacturing of man-made fiber and man-made mixture fabrics., 13999-
+    20
+       Manufacture of other textiles/textile products n.e.c.
+    21 13131-Finishing of cotton and blended cotton textiles.
+    22 13132-Finishing of silk and blended silk textiles.
+    23 13139-Other activities relating to finishing of textile n.e.c.
+    24 13911-Manufacture of knitted and crocheted cotton fabrics
+    25 13941-Manufacture of thread, including thread ball making
+    26 13991-Embroidery work and making of laces and fringes
+       13991-Embroidery work and making of laces and fringes, 13992-Zari work and other
+    27
+       ornamental trimmings, 13999-Manufacture of other textiles/textile products n.e.c.
+   13991-Embroidery work and making of laces and fringes, 13999-Manufacture of other
+28
+   textiles/textile products n.e.c.
+   13991-Embroidery work and making of laces and fringes, 14101-Manufacture of all types of
+29
+   textile garments and clothing accessories
+30 13999-Manufacture of other textiles/textile products n.e.c.
+   13999-Manufacture of other textiles/textile products n.e.c., 32909-Manufacture of other
+31
+   articles n.e.c.
+32 14101-Manufacture of all types of textile garments and clothing accessories
+   22202-Manufacture of tableware,kitchenware and other houshold articles and toilet articles
+33
+   of plastic, including manufacture of vacuum flasks and other vacuum vessels
+   22205-Manufacture of travel goods of plasitcs (suitcase, vanity bags, hoddalls and similar
+34
+   articles)
+35 23921-Manufacture of bricks
+36 28211-Manufacture of tractors used in agriculture and forestry
+   30115-Construction of floating structures ( floating docks, pontoons, coffer-dams, floating
+37 landing stages, buoys, floating tanks, barges, lighters, floating cranes, non-recreational
+   inflatable rafts etc.)
+   32112-Working of diamonds and other precious and semi-precious stones including the
+38 working of industrial quality stones and synthetic or reconstructed precious or semi-precious
+   stones
+   32501-Manufacture of dental fillings and cements (except denture adhesive or cement),
+39 dental wax and other dental plaster preparations; manufacture of dental laboratory furnaces,
+   dental instruments, artificial teeth, bridges, etc., made in dental labs
+   32909-Manufacture of other articles n.e.c., 74101-Fashion design related to textiles, wearing
+40 apparel, shoes, jewelry, furniture and other fashion goods as well as other personal or
+   household goods
+   41001-Construction of buildings carried out on own-account basis or on a fee or contract
+41
+   basis
+   42101-Construction and maintenance of motorways, streets, roads, other vehicular and
+42
+   pedestrian ways, highways, bridges, tunnels and subways
+   42101-Construction and maintenance of motorways, streets, roads, other vehicular and
+43 pedestrian ways, highways, bridges, tunnels and subways, 42203-Construction of long
+   distance pipelines or urban pipelines
+   42101-Construction and maintenance of motorways, streets, roads, other vehicular and
+44 pedestrian ways, highways, bridges, tunnels and subways, 42909-Other civil engineering
+   projects n.e.c.
+45 42102-Construction and maintenance of railways and rail-bridges
+   42204-Construction and maintenance of water main and line connection, water reservoirs
+46
+   including irrigation system (canal)
+47 42209-Construction of utility projects n.e.c.
+48 42903-Construction of dams etc.
+49 42904-Construction of outdoor sports facilities
+50 42909-Other civil engineering projects n.e.c.
+51 42909-Other civil engineering projects n.e.c., 61900-Other telecommunications activities
+    52 43129-Other site preparation activities n.e.c.
+    53 43299-Other construction projects n.e.c.
+    54 43900-Other specialized construction activities
+    55 49223-Rental of private cars with driver
+    56 49300-Transport via pipeline
+    57 52292-Activities of shipping cargo agents
+    58 52294-Weighing of goods
+    59 68100-Real estate activities with own or leased property
+    60 68200-Real estate activities on a fee or contract basis
+       77302-Renting and operational leasing of agricultural and forestry machinery and equipment
+    61
+       without operator
+
+    62 77304-Renting and operational leasing of office machinery and equipment without operator
+
+    63 79110-Travel agency activities
+    64 79120-Tour operator activities
+    65 82990-Other business support service activities n.e.c.
+    66 86100-Hospital activities
+    67 86909-Other human health activities n.e.c. (including independent ambulance activities)
+    68 96092-Pet care services such as boarding, grooming and training pets etc.
+    69 96096-Astrological and spiritualists' activities
+       96098-General household maintenance activities like grooming of the floor, dusting, cleaning
+    70
+       of utensils etc.
+    71 Concrete Mixer
+    72 Embroidery Machine
+    73 Hydrostatic Paver & Finisher
+    74 Soil Compactor
+Note: The list will be reviewed and modified from time to time based on the recommendation of
+the Technical Evaluation Committee
+

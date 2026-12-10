@@ -1,0 +1,44 @@
+{
+  "title": "State-Wise Total MSME Functioning and closed under Udyam Registration since inception till 03.08.2022",
+  "resource_url": "https://www.data.gov.in/resource/state-wise-total-msme-functioning-and-closed-under-udyam-registration-inception-till",
+  "resource_uuid": "0533ba17-f219-49d0-ba8f-4e4d8869dd30",
+  "catalog_title": "Answers Data of Rajya Sabha Questions for Session 257",
+  "catalog_url": "https://www.data.gov.in/catalog/answers-data-rajya-sabha-questions-session-257",
+  "catalog_uuid": "65b21f96-6c7a-4410-9f5f-d8f10a79d842",
+  "publisher_ministry": "Not shown on page as a ministry field; catalog is 'Answers Data of Rajya Sabha Questions' (data published by Rajya Sabha Secretariat on data.gov.in); scheme-level source stated in note",
+  "source_note_as_shown": "Source - RAJYA SABHA SESSION - 257 UNSTARRED QUESTION No 2511. Data Figures are in Number. Source- Udyam Registration Portal",
+  "reference_url": "https://rajyasabha.nic.in/Questions/QuestionNumberWiseSearch",
+  "published_date_as_shown": {
+    "resource_published_epoch": "1670231006",
+    "resource_published_iso": "2022-12-05",
+    "catalog_published_epoch": "1668491557",
+    "catalog_published_iso": "2022-11-15",
+    "updated_date_resource": "05/12/2022",
+    "updated_date_catalog": "17/02/2025"
+  },
+  "frequency": "Quarterly",
+  "granularity": "Others",
+  "sector": "Industries",
+  "jurisdiction": "All India",
+  "file_format": "text/csv",
+  "file_size_bytes_as_shown": "988",
+  "api_available_flag": "1",
+  "direct_file_url_as_shown_in_page": "https://www.data.gov.in/files/ogd20/ogdpv2dms/s3fs-public/RS_Session_257_AU_2511_2.csv",
+  "api_download_url_pattern": "https://api.data.gov.in/resource/0533ba17-f219-49d0-ba8f-4e4d8869dd30?api-key=<YOUR_KEY>&format=csv&offset=0&limit=all",
+  "licence": {
+    "name": "Government Open Data License - India (GODL-India)",
+    "url": "https://data.gov.in/government-open-data-license-india",
+    "gazette_pdf": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+    "local_copy": "GODL_India_Gazette_Notification.pdf",
+    "attribution_template": "Published under Government Open Data License - India: https://data.gov.in/government-open-data-license-india"
+  },
+  "columns": [
+    "Sl. No.",
+    "State /UT",
+    "MSME Registered (Functioning)",
+    "Closed"
+  ],
+  "download_status": "NOT DOWNLOADED. The resource page lists a direct file URL (www.data.gov.in/files/ogd20/.../*.csv) which returned HTTP 403 to an anonymous client, and the data.gov.in download/API route (api.data.gov.in) requires an api-key. The sample key quoted in the task brief (579b...ac571b) was NOT found on any current data.gov.in page (help pages that used to document it now return 'Page Not Found'), so it was not used. Re-run the api_download_url_pattern with a key obtained by registering at data.gov.in (the official route per the platform) to obtain the CSV. Metadata here was read from the public resource page (server-side-rendered __NUXT__ state).",
+  "row_count": null,
+  "retrieved_on": "2026-12-10"
+}

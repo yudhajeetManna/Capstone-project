@@ -1,0 +1,10428 @@
+##### WhoCanApply
+ 
+ 
+ 
+ 
+ 
+ Who Can Apply 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Update 
+ 
+ 
+ 
+ 
+ The Agriculture Infrastructure Fund (AIF) Scheme permits convergence with various Central and State Government schemes, including MIDH, PMFME, SMAM, GOBAR-Dhan, PMKSY, AMI, PACS as MSC, RKVY, PMEGP, and PM-KUSUM (Components A, B & C), for only eligible projects/assets and beneficiaries as per the AIF Scheme Guidelines.
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ भारत सरकार 
+ Government of India 
+ 
+ 
+ 
+ 
+ कृषि एवं किसान कल्याण मंत्रालय 
+ Agricultural & Farmers Welfare Department 
+ 
+
+
+ 
+
+ 
+ 
+ Skip to main content 
+ 
+ -A 
+ A 
+ +A 
+ 
+ 
+ 
+ 
+ 
+
+ .bhashini-plugin-container > div:nth-child(2)
+ Specificity: (0,2,1) {
+ display: inline !important;
+ }
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Agriculture Infrastructure Fund
+ 
+ कृषि अवसंरचना कोष 
+ 
+ 
+ 
+ 
+ <input type="text"
+ class=" form-control w-100 w-sm-25 w-md-50 w-lg-25 small border-info rounded-pill pe-1"
+ placeholder="Search" />
+ 
+ 
+ 
+ 
+ 
+ 
+ Monthly Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ Geo Tagged Dashboard 
+ 
+
+
+ 
+ 
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home (current) 
+ 
+ 
+ About Scheme 
+ 
+ Scheme Overview 
+ Scheme Objective 
+ Key Features 
+ Fund Allocation 
+ 
+ 
+ 
+ Eligibility 
+ 
+ Who Can Apply 
+ Eligible Project 
+ 
+ 
+ 
+ Beneficiary Corner 
+ 
+ Register as Beneficiary 
+ Recover Beneficiary ID 
+ Convergence with Other Schemes 
+ 
+ 
+ 
+ Lending Institutions 
+ 
+ Eligible Institutions 
+ Interest Rates 
+ Jurisdiction 
+ 
+ 
+ 
+ Scheme Monitoring 
+ 
+ Scheme Dashboard 
+ Sanctioned State And District Wise (MIS) 
+ Geo-Tagged Dashboard 
+ Geo-Tagged Progress (MIS) 
+ 
+ Monitoring Committees 
+ MIS Report 
+ Sanctioned Lending Institution Branch Wise (MIS) 
+ Sanctioned Lending Institution State Wise (MIS) 
+ Financial Year Wise (MIS) 
+ Claim Released by Ministry 
+ PM DDY State and District Wise Mis Report 
+
+
+
+
+
+ 
+ 
+ 
+ Resources 
+ 
+ Scheme SOP 
+ Circulars 
+ Document Checklists 
+
+ DPR Samples & Templates 
+ Presentations 
+ Video Tutorials 
+ Krishi Mapper App (Android) 
+ 
+ 
+ 
+ Assistance 
+ 
+ FAQs 
+ Help 
+ Support 
+ 
+ 
+
+ 
+ Benefit Calculator 
+ 
+
+
+ 
+ Announcement 
+ 
+ 
+ AIF FeedBack 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+ 
+ Login 
+ 
+ 
+ 
+
+
+
+
+ 
+ 
+
+ 
+ 
+ Twitter 
+ Facebook 
+ LinkedIn 
+ Instagram 
+ Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Who Can Apply 
+ 
+ 
+ 
+ 
+ 
+ 
+ Agricultural Produce Market Committee 
+ Agri-Entrepreneur 
+ Central sponsored Public-Private Partnership Project 
+ Farmer 
+ Farmer Producers Organization 
+ Federation of Farmer Produce Organizations 
+ Joint Liability Groups 
+ Local Body sponsored Public-Private Partnership Project 
+ Marketing Cooperative Society 
+ Multipurpose Cooperative Society 
+ National Federations of Cooperatives 
+ Primary Agricultural Credit Society 
+ Self Help Group 
+ Federations of Self Help Groups 
+ Start-Up 
+ State Agencies 
+ State Federations of Cooperatives 
+ State sponsored Public-Private Partnership Project 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Beneficiary Corner 
+ 
+ 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/registration.svg" />
+ Beneficiary 
+ Registration 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/circles.svg" />
+ Benefit Under Other 
+ Schemes 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/Audience.svg"
+ width="50%"
+ height="50%" />
+ Common Users 
+ DCCBs 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/mou.svg"
+ width="50%"
+ height="50%" />
+ MoU with 
+ Banks 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/guidelines.svg"
+ width="50%"
+ height="50%" />
+ Scheme 
+ Guidelines 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/intrestRates.svg" />
+ Interest 
+ Rates 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Related Links 
+ 
+ 
+ 
+ 
+ 
+ 
+ Krishi Katha 
+ 
+ <a class="link p-2" href="https://krishinivesh.gov.in/" target="_blank"
+ 
+ Krishi Nivesh Portal 
+ 
+ 
+ 
+ Loan Application Process Video (English) 
+ 
+ 
+ 
+ Loan Application Process Video (Hindi) 
+ 
+ 
+ 
+ 
+
+ 
+ Download Krishi Mapper 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ | 
+ Support 
+ | 
+ FAQ 
+ | 
+ Sitemap 
+ | 
+ Website Policies 
+ | 
+ Web Information Manager 
+ 
+ 
+ 
+ 
+ This website belongs to and Website Content Managed by Department of Agriculture & Farmers Welfare
+ 
+ 
+ Visitor Counter :
+ Total Visitor : 3678198
+
+ 
+ | Today: 3007 
+ Last updated on 24,Oct,2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [].forEach.call(document.getElementsByClassName('mvc-grid'), function (element) {
+ new MvcGrid(element);
+ });
+ 
+
+ 
+ 
+ $(document).ready(function () {
+ document.getElementById("increase-font").addEventListener("click", () => adjustFontSize(2));
+ document.getElementById("decrease-font").addEventListener("click", () => adjustFontSize(-2));
+ document.getElementById("reset-font").addEventListener("click", resetFontSize);
+ function adjustFontSize(change) {
+ let root = document.documentElement;
+ let currentSize = parseInt(getComputedStyle(root).getPropertyValue('--font-size'));
+ let newSize = currentSize + change;
+ root.style.setProperty('--font-size', newSize + 'px');
+ }
+ function resetFontSize() {
+ document.documentElement.style.setProperty('--font-size', '16px');
+ }
+ });
+ 
+ 
+ 
+ 
+ 
+##### EligibleProjects
+ 
+ 
+ 
+ 
+ 
+ Eligible Projects 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Update 
+ 
+ 
+ 
+ 
+ The Agriculture Infrastructure Fund (AIF) Scheme permits convergence with various Central and State Government schemes, including MIDH, PMFME, SMAM, GOBAR-Dhan, PMKSY, AMI, PACS as MSC, RKVY, PMEGP, and PM-KUSUM (Components A, B & C), for only eligible projects/assets and beneficiaries as per the AIF Scheme Guidelines.
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ भारत सरकार 
+ Government of India 
+ 
+ 
+ 
+ 
+ कृषि एवं किसान कल्याण मंत्रालय 
+ Agricultural & Farmers Welfare Department 
+ 
+
+
+ 
+
+ 
+ 
+ Skip to main content 
+ 
+ -A 
+ A 
+ +A 
+ 
+ 
+ 
+ 
+ 
+
+ .bhashini-plugin-container > div:nth-child(2)
+ Specificity: (0,2,1) {
+ display: inline !important;
+ }
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Agriculture Infrastructure Fund
+ 
+ कृषि अवसंरचना कोष 
+ 
+ 
+ 
+ 
+ <input type="text"
+ class=" form-control w-100 w-sm-25 w-md-50 w-lg-25 small border-info rounded-pill pe-1"
+ placeholder="Search" />
+ 
+ 
+ 
+ 
+ 
+ 
+ Monthly Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ Geo Tagged Dashboard 
+ 
+
+
+ 
+ 
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home (current) 
+ 
+ 
+ About Scheme 
+ 
+ Scheme Overview 
+ Scheme Objective 
+ Key Features 
+ Fund Allocation 
+ 
+ 
+ 
+ Eligibility 
+ 
+ Who Can Apply 
+ Eligible Project 
+ 
+ 
+ 
+ Beneficiary Corner 
+ 
+ Register as Beneficiary 
+ Recover Beneficiary ID 
+ Convergence with Other Schemes 
+ 
+ 
+ 
+ Lending Institutions 
+ 
+ Eligible Institutions 
+ Interest Rates 
+ Jurisdiction 
+ 
+ 
+ 
+ Scheme Monitoring 
+ 
+ Scheme Dashboard 
+ Sanctioned State And District Wise (MIS) 
+ Geo-Tagged Dashboard 
+ Geo-Tagged Progress (MIS) 
+ 
+ Monitoring Committees 
+ MIS Report 
+ Sanctioned Lending Institution Branch Wise (MIS) 
+ Sanctioned Lending Institution State Wise (MIS) 
+ Financial Year Wise (MIS) 
+ Claim Released by Ministry 
+ PM DDY State and District Wise Mis Report 
+
+
+
+
+
+ 
+ 
+ 
+ Resources 
+ 
+ Scheme SOP 
+ Circulars 
+ Document Checklists 
+
+ DPR Samples & Templates 
+ Presentations 
+ Video Tutorials 
+ Krishi Mapper App (Android) 
+ 
+ 
+ 
+ Assistance 
+ 
+ FAQs 
+ Help 
+ Support 
+ 
+ 
+
+ 
+ Benefit Calculator 
+ 
+
+
+ 
+ Announcement 
+ 
+ 
+ AIF FeedBack 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+ 
+ Login 
+ 
+ 
+ 
+
+
+
+
+ 
+ 
+
+ 
+ 
+ Twitter 
+ Facebook 
+ LinkedIn 
+ Instagram 
+ Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ Eligible projects under AIF 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ A.&nbsp;&nbsp;&nbsp;&nbsp;Post-Harvest Management Projects 
+ 
+ 
+ 
+ 
+ 
+ Supply chain services including e-marketing platforms 
+ Warehouse & Silos 
+ Cold Stores and Cold Chain 
+ Packaging Units&nbsp; 
+ Assaying Units 
+ Sorting and grading units 
+ Logistic Facilities- Reefer Van & Insulated vehicles 
+ Ripening Chambers 
+ Farm residue/waste management infrastructures 
+ Primary Processing activities* (See table 1) 
+ Integrated primary and secondary processing activities**(See table1) 
+ 
+ 
+ 
+ 
+ 
+ Table 1 Crop Wise of Eligible Activities 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Sl. No.
+ 
+ 
+ Crops
+ 
+ 
+ Eligible Primary Processing Activities*
+ 
+ 
+ Eligible Integrated Secondary Processing Activities**
+ 
+ 
+ Ineligible activities
+ 
+ 
+ 
+ 
+ 
+ 
+ 1.
+ 
+ 
+ Cereals & Millets
+ 
+
+ 
+ Cleaning
+ De-stoning
+ Sorting & grading
+ Hulling
+ Milling (flour, maida, sooji, daliya)
+ Pounding
+ Grinding
+ Tempering
+ Parboiling
+ Soaking
+ Drying
+ Sieving
+ Irradiation
+ Packaging
+ Flaking
+ Storage (warehouse, silos)
+ 
+ 
+ Products like Bread, Biscuits, Pasta, snack foods etc., starch, Oat Meal, Sorghum Syrup, vinegar, Roasted, Fortified, Puffed products, animal feed
+ 
+ 
+ Malting and alcoholic beverage making
+ 
+ 
+ 
+ 
+ Wheat, rice, sorghum,barley, maize, oat, etc.
+ 
+ 
+ 
+ 
+ 2.
+ 
+ 
+ Fruits and vegetables
+ 
+ 
+ Washing
+ Cleaning
+ Drying
+ Sorting
+ Grading
+ Freezing (IQF & blast)
+ Blanching for primary processing
+ Cooling
+ Waxing
+ Conditioning
+ Packhouse
+ Cold store
+ Ripening chamber
+ Reefer van
+ Bucket elevators
+ Packaging
+ 
+ 
+ fruit juices, pulp, ketchup, fruit concentrates, Jams, jellies, Candies, marmalades, fruit fillings, and canned fruits. Canned vegetables, vegetable juices, pickles, chutneys, and vegetable purees., vinegar, dehydrated fruit and vegetables, Fruit and Vegetable Powders & flour
+ 
+ 
+ Alcoholic beverage making
+ 
+ 
+ 
+ 
+ 3.
+ 
+ 
+ Oilseeds & Oil palms
+ 
+ 
+ Cleaning
+ De-stoning
+ De-husking (decorticating machines)
+ Winnowing
+ Oil extraction (ghani, hydraulic press etc.)
+ Solvent Extraction
+ Oil seed cake
+ 
+ 
+ Refining
+ 
+ 
+ Oil-based lubricants, Biodiesel
+ 
+ 
+ 
+ 
+ Groundnut, rapeseed & mustard, soybean, sunflower, sesame, safflower, linseed, olives, oil palm etc.
+ 
+ 
+ 
+ 
+ 4.
+ 
+ 
+ Pulses
+
+ 
+ 
+ Cleaning
+ De-stoning
+ Drying
+ Sorting & grading
+ De-husking
+ Splitting
+ De-hulling
+ Milling (Besan)
+ Irradiation
+ Packaging
+ Storage
+ 
+ 
+ Pulse-based snacks (roasted chickpeas, lentil chips, and pea crisps), Canned pulses, guar gum, Pulse-based flake, animal feed, ready to cook & ready to eat foods, Papads etc.
+ 
+ 
+ Pulse-based protein powders
+ 
+ 
+ 
+ 
+ Bengal Gram , Pigeon Peas, Green Gram, Chick Peas, Black Gram, Red Kidney Beans, Black Eyed Peas, White Peas etc.
+ 
+ 
+ 
+ 
+ 5.
+ 
+ 
+ Spices
+ 
+ 
+ Cleaning
+ Drying
+ Sorting
+ Boiling
+ Polishing
+ Grinding
+ Packaging
+ Storage
+ Irradiation
+ 
+ 
+ Spice pastes, Spices mix, extracts and essential oils, Infused oils and vinegars, Pickled spices
+ 
+ 
+ Pulse-based protein powders
+ 
+
+ 
+ 
+ 
+ Red chilli, Cumin, Clove, Coriander, Cinnamon, Garlic, Ginger, Turmeric, Fenugreek,Cardamom etc.
+ 
+ 
+ 
+ 
+ 6.
+ 
+ 
+ Cash Crops
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Cotton
+ 
+ 
+ Cleaning
+ Drying
+ Ginning
+ Pressing & Bailing
+ Linting
+ Cotton seed oil
+ Seed cake
+ 
+ 
+ Fibre making
+ FibreScouring
+ 
+ 
+ Weaving ,Textiles, plastics, synthetic rubber,
+ 
+ 
+ 
+ 
+ Sugarcane
+ 
+ 
+ Cane unloading
+ Cleaning
+ Cane breaking
+ Cane milling
+ Straining
+ Evaporators
+ Centrifugation
+ Storage tanks
+ Dryers
+ Sugar crystals
+ Jaggery
+ Packaging & storage
+ 
+ 
+ 
+ Jute rope making
+ 
+ 
+ 
+ 
+ Jute
+ 
+ 
+ Cutting
+ Retting
+ Stripping
+ Washing
+ Drying
+ Bailing
+ Packing
+ Storage
+ 
+ 
+ Jute rope making
+ 
+ 
+ Making Jute Cloth, Bags, Sacks
+ 
+ 
+ 
+ 
+ Tea & Coffee & Cocoa
+ 
+ 
+ Cleaning & Washing,
+ Withering, Rolling,
+ Fermentation, Drying,
+ Sorting, Drying Of Cherries, Hulling,
+ Pulping, Oxidation, Packaging (Including Tea Bags) , White Tea,
+ Green Tea, Black Tea
+ 
+ 
+ Cocoa butter, Cocoa bar, Instant/ beaten coffee
+ 
+ 
+ Cosmetic products such as scrub, body wash etc.
+ 
+ 
+ 
+ 
+ Coconut
+ 
+ 
+ Dehusking
+ Deshelling
+ Cutting
+ Drying (copra)
+ Grinding
+ Extraction of coconut water
+ Coconut milk extraction
+ Centrifugation
+ Hot processing
+ Virgin coconut oil
+ Packaging
+ 
+ 
+ Butter, coir rope making
+ 
+ 
+ 
+ 
+ Rubber
+ 
+ 
+ Mastication
+ Mixing
+ Shaping
+ Curing
+ Irradiation
+ 
+ 
+ 
+ 
+ Products like Tyres, Mattresses, Bottles, Boots etc.
+ 
+ 
+ 
+
+ 
+ Tobacco
+ 
+ 
+ Cleaning
+ Grading
+ Sorting
+ Curing
+ Drying
+ Storage
+ 
+ 
+ 
+ Making of Chew, Cigars, Dips Etc.
+ 
+ 
+ 
+ 
+ 7.
+ 
+ 
+ Nuts
+
+ Cashew
+
+ Almonds
+
+ Walnuts
+
+ Pistachios etc.
+ 
+ 
+ Cleaning
+ Grading
+ Streaming in boiler
+ Shell cutting
+ Drying
+ Peeling
+ Grading
+ Packaging
+ Shelling
+ Separation
+ Packaging
+ Hulling
+ Washing
+ Drying
+ Storage
+ Packaging
+ Conveying belts
+ 
+ 
+ Nut butter, roasted nuts, nut milk, nut flour, candied nuts, and nut oils and snacks.
+ 
+ 
+ 
+ 
+ 
+ 
+ 8.
+ 
+ 
+ Herbal, Medicinal & Aromatic Crops
+ 
+ 
+ Cleaning
+ Sorting
+ Drying
+ Milling
+ Extraction of oil
+ Packaging
+ Storage
+ 
+ 
+ Syrup
+ 
+ 
+ Herbal supplements like capsules, tablets, or other forms, Pills, Cream,
+ 
+ 
+ 
+ 
+ Barberry, Liquorice, Bael, Isabgol,Guggal, Kerth, Aonla, Chandan, Senna, Baiberang, Brahmi, Eucalyptus, Jatamansi etc.
+ 
+ 
+ 
+ 
+ 9.
+ 
+ 
+ Bamboo
+ 
+ 
+ Drying
+ Cutting
+ Stripping
+ Formation of sheets
+ Bamboo Charcoal
+ Powder
+ Granules
+ Bamboo treatment plant
+ Bamboo depots & godown
+ 
+ 
+ Processed Food Products like Pickles, ready to eat Etc., Products such as Fibre, etc.
+ 
+ 
+ Furniture, Bamboo textiles, agarbatti
+ 
+ 
+ 
+ 
+ 10.
+ 
+ 
+ Fodder crops
+
+ Berseem, forage sorghum, etc.
+ 
+ 
+ Cutting
+ Mixing
+ Grinding
+ 
+ 
+ Feed blocks, Fodder meals, Hay cubes and pellets
+ 
+ 
+ Protein concentrates
+ 
+ 
+ 
+ 
+ 11.
+ 
+ 
+ Tuber crops
+ 
+ 
+ Peeling and washing
+ Grating
+ Fermentation
+ Drying
+ Sieving
+ Milling
+ Storage
+ 
+
+ 
+ Chips, flour, Starch
+ 
+ 
+ Alcoholic Products
+ 
+ 
+ 
+ 
+ Sweet Potatoes, Cassava etc.
+ 
+ 
+ 
+ 
+ 12.
+ 
+ 
+ Arecanut 
+ 
+ 
+ Cleaning
+ Dehusking
+ Peeling
+ Splitting
+ Boiling
+ Drying
+ Packaging
+ 
+ 
+ 
+ 
+ Hardboard, Insulation Wool, Cushions, Paper, Paper Board etc.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Note: The above list is illustrative only and not exhaustive
+ 
+ 
+ 
+ 
+ 
+ B.&nbsp;&nbsp;&nbsp;&nbsp;Viable Farming Assets 
+ 
+ 
+ 
+ 
+ 
+ Organic inputs production – Vermicomposting etc. 
+ Compressed Biogas ( CBG) Plant 
+ Bio stimulant production units 
+ Infrastructure for smart and precision agriculture -Purchase of drones, boom sprayer, putting up specialized sensors on field, Blockchain and AI in agriculture etc. ,Remote sensing and Internet of Things (IOT) such as automatic weather station, Farm advisory services through GIS applications. 
+ Nursery 
+ Tissue culture 
+ Seed Processing 
+ Custom Hiring Center –farm machinery/ implements ( minimum of 4 in quantity) 
+ Farm/Harvest Automation (combine harvestor, sugarcane harvestor etc.) 
+ Setting up of Decentralized Ground/ Stilt Mounted Grid Connected Solar based Power Plants (PM-KUSUM component A) 
+ Standalone solar pumping system (PM-KUSUM component B) 
+ Solarization of grid connected agri-pump under PM-KUSUM component C 
+ Integrated Spirulina production & processing units 
+ Sericulture processing unit 
+ Honey processing 
+ Plant quarantine units 
+ Projects identified for providing supply chain infrastructure for clusters of crops including export clusters. 
+ Projects promoted by Central/State/Local Governments or their agencies under PPP for building viable farming assets or post-harvest management projects. 
+ Hydroponic Farming 
+ Mushroom farming 
+ Vertical farming 
+ Aeroponic farming 
+ Poly house/ Greenhouse 
+ Logistics facilities (including non-refrigerated#/insulated vehicles) 
+ Tractor# 
+ 
+ 
+ 
+ 
+ 
+ 
+ Note 1: Solarization of any of the eligible infrastructure can also be financed under AIF.
+ 
+ Note 2: Digital Connectivity and optic fiber infrastructure shall be eligible investment as part of development of the aforementioned eligible projects.
+ 
+ **Note 3: Standalone secondary processing infrastructures are not eligible.
+ 
+ #Note 4: Not eligible for individuals/ farmers
+ 
+ Note 5: Component-A of PM-KUSUM eligible for Individual farmers/ Group of farmers/ FPOs/ Cooperatives/ Panchayats to set up solar power plants of capacity up to 2 MW on barren/cultivable/uncultivable/pasturelands or marshy lands.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Beneficiary Corner 
+ 
+ 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/registration.svg" />
+ Beneficiary 
+ Registration 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/circles.svg" />
+ Benefit Under Other 
+ Schemes 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/Audience.svg"
+ width="50%"
+ height="50%" />
+ Common Users 
+ DCCBs 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/mou.svg"
+ width="50%"
+ height="50%" />
+ MoU with 
+ Banks 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/guidelines.svg"
+ width="50%"
+ height="50%" />
+ Scheme 
+ Guidelines 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/intrestRates.svg" />
+ Interest 
+ Rates 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Related Links 
+ 
+ 
+ 
+ 
+ 
+ 
+ Krishi Katha 
+ 
+ <a class="link p-2" href="https://krishinivesh.gov.in/" target="_blank"
+ 
+ Krishi Nivesh Portal 
+ 
+ 
+ 
+ Loan Application Process Video (English) 
+ 
+ 
+ 
+ Loan Application Process Video (Hindi) 
+ 
+ 
+ 
+ 
+
+ 
+ Download Krishi Mapper 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ | 
+ Support 
+ | 
+ FAQ 
+ | 
+ Sitemap 
+ | 
+ Website Policies 
+ | 
+ Web Information Manager 
+ 
+ 
+ 
+ 
+ This website belongs to and Website Content Managed by Department of Agriculture & Farmers Welfare
+ 
+ 
+ Visitor Counter :
+ Total Visitor : 3678199
+
+ 
+ | Today: 3008 
+ Last updated on 24,Oct,2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [].forEach.call(document.getElementsByClassName('mvc-grid'), function (element) {
+ new MvcGrid(element);
+ });
+ 
+
+ 
+ 
+ $(document).ready(function () {
+ document.getElementById("increase-font").addEventListener("click", () => adjustFontSize(2));
+ document.getElementById("decrease-font").addEventListener("click", () => adjustFontSize(-2));
+ document.getElementById("reset-font").addEventListener("click", resetFontSize);
+ function adjustFontSize(change) {
+ let root = document.documentElement;
+ let currentSize = parseInt(getComputedStyle(root).getPropertyValue('--font-size'));
+ let newSize = currentSize + change;
+ root.style.setProperty('--font-size', newSize + 'px');
+ }
+ function resetFontSize() {
+ document.documentElement.style.setProperty('--font-size', '16px');
+ }
+ });
+ 
+ 
+ 
+ 
+ 
+##### MainFeatures
+ 
+ 
+ 
+ 
+ 
+ Main Features 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Update 
+ 
+ 
+ 
+ 
+ The Agriculture Infrastructure Fund (AIF) Scheme permits convergence with various Central and State Government schemes, including MIDH, PMFME, SMAM, GOBAR-Dhan, PMKSY, AMI, PACS as MSC, RKVY, PMEGP, and PM-KUSUM (Components A, B & C), for only eligible projects/assets and beneficiaries as per the AIF Scheme Guidelines.
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ भारत सरकार 
+ Government of India 
+ 
+ 
+ 
+ 
+ कृषि एवं किसान कल्याण मंत्रालय 
+ Agricultural & Farmers Welfare Department 
+ 
+
+
+ 
+
+ 
+ 
+ Skip to main content 
+ 
+ -A 
+ A 
+ +A 
+ 
+ 
+ 
+ 
+ 
+
+ .bhashini-plugin-container > div:nth-child(2)
+ Specificity: (0,2,1) {
+ display: inline !important;
+ }
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Agriculture Infrastructure Fund
+ 
+ कृषि अवसंरचना कोष 
+ 
+ 
+ 
+ 
+ <input type="text"
+ class=" form-control w-100 w-sm-25 w-md-50 w-lg-25 small border-info rounded-pill pe-1"
+ placeholder="Search" />
+ 
+ 
+ 
+ 
+ 
+ 
+ Monthly Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ Geo Tagged Dashboard 
+ 
+
+
+ 
+ 
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home (current) 
+ 
+ 
+ About Scheme 
+ 
+ Scheme Overview 
+ Scheme Objective 
+ Key Features 
+ Fund Allocation 
+ 
+ 
+ 
+ Eligibility 
+ 
+ Who Can Apply 
+ Eligible Project 
+ 
+ 
+ 
+ Beneficiary Corner 
+ 
+ Register as Beneficiary 
+ Recover Beneficiary ID 
+ Convergence with Other Schemes 
+ 
+ 
+ 
+ Lending Institutions 
+ 
+ Eligible Institutions 
+ Interest Rates 
+ Jurisdiction 
+ 
+ 
+ 
+ Scheme Monitoring 
+ 
+ Scheme Dashboard 
+ Sanctioned State And District Wise (MIS) 
+ Geo-Tagged Dashboard 
+ Geo-Tagged Progress (MIS) 
+ 
+ Monitoring Committees 
+ MIS Report 
+ Sanctioned Lending Institution Branch Wise (MIS) 
+ Sanctioned Lending Institution State Wise (MIS) 
+ Financial Year Wise (MIS) 
+ Claim Released by Ministry 
+ PM DDY State and District Wise Mis Report 
+
+
+
+
+
+ 
+ 
+ 
+ Resources 
+ 
+ Scheme SOP 
+ Circulars 
+ Document Checklists 
+
+ DPR Samples & Templates 
+ Presentations 
+ Video Tutorials 
+ Krishi Mapper App (Android) 
+ 
+ 
+ 
+ Assistance 
+ 
+ FAQs 
+ Help 
+ Support 
+ 
+ 
+
+ 
+ Benefit Calculator 
+ 
+
+
+ 
+ Announcement 
+ 
+ 
+ AIF FeedBack 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+ 
+ Login 
+ 
+ 
+ 
+
+
+
+
+ 
+ 
+
+ 
+ 
+ Twitter 
+ Facebook 
+ LinkedIn 
+ Instagram 
+ Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Main Features 
+ 
+ 
+ 
+ 
+ 
+ 
+ Convergence with all schemes of central or state government. 
+ Online single window facility in collaboration with participating lending institutions. 
+ Project Management Unit to provide handholding support for projects including project preparation. 
+ Size of the financing facility – ₹ 1 lakh Crore. 
+ Credit Guarantee for loans up to ₹ 2 Crore. 
+ Interest subvention of 3% p.a., limited to ₹ 2 crore per project in one location, though loan amount can be higher. 
+ Cap on lending rate, so that benefit of interest subsidy reaches the beneficiary and services to farmers remain affordable. 
+ Multiple lending institutions including Commercial Banks, Cooperative Banks, RRBs, Small Finance Banks, NCDC, NBFCs etc. 
+ One eligible entity puts up projects in different locations then all such projects will be eligible under the scheme for loan upto ₹ 2 crore. 
+ For a private sector entity, such as farmer, agri entrepreneur, start-up there will be a limit of maximum of 25 such projects. 
+ Limitation of 25 projects will not be applicable to state agencies, national and state federations of cooperatives, federations of FPOs and federation of SHGs. 
+ Location mean physical boundary of a village or town having a distinct LGD (Local Government Directory) code. 
+ Each of such project should be in a location having a separate LGD (Local Government Directory) Code. 
+ APMCs will be eligible for multiple projects (of different infrastructure types) within their designated market area. 
+ Interest subvention will be available for a maximum period of 7 years. 
+ 
+ 
+ Repayment period
+ covered under the financing facility will be for a maximum period of 7 years including the moratorium period of up to 2 years.
+ 
+ Disbursement will complete in six years from 2020-21. 
+ Need based refinance support will be made available by NABARD to all eligible lending entities including cooperative banks and RRBs as per its policy. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Beneficiary Corner 
+ 
+ 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/registration.svg" />
+ Beneficiary 
+ Registration 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/circles.svg" />
+ Benefit Under Other 
+ Schemes 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/Audience.svg"
+ width="50%"
+ height="50%" />
+ Common Users 
+ DCCBs 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/mou.svg"
+ width="50%"
+ height="50%" />
+ MoU with 
+ Banks 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/guidelines.svg"
+ width="50%"
+ height="50%" />
+ Scheme 
+ Guidelines 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/intrestRates.svg" />
+ Interest 
+ Rates 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Related Links 
+ 
+ 
+ 
+ 
+ 
+ 
+ Krishi Katha 
+ 
+ <a class="link p-2" href="https://krishinivesh.gov.in/" target="_blank"
+ 
+ Krishi Nivesh Portal 
+ 
+ 
+ 
+ Loan Application Process Video (English) 
+ 
+ 
+ 
+ Loan Application Process Video (Hindi) 
+ 
+ 
+ 
+ 
+
+ 
+ Download Krishi Mapper 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ | 
+ Support 
+ | 
+ FAQ 
+ | 
+ Sitemap 
+ | 
+ Website Policies 
+ | 
+ Web Information Manager 
+ 
+ 
+ 
+ 
+ This website belongs to and Website Content Managed by Department of Agriculture & Farmers Welfare
+ 
+ 
+ Visitor Counter :
+ Total Visitor : 3678200
+
+ 
+ | Today: 3009 
+ Last updated on 24,Oct,2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [].forEach.call(document.getElementsByClassName('mvc-grid'), function (element) {
+ new MvcGrid(element);
+ });
+ 
+
+ 
+ 
+ $(document).ready(function () {
+ document.getElementById("increase-font").addEventListener("click", () => adjustFontSize(2));
+ document.getElementById("decrease-font").addEventListener("click", () => adjustFontSize(-2));
+ document.getElementById("reset-font").addEventListener("click", resetFontSize);
+ function adjustFontSize(change) {
+ let root = document.documentElement;
+ let currentSize = parseInt(getComputedStyle(root).getPropertyValue('--font-size'));
+ let newSize = currentSize + change;
+ root.style.setProperty('--font-size', newSize + 'px');
+ }
+ function resetFontSize() {
+ document.documentElement.style.setProperty('--font-size', '16px');
+ }
+ });
+ 
+ 
+ 
+ 
+ 
+##### InterestRate
+ 
+ 
+ 
+ 
+ 
+ Interest Rates 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Update 
+ 
+ 
+ 
+ 
+ The Agriculture Infrastructure Fund (AIF) Scheme permits convergence with various Central and State Government schemes, including MIDH, PMFME, SMAM, GOBAR-Dhan, PMKSY, AMI, PACS as MSC, RKVY, PMEGP, and PM-KUSUM (Components A, B & C), for selected eligible projects/assets and beneficiaries as per the AIF Scheme Guidelines.
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ भारत सरकार 
+ Government of India 
+ 
+ 
+ 
+ 
+ कृषि एवं किसान कल्याण मंत्रालय 
+ Agricultural & Farmers Welfare Department 
+ 
+
+
+ 
+
+ 
+ 
+ Skip to main content 
+ 
+ -A 
+ A 
+ +A 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Agriculture Infrastructure Fund
+ 
+ कृषि अवसंरचना कोष 
+ 
+ 
+ 
+ 
+ <input type="text"
+ class=" form-control w-100 w-sm-25 w-md-50 w-lg-25 small border-info rounded-pill pe-1"
+ placeholder="Search" />
+ 
+ 
+ 
+ 
+ 
+ 
+ Monthly Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ Geo Tagged Dashboard 
+ 
+
+
+ 
+ 
+ 
+ 
+ Login 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home (current) 
+ 
+ 
+ About Scheme 
+ 
+ Scheme Overview 
+ Scheme Objective 
+ Key Features 
+ Fund Allocation 
+ 
+ 
+ 
+ Eligibility 
+ 
+ Who Can Apply 
+ Eligible Project 
+ 
+ 
+ 
+ Beneficiary Corner 
+ 
+ Register as Beneficiary 
+ Recover Beneficiary ID 
+ Convergence with Other Schemes 
+ 
+ 
+ 
+ Lending Institutions 
+ 
+ Eligible Institutions 
+ Interest Rates 
+ Jurisdiction 
+ 
+ 
+ 
+ Scheme Monitoring 
+ 
+ Scheme Dashboard 
+ Sanctioned State And District Wise (MIS) 
+ Geo-Tagged Dashboard 
+ Geo-Tagged Progress (MIS) 
+ Monitoring Committees 
+ MIS Report 
+ Sanctioned Lending Institution Branch Wise (MIS) 
+ Sanctioned Lending Institution State Wise (MIS) 
+ Financial Year Wise (MIS) 
+ Claim Released by Ministry 
+ PM DDY State and District Wise Mis Report 
+
+ 
+ 
+ 
+ Resources 
+ 
+ Scheme SOP 
+ Circulars 
+ Document Checklists 
+
+ DPR Samples & Templates 
+ Presentations 
+ Video Tutorials 
+ Krishi Mapper App (Android) 
+ 
+ 
+ 
+ Assistance 
+ 
+ FAQs 
+ Help 
+ Support 
+ 
+ 
+ 
+ Benefit Calculator 
+ 
+
+
+ 
+ Announcement 
+ 
+ 
+ AIF FeedBack 
+ 
+ 
+ Contact Us 
+ 
+
+
+ 
+ Login 
+ 
+ 
+ 
+
+
+
+
+ 
+ 
+
+ 
+ 
+ Twitter 
+ Facebook 
+ LinkedIn 
+ Instagram 
+ Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ Interest Rates 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Institution Name 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Institution Type 
+ 
+ 
+ All 
+ DCCBs with PACS affiliation 
+ Multi State Scheduled Cooperative Banks 
+ National Cooperative Development Corporation 
+ Non-Banking Financial Companies 
+ Regional Rural Banks 
+ Scheduled Commercial Banks 
+ Scheduled Cooperative Banks 
+ Small Finance Banks 
+ State Cooperative Banks 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ State 
+ 
+ 
+ All 
+ ANDAMAN AND NICOBAR ISLANDS 
+ ANDHRA PRADESH 
+ ARUNACHAL PRADESH 
+ ASSAM 
+ BIHAR 
+ CHANDIGARH 
+ CHHATTISGARH 
+ DELHI 
+ GOA 
+ GUJARAT 
+ HARYANA 
+ HIMACHAL PRADESH 
+ JAMMU AND KASHMIR 
+ JHARKHAND 
+ KARNATAKA 
+ KERALA 
+ LADAKH 
+ LAKSHADWEEP 
+ MADHYA PRADESH 
+ MAHARASHTRA 
+ MANIPUR 
+ MEGHALAYA 
+ MIZORAM 
+ NAGALAND 
+ ODISHA 
+ PUDUCHERRY 
+ PUNJAB 
+ RAJASTHAN 
+ SIKKIM 
+ TAMIL NADU 
+ TELANGANA 
+ THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU 
+ TRIPURA 
+ UTTAR PRADESH 
+ UTTARAKHAND 
+ WEST BENGAL 
+ 
+ 
+ 
+ 
+ 
+ District 
+ 
+ 
+ All 
+ Anantnag 
+ Bandipora 
+ Baramulla 
+ Budgam 
+ Doda 
+ Ganderbal 
+ Jammu 
+ Kathua 
+ Kishtwar 
+ Kulgam 
+ Kupwara 
+ Poonch 
+ Pulwama 
+ Rajouri 
+ Ramban 
+ Reasi 
+ Samba 
+ Shopian 
+ Srinagar 
+ Udhampur 
+ Bilaspur 
+ Chamba 
+ Hamirpur 
+ Kangra 
+ Kinnaur 
+ Kullu 
+ Lahul And Spiti 
+ Mandi 
+ Shimla 
+ Sirmaur 
+ Solan 
+ Una 
+ Amritsar 
+ Barnala 
+ Bathinda 
+ Faridkot 
+ Fatehgarh Sahib 
+ Fazilka 
+ Ferozepur 
+ Gurdaspur 
+ Hoshiarpur 
+ Jalandhar 
+ Kapurthala 
+ Ludhiana 
+ Malerkotla 
+ Mansa 
+ Moga 
+ Pathankot 
+ Patiala 
+ Rupnagar 
+ S.A.S Nagar 
+ Sangrur 
+ Shahid Bhagat Singh Nagar 
+ Sri Muktsar Sahib 
+ Tarn Taran 
+ Chandigarh 
+ Almora 
+ Bageshwar 
+ Chamoli 
+ Champawat 
+ Dehradun 
+ Haridwar 
+ Nainital 
+ Pauri Garhwal 
+ Pithoragarh 
+ Rudra Prayag 
+ Tehri Garhwal 
+ Udam Singh Nagar 
+ Uttar Kashi 
+ Ambala 
+ Bhiwani 
+ Charki Dadri 
+ Faridabad 
+ Fatehabad 
+ Gurugram 
+ Hansi 
+ Hisar 
+ Jhajjar 
+ Jind 
+ Kaithal 
+ Karnal 
+ Kurukshetra 
+ Mahendragarh 
+ Nuh 
+ Palwal 
+ Panchkula 
+ Panipat 
+ Rewari 
+ Rohtak 
+ Sirsa 
+ Sonipat 
+ Yamunanagar 
+ Central 
+ Central North 
+ East 
+ New Delhi 
+ North 
+ North East 
+ North West 
+ Old Delhi 
+ Outer North 
+ South 
+ South East 
+ South West 
+ West 
+ Ajmer 
+ Alwar 
+ Balotra 
+ Banswara 
+ Baran 
+ Barmer 
+ Beawar 
+ Bharatpur 
+ Bhilwara 
+ Bikaner 
+ Bundi 
+ Chittorgarh 
+ Churu 
+ Dausa 
+ Deeg 
+ Dholpur 
+ Didwana Kuchaman 
+ Dungarpur 
+ Ganganagar 
+ Hanumangarh 
+ Jaipur 
+ Jaisalmer 
+ Jalore 
+ Jhalawar 
+ Jhunjhunu 
+ Jodhpur 
+ Karauli 
+ Khairthal-Tijara 
+ Kota 
+ Kotputli-Behror 
+ Nagaur 
+ Pali 
+ Phalodi 
+ Pratapgarh 
+ Rajsamand 
+ Salumbar 
+ Sawai Madhopur 
+ Sikar 
+ Sirohi 
+ Tonk 
+ Udaipur 
+ Agra 
+ Aligarh 
+ Ambedkar Nagar 
+ Amethi 
+ Amroha 
+ Auraiya 
+ Ayodhya 
+ Azamgarh 
+ Baghpat 
+ Bahraich 
+ Ballia 
+ Balrampur 
+ Banda 
+ Barabanki 
+ Bareilly 
+ Basti 
+ Bhadohi 
+ Bijnor 
+ Budaun 
+ Bulandshahr 
+ Chandauli 
+ Chitrakoot 
+ Deoria 
+ Etah 
+ Etawah 
+ Farrukhabad 
+ Fatehpur 
+ Firozabad 
+ Gautam Buddha Nagar 
+ Ghaziabad 
+ Ghazipur 
+ Gonda 
+ Gorakhpur 
+ Hamirpur 
+ Hapur 
+ Hardoi 
+ Hathras 
+ Jalaun 
+ Jaunpur 
+ Jhansi 
+ Kannauj 
+ Kanpur Dehat 
+ Kanpur Nagar 
+ Kasganj 
+ Kaushambi 
+ Kheri 
+ Kushi Nagar 
+ Lalitpur 
+ Lucknow 
+ Maharajganj 
+ Mahoba 
+ Mainpuri 
+ Mathura 
+ Mau 
+ Meerut 
+ Mirzapur 
+ Moradabad 
+ Muzaffarnagar 
+ Pilibhit 
+ Pratapgarh 
+ Prayagraj 
+ Rae Bareli 
+ Rampur 
+ Saharanpur 
+ Sambhal 
+ Sant Kabeer Nagar 
+ Shahjahanpur 
+ Shamli 
+ Shravasti 
+ Siddharth Nagar 
+ Sitapur 
+ Sonbhadra 
+ Sultanpur 
+ Unnao 
+ Varanasi 
+ Araria 
+ Arwal 
+ Aurangabad 
+ Banka 
+ Begusarai 
+ Bhagalpur 
+ Bhojpur 
+ Buxar 
+ Darbhanga 
+ Gaya 
+ Gopalganj 
+ Jamui 
+ Jehanabad 
+ Kaimur (Bhabua) 
+ Katihar 
+ Khagaria 
+ Kishanganj 
+ Lakhisarai 
+ Madhepura 
+ Madhubani 
+ Munger 
+ Muzaffarpur 
+ Nalanda 
+ Nawada 
+ Pashchim Champaran 
+ Patna 
+ Purbi Champaran 
+ Purnia 
+ Rohtas 
+ Saharsa 
+ Samastipur 
+ Saran 
+ Sheikhpura 
+ Sheohar 
+ Sitamarhi 
+ Siwan 
+ Supaul 
+ Vaishali 
+ Gangtok 
+ Gyalshing 
+ Mangan 
+ Namchi 
+ Pakyong 
+ Soreng 
+ Anjaw 
+ Bichom 
+ Changlang 
+ Dibang Valley 
+ East Kameng 
+ East Siang 
+ Kamle 
+ Keyi Panyor 
+ Kra Daadi 
+ Kurung Kumey 
+ Leparada 
+ Lohit 
+ Longding 
+ Lower Dibang Valley 
+ Lower Siang 
+ Lower Subansiri 
+ Namsai 
+ Pakke Kessang 
+ Papum Pare 
+ Shi Yomi 
+ Siang 
+ Tawang 
+ Tirap 
+ Upper Siang 
+ Upper Subansiri 
+ West Kameng 
+ West Siang 
+ Chumoukedima 
+ Dimapur 
+ Kiphire 
+ Kohima 
+ Longleng 
+ Meluri 
+ Mokokchung 
+ Mon 
+ Niuland 
+ Noklak 
+ Peren 
+ Phek 
+ Shamator 
+ Tseminyu 
+ Tuensang 
+ Wokha 
+ Zunheboto 
+ Bishnupur 
+ Chandel 
+ Churachandpur 
+ Imphal East 
+ Imphal West 
+ Jiribam 
+ Kakching 
+ Kamjong 
+ Kangpokpi 
+ Noney 
+ Pherzawl 
+ Senapati 
+ Tamenglong 
+ Tengnoupal 
+ Thoubal 
+ Ukhrul 
+ Aizawl 
+ Champhai 
+ Hnahthial 
+ Khawzawl 
+ Kolasib 
+ Lawngtlai 
+ Lunglei 
+ Mamit 
+ Saitual 
+ Serchhip 
+ Siaha 
+ Dhalai 
+ Gomati 
+ Khowai 
+ North Tripura 
+ Sepahijala 
+ South Tripura 
+ Unakoti 
+ West Tripura 
+ East Garo Hills 
+ East Jaintia Hills 
+ East Khasi Hills 
+ Eastern West Khasi Hills 
+ North Garo Hills 
+ Ri Bhoi 
+ South Garo Hills 
+ South West Garo Hills 
+ South West Khasi Hills 
+ West Garo Hills 
+ West Jaintia Hills 
+ West Khasi Hills 
+ Bajali 
+ Baksa 
+ Barpeta 
+ Biswanath 
+ Bongaigaon 
+ Cachar 
+ Charaideo 
+ Chirang 
+ Darrang 
+ Dhemaji 
+ Dhubri 
+ Dibrugarh 
+ Dima Hasao 
+ Goalpara 
+ Golaghat 
+ Hailakandi 
+ Hojai 
+ Jorhat 
+ Kamrup 
+ Kamrup Metro 
+ Karbi Anglong 
+ Karimganj 
+ Kokrajhar 
+ Lakhimpur 
+ Majuli 
+ Marigaon 
+ Nagaon 
+ Nalbari 
+ Sivasagar 
+ Sonitpur 
+ South Salmara Mancachar 
+ Tamulpur 
+ Tinsukia 
+ Udalguri 
+ West Karbi Anglong 
+ Alipurduar 
+ Bankura 
+ Birbhum 
+ Cooch Behar 
+ Dakshin Dinajpur 
+ Darjeeling 
+ Hooghly 
+ Howrah 
+ Jalpaiguri 
+ Jhargram 
+ Kalimpong 
+ Kolkata 
+ Malda 
+ Murshidabad 
+ Nadia 
+ North 24 Parganas 
+ Paschim Bardhaman 
+ Paschim Medinipur 
+ Purba Bardhaman 
+ Purba Medinipur 
+ Purulia 
+ South 24 Parganas 
+ Uttar Dinajpur 
+ Bokaro 
+ Chatra 
+ Deoghar 
+ Dhanbad 
+ Dumka 
+ East Singhbum 
+ Garhwa 
+ Giridih 
+ Godda 
+ Gumla 
+ Hazaribagh 
+ Jamtara 
+ Khunti 
+ Koderma 
+ Latehar 
+ Lohardaga 
+ Pakur 
+ Palamu 
+ Ramgarh 
+ Ranchi 
+ Sahebganj 
+ Saraikela Kharsawan 
+ Simdega 
+ West Singhbhum 
+ Anugul 
+ Balangir 
+ Baleshwar 
+ Bargarh 
+ Bhadrak 
+ Boudh 
+ Cuttack 
+ Deogarh 
+ Dhenkanal 
+ Gajapati 
+ Ganjam 
+ Jagatsinghapur 
+ Jajapur 
+ Jharsuguda 
+ Kalahandi 
+ Kandhamal 
+ Kendrapara 
+ Kendujhar 
+ Khordha 
+ Koraput 
+ Malkangiri 
+ Mayurbhanj 
+ Nabarangpur 
+ Nayagarh 
+ Nuapada 
+ Puri 
+ Rayagada 
+ Sambalpur 
+ Sonepur 
+ Sundargarh 
+ Balod 
+ Balodabazar-Bhatapara 
+ Balrampur Ramanujganj 
+ Bastar 
+ Bemetara 
+ Bijapur 
+ Bilaspur 
+ Dakshin Bastar Dantewada 
+ Dhamtari 
+ Durg 
+ Gariyaband 
+ Gaurela Pendra Marwahi 
+ Janjgir-Champa 
+ Jashpur 
+ Kabeerdham 
+ Khairagarh Chhuikhadan Gandai 
+ Kondagaon 
+ Korba 
+ Korea 
+ Mahasamund 
+ Manendragarh Chirmiri Bharatpur Mcb 
+ Mohla Manpur Ambagarh Chouki 
+ Mungeli 
+ Narayanpur 
+ Raigarh 
+ Raipur 
+ Rajnandgaon 
+ Sakti 
+ Sarangarh Bilaigarh 
+ Sukma 
+ Surajpur 
+ Surguja 
+ Uttar Bastar Kanker 
+ Agar-Malwa 
+ Alirajpur 
+ Anuppur 
+ Ashoknagar 
+ Balaghat 
+ Barwani 
+ Betul 
+ Bhind 
+ Bhopal 
+ Burhanpur 
+ Chhatarpur 
+ Chhindwara 
+ Damoh 
+ Datia 
+ Dewas 
+ Dhar 
+ Dindori 
+ East Nimar 
+ Guna 
+ Gwalior 
+ Harda 
+ Indore 
+ Jabalpur 
+ Jhabua 
+ Katni 
+ Khargone 
+ Maihar 
+ Mandla 
+ Mandsaur 
+ MAUGANJ 
+ Morena 
+ Narmadapuram 
+ Narsinghpur 
+ Neemuch 
+ Niwari 
+ Pandhurna 
+ Panna 
+ Raisen 
+ Rajgarh 
+ Ratlam 
+ Rewa 
+ Sagar 
+ Satna 
+ Sehore 
+ Seoni 
+ Shahdol 
+ Shajapur 
+ Sheopur 
+ Shivpuri 
+ Sidhi 
+ Singrauli 
+ Tikamgarh 
+ Ujjain 
+ Umaria 
+ Vidisha 
+ Ahmadabad 
+ Amreli 
+ Anand 
+ Arvalli 
+ Banas Kantha 
+ Bharuch 
+ Bhavnagar 
+ Botad 
+ Chhotaudepur 
+ Dang 
+ Devbhumi Dwarka 
+ Dohad 
+ Gandhinagar 
+ Gir Somnath 
+ Jamnagar 
+ Junagadh 
+ Kachchh 
+ Kheda 
+ Mahesana 
+ Mahisagar 
+ Morbi 
+ Narmada 
+ Navsari 
+ Panch Mahals 
+ Patan 
+ Porbandar 
+ Rajkot 
+ Sabar Kantha 
+ Surat 
+ Surendranagar 
+ Tapi 
+ Vadodara 
+ Valsad 
+ Vav-Tharad 
+ Ahmednagar 
+ Akola 
+ Amravati 
+ Beed 
+ Bhandara 
+ Buldhana 
+ Chandrapur 
+ Chhatrapati Sambhajinagar 
+ Dharashiv 
+ Dhule 
+ Gadchiroli 
+ Gondia 
+ Hingoli 
+ Jalgaon 
+ Jalna 
+ Kolhapur 
+ Latur 
+ Mumbai 
+ Mumbai Suburban 
+ Nagpur 
+ Nanded 
+ Nandurbar 
+ Nashik 
+ Palghar 
+ Parbhani 
+ Pune 
+ Raigad 
+ Ratnagiri 
+ Sangli 
+ Satara 
+ Sindhudurg 
+ Solapur 
+ Thane 
+ Wardha 
+ Washim 
+ Yavatmal 
+ Alluri Sitharama Raju 
+ Anakapalli 
+ Ananthapuramu 
+ Annamayya 
+ Bapatla 
+ Chittoor 
+ Dr. B.R. Ambedkar Konaseema 
+ East Godavari 
+ Eluru 
+ Guntur 
+ Kakinada 
+ Krishna 
+ Kurnool 
+ Markapuram 
+ Nandyal 
+ Ntr 
+ Palnadu 
+ Parvathipuram Manyam 
+ Polavaram 
+ Prakasam 
+ Sri Potti Sriramulu Nellore 
+ Sri Sathya Sai 
+ Srikakulam 
+ Tirupati 
+ Visakhapatnam 
+ Vizianagaram 
+ West Godavari 
+ Y.S.R. 
+ Bagalkote 
+ Ballari 
+ Belagavi 
+ Bengaluru Rural 
+ Bengaluru Urban 
+ Bidar 
+ Chamarajanagara 
+ Chikkaballapura 
+ Chikkamagaluru 
+ Chitradurga 
+ Dakshina Kannada 
+ Davangere 
+ Dharwad 
+ Gadag 
+ Hassan 
+ Haveri 
+ Kalaburagi 
+ Kodagu 
+ Kolar 
+ Koppal 
+ Mandya 
+ Mysuru 
+ Raichur 
+ Ramanagara 
+ Shivamogga 
+ Tumakuru 
+ Udupi 
+ Uttara Kannada 
+ Vijayanagar 
+ Vijayapura 
+ Yadgir 
+ Kushavati 
+ North Goa 
+ South Goa 
+ Lakshadweep District 
+ Alappuzha 
+ Ernakulam 
+ Idukki 
+ Kannur 
+ Kasaragod 
+ Kollam 
+ Kottayam 
+ Kozhikode 
+ Malappuram 
+ Palakkad 
+ Pathanamthitta 
+ Thiruvananthapuram 
+ Thrissur 
+ Wayanad 
+ Ariyalur 
+ Chengalpattu 
+ Chennai 
+ Coimbatore 
+ Cuddalore 
+ Dharmapuri 
+ Dindigul 
+ Erode 
+ Kallakurichi 
+ Kanchipuram 
+ Kanniyakumari 
+ Karur 
+ Krishnagiri 
+ Madurai 
+ Mayiladuthurai 
+ Nagapattinam 
+ Namakkal 
+ Perambalur 
+ Pudukkottai 
+ Ramanathapuram 
+ Ranipet 
+ Salem 
+ Sivaganga 
+ Tenkasi 
+ Thanjavur 
+ The Nilgiris 
+ Theni 
+ Thiruvallur 
+ Thiruvarur 
+ Tiruchirappalli 
+ Tirunelveli 
+ Tirupathur 
+ Tiruppur 
+ Tiruvannamalai 
+ Tuticorin 
+ Vellore 
+ Villupuram 
+ Virudhunagar 
+ Karaikal 
+ Pondicherry 
+ Nicobars 
+ North And Middle Andaman 
+ South Andamans 
+ Adilabad 
+ Bhadradri Kothagudem 
+ Hanumakonda 
+ Hyderabad 
+ Jagitial 
+ Jangoan 
+ Jayashankar Bhupalapally 
+ Jogulamba Gadwal 
+ Kamareddy 
+ Karimnagar 
+ Khammam 
+ Kumuram Bheem Asifabad 
+ Mahabubabad 
+ Mahabubnagar 
+ Mancherial 
+ Medak 
+ Medchal Malkajgiri 
+ Mulugu 
+ Nagarkurnool 
+ Nalgonda 
+ Narayanpet 
+ Nirmal 
+ Nizamabad 
+ Peddapalli 
+ Rajanna Sircilla 
+ Ranga Reddy 
+ Sangareddy 
+ Siddipet 
+ Suryapet 
+ Vikarabad 
+ Wanaparthy 
+ Warangal 
+ Yadadri Bhuvanagiri 
+ Kargil 
+ Leh Ladakh 
+ Dadra And Nagar Haveli 
+ Daman 
+ Diu 
+ 
+ 
+ 
+ 
+ 
+ Beneficiary Type 
+ 
+ 
+ PACS 
+ Non PACS 
+ 
+ 
+ 
+ 
+ 
+ 
+ Search 
+ 
+ 
+ Clear 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ S.No. 
+ 
+ 
+ Name 
+ 
+ 
+ Type 
+ 
+ 
+ Interest Type 
+ 
+ 
+ Interest Rate (%) 
+ 
+ 
+ Base Rate (%) 
+ 
+ 
+ Effective From 
+ 
+ 
+ 
+ 
+ 
+ 1 
+ AGRA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 2 
+ Agriwise Finserv Ltd 
+ Non-Banking Financial Companies 
+ Fixed 
+ 9 
+ - 
+ 10/03/2023 
+ 
+ 
+ 3 
+ AJMER CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 4 
+ AKOLA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 5 
+ ALIGARH JILA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 6 
+ ALLAHABAD DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 7 
+ ALMORA ZILLA SAHAKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 8 
+ AMRAWATI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 9 
+ Andhra Pradesh Grameena Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 01/10/2025 
+ 
+ 
+ 10 
+ Andhra Pradesh Grameena Vikas Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 22/03/2022 
+ 
+ 
+ 11 
+ Andhra Pragathi Grameena Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 21/06/2021 
+ 
+ 
+ 12 
+ Aryavart Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 01/11/2021 
+ 
+ 
+ 13 
+ Assam Gramin Vikash Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 04/02/2022 
+ 
+ 
+ 14 
+ AU Small Finance Bank Limited 
+ Small Finance Banks 
+ Fixed 
+ 9 
+ - 
+ 01/06/2021 
+ 
+ 
+ 15 
+ AURANGABAD DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 16 
+ Axis Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 23/06/2026 
+ 
+ 
+ 17 
+ Axis Bank 
+ Scheduled Commercial Banks 
+ REPO 
+ - 
+ 6 
+ 05/12/2026 
+ 
+ 
+ 18 
+ BAGALKOT DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 19 
+ BAHRICH DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 20 
+ BALAGERIA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 6 
+ - 
+ 08/12/2025 
+ 
+ 
+ 21 
+ BANASKANTHA DISTRICT CENTRAL CO-OPERATIVE BANK 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 22 
+ BANDA DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 23 
+ Bandhan Bank Ltd 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 20/09/2024 
+ 
+ 
+ 24 
+ Bank Of Baroda 
+ Scheduled Commercial Banks 
+ EBLR 
+ - 
+ 7.9 
+ 14/06/2026 
+ 
+ 
+ 25 
+ Bank Of Baroda 
+ Scheduled Commercial Banks 
+ Fixed 
+ 8.7 
+ - 
+ 12/04/2026 
+ 
+ 
+ 26 
+ Bank Of Baroda 
+ Scheduled Commercial Banks 
+ REPO 
+ - 
+ 8.15 
+ 13/06/2026 
+ 
+ 
+ 27 
+ Bank Of Baroda 
+ Scheduled Commercial Banks 
+ MCLR 
+ - 
+ 8.75 
+ 13/06/2026 
+ 
+ 
+ 28 
+ Bank Of Baroda 
+ Scheduled Commercial Banks 
+ Fixed 
+ 8.6 
+ - 
+ 01/07/2020 
+ 
+ 
+ 29 
+ Bank Of India 
+ Scheduled Commercial Banks 
+ MCLR 
+ - 
+ 9 
+ 03/08/2026 
+ 
+ 
+ 30 
+ Bank Of India 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 01/12/2022 
+ 
+ 
+ 31 
+ Bank of Maharashtra 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 07/12/2022 
+ 
+ 
+ 32 
+ Bank of Maharashtra 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 16/06/2026 
+ 
+ 
+ 33 
+ Bank of Maharashtra 
+ Scheduled Commercial Banks 
+ MCLR 
+ - 
+ 8.95 
+ 17/06/2026 
+ 
+ 
+ 34 
+ BANKURA DIST CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 35 
+ BARAMULLA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 36 
+ BARAN KENDRIYA SAHAKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 37 
+ Baroda Gujarat Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 12/10/2021 
+ 
+ 
+ 38 
+ Baroda Rajasthan Kshetriya Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 11/08/2021 
+ 
+ 
+ 39 
+ BEED DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 40 
+ BHANDARA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 41 
+ BHAVNAGAR DISTRICT CO-OPERATIVE BANK LTD 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/04/2021 
+ 
+ 
+ 42 
+ BHOPAL CO-OPERATIVE CENTRAL BANK LTD., BHOPAL 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 43 
+ Bihar Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 05/07/2022 
+ 
+ 
+ 44 
+ BIJNOR JILLA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 45 
+ BIRBHUM DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 46 
+ BUDAUN JILLA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 47 
+ BULDHANA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 48 
+ Canara Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 8.45 
+ - 
+ 01/07/2020 
+ 
+ 
+ 49 
+ CAPITAL SMALL FINANCE BANK Ltd. 
+ Small Finance Banks 
+ Fixed 
+ 9 
+ - 
+ 13/08/2021 
+ 
+ 
+ 50 
+ Central Bank Of India 
+ Scheduled Commercial Banks 
+ Fixed 
+ 8.8 
+ - 
+ 08/12/2022 
+ 
+ 
+ 51 
+ CENTRAL CO-OPERATIVE BANK LTD., ARA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 52 
+ Chaitanya Godavari Grameena Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 08/07/2021 
+ 
+ 
+ 53 
+ CHAMOLI ZILLA SAHAKARI BANK LTD., CHAMOLI 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 54 
+ CHANDRAPUR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 55 
+ CHENNAI CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 56 
+ Chhattishgarh Rajya Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 21/06/2021 
+ 
+ 
+ 57 
+ CHITTORGARH KENDRIYA SAHAKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 58 
+ City Union Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 28/09/2022 
+ 
+ 
+ 59 
+ City Union Bank 
+ Scheduled Commercial Banks 
+ EBLR 
+ - 
+ 8.6 
+ 15/12/2025 
+ 
+ 
+ 60 
+ City Union Bank 
+ Scheduled Commercial Banks 
+ MCLR 
+ - 
+ 8.6 
+ 01/07/2026 
+ 
+ 
+ 61 
+ CSB Bank Ltd 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 01/07/2020 
+ 
+ 
+ 62 
+ CUTTACK CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 63 
+ Dakshin Bihar Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 21/06/2021 
+ 
+ 
+ 64 
+ DARJEELING DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 65 
+ DAUSA KENDRIYA SAHAKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 66 
+ DCB Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 25/06/2021 
+ 
+ 
+ 67 
+ DCCB_Khammam 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 21/01/2021 
+ 
+ 
+ 68 
+ DEORIA KASIA CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 69 
+ Dhanlaxmi Bank Ltd 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 01/05/2026 
+ 
+ 
+ 70 
+ DHULE &amp; NANDURBAR DISTRICT CENTRAL CO-OPERATIVEBANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 71 
+ DINDIGUL CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 72 
+ DISTRICT CENTRAL CO-OPERATIVE BANK LTD., BILASPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 73 
+ DISTRICT CENTRAL CO-OPERATIVE BANK LTD., DURG 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 74 
+ DISTRICT CENTRAL CO-OPERATIVE BANK LTD., SUPAUL 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 75 
+ DISTRICT CO-OPERATIVE BANK LTD., SAHARANPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 76 
+ DISTRICT CO-OPERATIVE BANK LTD., VARANASI 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 77 
+ DISTRICT COOPERATIVE BANK LTD., DEHRADUN 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 78 
+ Dombivli Nagari Sahakari Bank Ltd 
+ Multi State Scheduled Cooperative Banks 
+ Fixed 
+ 9 
+ - 
+ 11/12/2025 
+ 
+ 
+ 79 
+ ESAF Small Finance Bank Limited 
+ Small Finance Banks 
+ Fixed 
+ 9 
+ - 
+ 01/04/2026 
+ 
+ 
+ 80 
+ ETAH DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 81 
+ ETAWAH JILLA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 82 
+ FAIZABAD JILLA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 83 
+ FARRUKHABAD DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 84 
+ FATEHPUR DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 85 
+ FIROZABAD JILLA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 86 
+ GADCHIROLI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 87 
+ GHAZIABAD JILLA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 88 
+ GORAKHPUR JILLA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 89 
+ Gujarat Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 24/06/2021 
+ 
+ 
+ 90 
+ HAMIRPUR DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 91 
+ HANUMANGARH KENDRIYA SAHAKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 92 
+ HARDOI JILLA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 93 
+ Haryana Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 24/06/2021 
+ 
+ 
+ 94 
+ HDFC Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 04/01/2021 
+ 
+ 
+ 95 
+ Himachal Pradesh Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 13/10/2021 
+ 
+ 
+ 96 
+ Himachal Pradesh Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 16/06/2026 
+ 
+ 
+ 97 
+ HOOGHLY DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 9 
+ - 
+ 03/10/2025 
+ 
+ 
+ 98 
+ HOWRAH DISTRICT CENTRAL CO-OPERATIVE BANK LTD 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 99 
+ ICICI Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 10/10/2025 
+ 
+ 
+ 100 
+ ICICI Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 03/12/2025 
+ 
+ 
+ 101 
+ ICICI Bank 
+ Scheduled Commercial Banks 
+ REPO 
+ - 
+ 6 
+ 05/12/2026 
+ 
+ 
+ 102 
+ IDBI BANK LTD 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 01/07/2020 
+ 
+ 
+ 103 
+ IDFC FIRST Bank Ltd. 
+ Scheduled Commercial Banks 
+ REPO 
+ - 
+ 5.25 
+ 05/12/2025 
+ 
+ 
+ 104 
+ IDFC FIRST Bank Ltd. 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 30/11/2022 
+ 
+ 
+ 105 
+ Indian Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 02/07/2026 
+ 
+ 
+ 106 
+ Indian Bank 
+ Scheduled Commercial Banks 
+ MCLR 
+ - 
+ 8.75 
+ 01/07/2026 
+ 
+ 
+ 107 
+ Indian Bank 
+ Scheduled Commercial Banks 
+ REPO 
+ - 
+ 5.5 
+ 07/10/2026 
+ 
+ 
+ 108 
+ Indian Overseas Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 8.65 
+ - 
+ 01/07/2020 
+ 
+ 
+ 109 
+ INDORE PREMIER CO-OPERATIVE BANK LIMITED, INDORE 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 110 
+ IndusInd Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 22/08/2021 
+ 
+ 
+ 111 
+ J&amp;K Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 01/04/2026 
+ 
+ 
+ 112 
+ J&amp;K Bank 
+ Scheduled Commercial Banks 
+ MCLR 
+ - 
+ 8.4 
+ 11/04/2026 
+ 
+ 
+ 113 
+ JALAUN DISTRICT CO-OERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 114 
+ Jalgaon Janata Sahakari Bank Ltd. 
+ Scheduled Cooperative Banks 
+ Fixed 
+ 9 
+ - 
+ 21/06/2022 
+ 
+ 
+ 115 
+ JALNA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 116 
+ Janta Sahkari Bank 
+ Scheduled Cooperative Banks 
+ Fixed 
+ 9 
+ - 
+ 27/07/2021 
+ 
+ 
+ 117 
+ Jharkhand Rajya Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 17/06/2022 
+ 
+ 
+ 118 
+ JHUNJHUNU KENDRIYA SAHAKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 119 
+ JILA SAHAKARI BANK LTD., MAU 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 120 
+ JILA SAHAKARI KENDRIYA BANK MARYADIT, AMBIKAPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 121 
+ JILA SAHAKARI KENDRIYA BANK MARYADIT, JAGDALPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 122 
+ JILA SAHAKARI KENDRIYA BANK MARYADIT, RAIPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 123 
+ JILLA SAHAKARI BANK LTD., AZAMGARH 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 124 
+ JILLA SAHAKARI BANK LTD., GHAZIPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 125 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, BALAGHAT 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 126 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, BETUL 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 127 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, BHIND 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 128 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, CHATTARPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 129 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, CHHINDWARA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 130 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, DAMOH 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 131 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, DATIA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 132 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, DEWAS 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 133 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, DHAR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 134 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, GUNA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 135 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, GWALIOR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 136 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, HOSHANGABAD 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 137 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, JABALPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 138 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, JHABUA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 139 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, KHANDWA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 140 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, KHARGONE 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 141 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, MANDLA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 142 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, MANDSAUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 143 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, MORENA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 144 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, NARSINGHPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 145 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, PANNA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 146 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, RAISEN 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 147 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, RAJGARH 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 148 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, RATLAM 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 149 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, REWA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 150 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, SAGAR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 151 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, SATNA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 152 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, SEHORE 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 153 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, SEONI 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 154 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, SHAHDOL 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 155 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, SHAJAPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 156 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, SHIVPURI 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 157 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, SIDHI 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 158 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, TIKAMGARH 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 159 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, UJJAIN 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 160 
+ JILLA SAHAKARI KENDRIYA BANK MARYADIT, VIDISHA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 161 
+ JILLA SAHKARI BANK LTD., BARABANKI 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 162 
+ JILLA SAHKARI BANK LTD., BALLIA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 163 
+ JILLA SAHKARI BANK LTD., BAREILLY 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 164 
+ JILLA SAHKARI BANK LTD., BASTI 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 165 
+ JILLA SAHKARI BANK LTD., BULANDSAHAR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 166 
+ JILLA SAHKARI BANK LTD., JAUNPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 167 
+ JILLA SAHKARI BANK LTD., JHANSI 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 168 
+ JILLA SAHKARI BANK LTD., KANPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 169 
+ JILLA SAHKARI BANK LTD., LAKHIMPUR-KHIRI 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 170 
+ JILLA SAHKARI BANK LTD., LALITPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 171 
+ JILLA SAHKARI BANK LTD., LUCKNOW. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 172 
+ JILLA SAHKARI BANK LTD., MEERUT 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 04/03/2021 
+ 
+ 
+ 173 
+ JILLA SAHKARI BANK LTD., MIRZAPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 174 
+ JILLA SAHKARI BANK LTD., MURADABAD 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 175 
+ JILLA SAHKARI BANK LTD., PRATAPGARH 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 176 
+ JILLA SAHKARI BANK LTD., RAIBAREILLY 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 177 
+ JILLA SAHKARI BANK LTD., SHAHJAHANPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 178 
+ JILLA SAHKARI BANK LTD., SIDHARTHNAGAR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 179 
+ JILLA SAHKARI BANK LTD., SITAPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 180 
+ JILLA SAHKARI BANK LTD., UNNAO 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 3 
+ - 
+ 12/08/2024 
+ 
+ 
+ 181 
+ JOGINDRA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 182 
+ John Deere Financial India Private Limited 
+ Non-Banking Financial Companies 
+ Fixed 
+ 9 
+ - 
+ 01/04/2026 
+ 
+ 
+ 183 
+ Karnataka Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 03/07/2020 
+ 
+ 
+ 184 
+ Karnataka Grameena Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 21/06/2021 
+ 
+ 
+ 185 
+ Karnataka Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 21/06/2021 
+ 
+ 
+ 186 
+ Karur Vysya Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 01/07/2021 
+ 
+ 
+ 187 
+ Karur Vysya Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 01/04/2026 
+ 
+ 
+ 188 
+ KEONJHAR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 189 
+ Kerala Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 01/04/2026 
+ 
+ 
+ 190 
+ Kerala Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 17/11/2020 
+ 
+ 
+ 191 
+ Kerala State Cooperative Bank - CPC -Thrissur 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 29/04/2021 
+ 
+ 
+ 192 
+ Kerala State Cooperative Bank - CPC -Wayanad 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 29/04/2021 
+ 
+ 
+ 193 
+ Kerala State Cooperative Bank - CPC- Idukki 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 29/04/2021 
+ 
+ 
+ 194 
+ Kerala State Cooperative Bank - CPC- Kannur 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 29/04/2021 
+ 
+ 
+ 195 
+ Kerala State Cooperative Bank - CPC- Kasaragod 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 29/04/2021 
+ 
+ 
+ 196 
+ Kerala State Cooperative Bank - CPC- Kottayam 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 29/04/2021 
+ 
+ 
+ 197 
+ Kerala State Cooperative Bank - CPC- Kozhikode 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 29/04/2021 
+ 
+ 
+ 198 
+ Kerala State Cooperative Bank - CPC- Palakkad 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 29/04/2021 
+ 
+ 
+ 199 
+ Kerala State Cooperative Bank -CPC -Ernakulam 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 29/04/2021 
+ 
+ 
+ 200 
+ Kerala State Cooperative Bank -CPC- Alappuzha 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 29/04/2021 
+ 
+ 
+ 201 
+ Kerala State Cooperative Bank -CPC-Kollam (DCCB-Branch) 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 29/04/2021 
+ 
+ 
+ 202 
+ Kerala State Cooperative Bank -CPC-Pathanamathitta 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 29/04/2021 
+ 
+ 
+ 203 
+ Kerala State Corporative Bank- Non PACS 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 09/07/2021 
+ 
+ 
+ 204 
+ KOLHAPUR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 205 
+ Kotak Mahindra Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 16/08/2022 
+ 
+ 
+ 206 
+ LATUR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 9 
+ - 
+ 01/12/2023 
+ 
+ 
+ 207 
+ Madhya Pradesh Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 23/07/2021 
+ 
+ 
+ 208 
+ Madhyanchal Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 29/09/2021 
+ 
+ 
+ 209 
+ Maharashtra Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 10/08/2021 
+ 
+ 
+ 210 
+ Mahindra and Mahindra Financial Services Ltd. 
+ Non-Banking Financial Companies 
+ Fixed 
+ 9 
+ - 
+ 31/01/2023 
+ 
+ 
+ 211 
+ MAINPURI JILLA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 212 
+ MALDA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 213 
+ MANDYA DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 214 
+ MATHURA JILLA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 215 
+ MEHSANA DISTRICT CENTRAL CO-OPERATIVE BANK 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 216 
+ Mizoram Cooperative Apex Bank 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 29/10/2021 
+ 
+ 
+ 217 
+ Mizoram Cooperative Apex Bank Ltd. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 24/02/2025 
+ 
+ 
+ 218 
+ Mizoram Rural Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 29/10/2021 
+ 
+ 
+ 219 
+ Mugberia Central Co-operative Bank Limited 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 6 
+ - 
+ 17/11/2025 
+ 
+ 
+ 220 
+ MURSHIDABAD DISTRICT CENTRAL CO-OPERATIVE BANK LTD 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 221 
+ MUZAFFARNAGAR DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 222 
+ NABKISAN Finance Ltd 
+ Non-Banking Financial Companies 
+ Fixed 
+ 9 
+ - 
+ 27/11/2020 
+ 
+ 
+ 223 
+ NADIA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 224 
+ Nagaland Rural Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 17/08/2022 
+ 
+ 
+ 225 
+ NAGPUR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 226 
+ Nagpur Nagarik Sahakari Bank Ltd. 
+ Multi State Scheduled Cooperative Banks 
+ Fixed 
+ 9 
+ - 
+ 21/06/2022 
+ 
+ 
+ 227 
+ Nainital Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 01/09/2022 
+ 
+ 
+ 228 
+ NAINITAL DISTRICT CO-OPERATIVE BANK LTD., HALDWANI 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 229 
+ NASIK DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 230 
+ National Cooperative Development Corporation (NCDC) 
+ National Cooperative Development Corporation 
+ Fixed 
+ 9 
+ - 
+ 25/09/2023 
+ 
+ 
+ 231 
+ NAYAGARH DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 232 
+ NKGSB Cooperative Bank Ltd 
+ Multi State Scheduled Cooperative Banks 
+ Fixed 
+ 9 
+ - 
+ 21/06/2022 
+ 
+ 
+ 233 
+ North Eastern Development Finance Corporation 
+ Non-Banking Financial Companies 
+ Fixed 
+ 9 
+ - 
+ 16/02/2023 
+ 
+ 
+ 234 
+ Odisha Grameen Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 24/06/2021 
+ 
+ 
+ 235 
+ OSMANABAD DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 236 
+ PANCHMAHALS DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 237 
+ PARBHANI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 238 
+ Paschim Banga Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 24/06/2021 
+ 
+ 
+ 239 
+ PILIBHIT JILLA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 240 
+ PITHORAGARH ZILA SAHAKARI BANK LTD., PITHORAGARH 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 241 
+ Prathama UP Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 01/03/2023 
+ 
+ 
+ 242 
+ PUNE DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 19/04/2025 
+ 
+ 
+ 243 
+ Punjab and Sind Bank 
+ Scheduled Commercial Banks 
+ EBLR 
+ - 
+ 8.1 
+ 05/12/2026 
+ 
+ 
+ 244 
+ Punjab and Sind Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 8.8 
+ - 
+ 01/07/2020 
+ 
+ 
+ 245 
+ Punjab Gramin Bank_RRB 
+ Regional Rural Banks 
+ REPO 
+ - 
+ 8 
+ 08/10/2026 
+ 
+ 
+ 246 
+ Punjab National Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 01/01/2023 
+ 
+ 
+ 247 
+ PURULIA DISTRICT CENTRAL CO-OPERATIVE BANK LTD 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 248 
+ RAIGAD DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 249 
+ Raiganj Central Co-operative Bank Ltd. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 06/01/2022 
+ 
+ 
+ 250 
+ RAJASTHAN GRAMIN BANK 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 01/06/2021 
+ 
+ 
+ 251 
+ Rajasthan Marudhara Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 24/06/2021 
+ 
+ 
+ 252 
+ RAJKOT DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 253 
+ RAJNANDGAON KENDRIYA SAHAKARI BANK MARYADIT, RAJNANDGAON 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 254 
+ RAMPUR JILLA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 255 
+ RATNAGIRI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 256 
+ RBL Bank Ltd. 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 02/06/2023 
+ 
+ 
+ 257 
+ SABARKANTHA DISTRICT CENTRAL CO-OPERATIVE BANK 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 258 
+ Samunnati Financial Intermediation &amp; Services Private Limited 
+ Non-Banking Financial Companies 
+ Fixed 
+ 9 
+ - 
+ 22/09/2021 
+ 
+ 
+ 259 
+ SANGLI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 260 
+ Sangli Urban Co-Operative Bank Ltd. 
+ Scheduled Cooperative Banks 
+ Fixed 
+ 9 
+ - 
+ 09/08/2023 
+ 
+ 
+ 261 
+ Saptagiri Grameena Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 02/09/2021 
+ 
+ 
+ 262 
+ SASARAM-BHABUA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 263 
+ SAWAI MADHOPUR KENDRIYA SAHAKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 264 
+ Shivalik Small Finance Bank Limited 
+ Small Finance Banks 
+ Fixed 
+ 9 
+ - 
+ 28/02/2022 
+ 
+ 
+ 265 
+ SINDHUDURG DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 266 
+ SOLAPUR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 267 
+ South Indian Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 02/07/2020 
+ 
+ 
+ 268 
+ South Indian Bank 
+ Scheduled Commercial Banks 
+ REPO 
+ - 
+ 5.25 
+ 01/07/2026 
+ 
+ 
+ 269 
+ South Indian Bank 
+ Scheduled Commercial Banks 
+ MCLR 
+ - 
+ 9.45 
+ 20/05/2026 
+ 
+ 
+ 270 
+ STATE BANK OF INDIA 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 15/11/2022 
+ 
+ 
+ 271 
+ SULTANPUR JILLA SAHKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 272 
+ SURAT DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 273 
+ SVC Cooperative Bank Limited 
+ Scheduled Cooperative Banks 
+ Fixed 
+ 9 
+ - 
+ 24/12/2025 
+ 
+ 
+ 274 
+ Tamil Nadu Grama Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 22/06/2021 
+ 
+ 
+ 275 
+ Tamilnad Mercantile Bank Ltd 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 09/12/2021 
+ 
+ 
+ 276 
+ Tamluk Ghatal Central Co-Operative Bank Limited 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 06/01/2022 
+ 
+ 
+ 277 
+ TEHRI GARHWAL ZILA SAHKARI BANK LTD., TEHRI 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 278 
+ Telangana Grameen Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 01/04/2026 
+ 
+ 
+ 279 
+ THE CENTRAL CO-OPERATIVE BANK LTD, BHILWARA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 280 
+ THE ADILABAD DISTRICT CO OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 281 
+ THE AHMEDABAD DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 282 
+ THE AHMEDNAGAR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 283 
+ THE AKOLA JANATA COMMERCIAL CO-OPERATIVE BANK LTD., AKOLA 
+ Multi State Scheduled Cooperative Banks 
+ Fixed 
+ 9 
+ - 
+ 05/07/2024 
+ 
+ 
+ 284 
+ THE ALWAR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 285 
+ THE AMBALA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 286 
+ THE AMRELI JILL MADHYASTHA SAHAKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 3 
+ - 
+ 01/04/2023 
+ 
+ 
+ 287 
+ THE AMRITSAR CENTRAL CO-OPERATIVE BANK LTD., AMRITSAR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 288 
+ THE ANANTNAG CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 289 
+ THE ANANTPUR DISTRICT CO OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 290 
+ THE ANDHRA PRADESH STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2024 
+ 
+ 
+ 291 
+ THE ANGUL UNITED CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 292 
+ THE ASKA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 293 
+ The Assam Cooperative Apex Bank Ltd 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 20/12/2023 
+ 
+ 
+ 294 
+ THE AURANGABAD DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 295 
+ THE BALASORE BHADRAK CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 296 
+ THE BANGLORE, BANGLORE RURAL &amp; RAMANAGRA DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 297 
+ THE BANKI CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 298 
+ THE BANSWARA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/05/2021 
+ 
+ 
+ 299 
+ THE BARMER CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 300 
+ THE BARODA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 301 
+ THE BEGUSARAI CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 302 
+ THE BELAGAVI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 303 
+ THE BELLARY DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 304 
+ THE BERHAMPORE CO-OPERATIVE CENTRAL .BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 305 
+ THE BHAGALPUR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 306 
+ THE BHARATPUR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 307 
+ THE BHARUCH DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 308 
+ THE BHATINDA CENTRAL CO-OPERATIVE BANK LTD., BHATINDA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 9 
+ - 
+ 25/06/2026 
+ 
+ 
+ 309 
+ THE BHAWANIPATNA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 310 
+ THE BHIWANI CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 311 
+ THE BIHAR STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 312 
+ THE BOLANGIR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 313 
+ THE BOUDH CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 314 
+ THE BUNDI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 315 
+ THE BURDWAN DISTRICT CENTRAL CO-OPERATIVE BANK LTD 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 9 
+ - 
+ 25/11/2025 
+ 
+ 
+ 316 
+ THE CENTRAL CO-OPERATIVE BANK LTD., BIKANER 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 317 
+ THE CENTRAL CO-OPERATIVE BANK LTD.,TONK 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 318 
+ THE CHHATTISGARH RAJYA SAHAKARI BANK MARYADIT 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 319 
+ THE CHIKMAGALUR DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 320 
+ THE CHITRADURGA DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 321 
+ THE CHITTOOR DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 322 
+ THE CHURU CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 323 
+ THE COIMBATORE DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 324 
+ The Cosmos Cooperative Bank Ltd 
+ Multi State Scheduled Cooperative Banks 
+ Fixed 
+ 9 
+ - 
+ 17/11/2025 
+ 
+ 
+ 325 
+ THE CUDDALORE DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 326 
+ THE DAKSHIN DINAJPUR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 327 
+ THE DAWANGERE DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 328 
+ THE DHANBAD CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 329 
+ THE DHARMAPURI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 330 
+ THE DISTRICT CO-OPERATIVE CENTRAL BANK LTD., BIDAR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 331 
+ THE DISTRICT CO-OPERATIVE CENTRAL BANK LTD., ELURU 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 332 
+ THE DISTRICT CO-OPERATIVE CENTRAL BANK LTD., KHAMMAM 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 333 
+ THE DISTRICT CO-OPERATIVE CENTRAL BANK LTD., MEDAK 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 334 
+ THE DISTRICT CO-OPERATIVE CENTRAL BANK LTD., SRIKAKULAM 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 335 
+ THE DISTRICT CO-OPERATIVE CENTRAL BANK LTD., VISAKHAPATNAM 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 336 
+ THE DISTRICT CO-OPERATIVE CENTRAL BANK LTD., VIZIANAGARAM 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 337 
+ THE DISTRICT CO-OPERATIVE CENTRAL BANK LTD., WARANGAL 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 338 
+ THE DISTRICT COOPERATIVE CENTRAL BANK LTD., KAKINADA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 339 
+ THE DISTRICT COOPERATIVE CENTRAL BANK LTD., KURNOOL 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 340 
+ THE DUNGARPUR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 341 
+ THE ERODE DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 342 
+ THE FARIDABAD CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 343 
+ THE FARIDKOT CENTRAL CO-OPERATIVE BANK LTD., FARIDKOT 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 344 
+ THE FATEHABAD CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 345 
+ THE FATEHGARH SAHIB CENTRAL CO-OPERATIVE BANK LTD., SIRHIND 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 9 
+ - 
+ 22/07/2026 
+ 
+ 
+ 346 
+ THE FAZILKA CENTRAL CO-OPERATIVE BANK LTD., FAZILKA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 347 
+ The Federal Bank Ltd 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 08/11/2021 
+ 
+ 
+ 348 
+ The Federal Bank Ltd 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 09/11/2021 
+ 
+ 
+ 349 
+ THE FEROZEPUR CENTRAL CO-OPERATIVE BANK LTD., FEROZEPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 350 
+ THE GANGANAGAR KENDRIYA SAHAKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 351 
+ THE GOA STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 352 
+ THE GONDIA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 353 
+ THE GOPALGANJ CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 354 
+ THE GUJARAT STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 355 
+ THE GULBARGA AND YADGIR DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 356 
+ THE GUNTUR DISTRICT CO-OPERATIVE CENTRAL BANK 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 357 
+ THE GURDASPUR CENTRAL CO-OPERATIVE BANK LTD., GURDASPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 9 
+ - 
+ 02/09/2026 
+ 
+ 
+ 358 
+ THE GURGAON CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 359 
+ THE HARYANA STATE CO-OPERATIVE APEX BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 360 
+ THE HASSAN DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 361 
+ THE HIMACHAL PRADESH STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 362 
+ THE HISSAR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 363 
+ THE HOSHIARPUR CENTRAL CO-OPERATIVE BANK LTD., HOSHIARPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 364 
+ THE HYDERABAD DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 365 
+ The J and K State Cooperative Bank Ltd 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 23/12/2025 
+ 
+ 
+ 366 
+ THE JAIPUR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 367 
+ THE JAISALMER CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 368 
+ THE JALANDHAR CENTRAL CO-OPERATIVE BANK LTD., JALANDHAR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 9 
+ - 
+ 27/07/2026 
+ 
+ 
+ 369 
+ THE JALGAON DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 370 
+ The Jalgaon People&#39;s Co-op Bank Ltd 
+ Multi State Scheduled Cooperative Banks 
+ Fixed 
+ 9 
+ - 
+ 12/07/2024 
+ 
+ 
+ 371 
+ The Jalgaon Peoples Co-op. Bank Ltd. 
+ Multi State Scheduled Cooperative Banks 
+ Fixed 
+ 9 
+ - 
+ 15/07/2023 
+ 
+ 
+ 372 
+ THE JALORE CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 373 
+ THE JALPAIGURI CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 374 
+ THE JAMMU CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 375 
+ THE JAMNAGAR DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 376 
+ THE JHAJJAR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 377 
+ THE JHALAWAR KENDRIYA SAHAKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 378 
+ The Jharkhand State Cooperative Bank 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 02/06/2021 
+ 
+ 
+ 379 
+ THE JIND CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 380 
+ THE JODHPUR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 381 
+ THE JUNAGADH JILL SAHAKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 382 
+ THE KACHCHH DISTRICT CENTRAL CO-OPERATIVE BANK 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 383 
+ THE KADAPA DISTRICT CO OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 384 
+ THE KAIRA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 385 
+ THE KAITHAL CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 386 
+ The Kalupur Commercial Co - Operative Bank Ltd. 
+ Multi State Scheduled Cooperative Banks 
+ Fixed 
+ 8.25 
+ - 
+ 26/08/2021 
+ 
+ 
+ 387 
+ THE KANARA DISTRICT CENTRAL CO- OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 388 
+ THE KANCHEEPURAM CENTRAL CO-OP.BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 18/09/2021 
+ 
+ 
+ 389 
+ THE KANGRA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 390 
+ THE KANYAKUMARI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 391 
+ THE KAPURTHALA CENTRAL CO-OPERATIVE BANK LTD., KAPURTHALA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 392 
+ THE KARIMNAGAR DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 28/02/2022 
+ 
+ 
+ 393 
+ THE KARNAL CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 394 
+ THE KARNATAKA CENTRAL CO-OPERATIVE BANK LTD.,(DHARWAD) 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 395 
+ THE KARNATAKA STATE CO-OPERATIVE APEX BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 396 
+ THE KATIHAR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 397 
+ THE KERALA STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 398 
+ THE KHAGARIA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 399 
+ THE KHURDA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 400 
+ THE KODAGU DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 401 
+ THE KODINAR TALUKA CO-OPERATIVE BANKING UNION LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 402 
+ THE KOLAR AND CHICKABALLAPUR DISTRICT CO OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 403 
+ THE KOLAR AND CHICKABALLAPUR DISTRICT CO OPERATIVE CENTRAL BANK LTD. (Kolar) 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 404 
+ THE KORAPUT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 405 
+ THE KOTA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 406 
+ THE KRISHNA DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 407 
+ THE KUMBAKONAM CENTRAL CO-OP BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 408 
+ THE KURUKSHETRA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 409 
+ THE LUDHIANA CENTRAL CO-OPERATIVE BANK LTD., LUDHIANA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 410 
+ THE MADHYA PRADESH RAJYA SAHAKARI BANK MARYADIT 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 411 
+ THE MADURAI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 412 
+ THE MAGADH CENTRAL CO-OPERATIVE BANK LTD., GAYA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 413 
+ THE MAHARASHTRA STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 414 
+ THE MAHBUBNAGAR DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 415 
+ THE MAHENDRAGARH CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 416 
+ THE MALAPPURAM DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 417 
+ THE MANSA CENTRAL CO-OPERATIVE BANK LTD., MANSA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 418 
+ THE MAYURBHANJ DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 419 
+ THE MOGA CENTRAL CO-OPERATIVE BANK LTD., MOGA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 420 
+ THE MONGHYR-JAMUI CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 421 
+ THE MOTIHARI CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 422 
+ THE MUKTSAR CENTRAL CO-OPERATIVE BANK LTD., MUKTSAR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 423 
+ THE MUMBAI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 424 
+ THE MUZAFFARPUR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 425 
+ THE MYSORE AND CHAMARAJNAGAR DISTRICT COOPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 426 
+ The Nagaland State Cooperative Bank Ltd. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 12/02/2025 
+ 
+ 
+ 427 
+ THE NAGAUR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 428 
+ THE NALANDA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 429 
+ THE NALGONDA DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 430 
+ THE NANDED DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 431 
+ THE NATIONAL CENTRAL CO-OPERATIVE BANK LTD., BETTIAH 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 432 
+ THE NAWADAH CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 433 
+ THE NAWANSHAHR CENTRAL CO-OPERATIVE BANK LTD., NAWANSHAHR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 434 
+ THE NELLORE DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 435 
+ THE NILGIRIS DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/09/2023 
+ 
+ 
+ 436 
+ THE NIZAMABAD DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 437 
+ THE ODISHA STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 438 
+ THE PALI DISTRICT CENTRAL CO-OPERATIVE BANK LTD 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 439 
+ THE PANCHAKULA CENTAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 440 
+ THE PANIPAT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 441 
+ THE PATALIPUTRA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 442 
+ THE PATIALA CENTRAL CO-OPERATIVE BANK LTD., PATIALA 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 443 
+ THE PONDICHERRY STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 444 
+ THE PRAKASAM DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 445 
+ THE PUDUKOTTAI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 446 
+ THE PUNJAB STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 447 
+ THE PURNEA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 448 
+ THE RAICHUR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 449 
+ THE RAJASTHAN STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 450 
+ THE RAMANATHAPURAM DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 451 
+ THE REWARI CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 452 
+ THE ROHIKA CENTRAL CO-OPERATIVE BANK LTD., MADHUBANI 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 453 
+ THE ROHTAK CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 454 
+ THE ROPAR CENTRAL CO-OPERATIVE BANK LTD., ROPAR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 455 
+ THE SALEM DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 456 
+ THE SAMASTIPUR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 457 
+ THE SAMBALPUR DIST.CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 458 
+ THE SANGRUR CENTRAL CO-OPERATIVE BANK LTD., SANGRUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 459 
+ THE SAS NAGAR CENTRAL CO-OP. BANK LTD., SAS NAGAR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 460 
+ THE SATARA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 461 
+ THE SHIMOGA DISTRICT CO-OPERATIVE CENTRAL BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 462 
+ THE SIKAR KENDRIYA SAHAKARI BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 463 
+ THE SIROHI CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 464 
+ THE SIRSA CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 465 
+ THE SITAMARHI CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 466 
+ THE SIVGANGAI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 467 
+ THE SIWAN CENTRAL CO-OPERATIVE BANK LTD., SIWAN 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 9 
+ - 
+ 15/04/2025 
+ 
+ 
+ 468 
+ THE SONEPAT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 469 
+ THE SOUTH CANARA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 470 
+ THE SUNDARGARH DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 471 
+ THE SURENDRANAGAR DISTRICT CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 472 
+ THE TAMIL NADU STATE APEX CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 473 
+ THE TARAN TARAN CENTRAL CO-OPERATIVE BANK LTD., TARAN TARAN 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 474 
+ THE TELANGANA STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 475 
+ THE THANE DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 476 
+ THE THANJAVUR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 477 
+ THE TIRUCHIRAPALLI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 478 
+ THE TIRUNELVELI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 479 
+ THE TIRUVANNAMALAI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 480 
+ THE TUMKUR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 481 
+ THE UDAIPUR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 482 
+ THE UNITED PURI-NIMAPARA CENTRAL COOPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 483 
+ THE UTTAR PRADESH STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 484 
+ THE UTTARAKHAND STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 485 
+ THE UTTARKASHI ZILA SAHKARI BANK LTD., UTTARKASHI 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 486 
+ THE VAISHALI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 487 
+ THE VELLORE DISTRICT CENTRAL COOPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 488 
+ THE VIJAYAPURA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 489 
+ THE VILLUPURAM DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 490 
+ THE VIRUDHUNAGAR DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 491 
+ THE WEST BENGAL STATE CO-OPERATIVE BANK LTD. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 492 
+ THE YAMUNANAGAR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 493 
+ THOOTHUKUDI DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 494 
+ TJSB Sahakari Bank Limited 
+ Multi State Scheduled Cooperative Banks 
+ Fixed 
+ 9 
+ - 
+ 10/05/2024 
+ 
+ 
+ 495 
+ Tripura Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 10/08/2023 
+ 
+ 
+ 496 
+ Tripura State Cooperative Bank Ltd. 
+ State Cooperative Banks 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 497 
+ UCO Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 10/12/2022 
+ 
+ 
+ 498 
+ UCO Bank 
+ Scheduled Commercial Banks 
+ Fixed 
+ 8.8 
+ - 
+ 10/07/2026 
+ 
+ 
+ 499 
+ UCO Bank 
+ Scheduled Commercial Banks 
+ MCLR 
+ - 
+ 8.9 
+ 07/11/2026 
+ 
+ 
+ 500 
+ UDHAMSINGHNAGAR DISTRICT COOPERATIVE BANK LTD., RUDRAPUR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 501 
+ Union Bank of India 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 28/07/2024 
+ 
+ 
+ 502 
+ Union Bank of India 
+ Scheduled Commercial Banks 
+ MCLR 
+ - 
+ 8.6 
+ 11/06/2026 
+ 
+ 
+ 503 
+ Utkal Grameen Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 02/03/2023 
+ 
+ 
+ 504 
+ Uttar Pradesh Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 17/05/2022 
+ 
+ 
+ 505 
+ Uttar Pradesh Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 18/05/2022 
+ 
+ 
+ 506 
+ Uttarakhand Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 13/10/2021 
+ 
+ 
+ 507 
+ Uttarbanga Kshetriya Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 21/06/2021 
+ 
+ 
+ 508 
+ VALSAD DISTRICT CENTRAL CO-OPERATIVE BANK LTD 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 509 
+ Vidharbha Konkan Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 21/06/2021 
+ 
+ 
+ 510 
+ VIDYASAGAR CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 511 
+ WARDHA DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 512 
+ West Bengal Gramin Bank 
+ Regional Rural Banks 
+ Fixed 
+ 9 
+ - 
+ 22/06/2021 
+ 
+ 
+ 513 
+ West Bengal Gramin Bank 
+ Regional Rural Banks 
+ REPO 
+ - 
+ 5.25 
+ 08/01/2026 
+ 
+ 
+ 514 
+ West Bengal Gramin Bank 
+ Regional Rural Banks 
+ MCLR 
+ - 
+ 8.75 
+ 09/11/2026 
+ 
+ 
+ 515 
+ YAVATMAL DISTRICT CENTRAL CO-OPERATIVE BANK LTD. 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 516 
+ YES BANK LTD 
+ Scheduled Commercial Banks 
+ Fixed 
+ 9 
+ - 
+ 01/07/2020 
+ 
+ 
+ 517 
+ ZILA SAHKARI BANK LTD., GARHWAL (KOTDWAR) 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 30/09/2026 
+ 
+ 
+ 518 
+ ZILA SAHKARI BANK LTD., HARIDWAR 
+ DCCBs with PACS affiliation 
+ Fixed 
+ 4 
+ - 
+ 01/07/2020 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Related Links 
+ 
+ 
+ 
+ 
+ 
+ 
+ Krishi Katha 
+ 
+ <a class="link p-2" href="https://krishinivesh.gov.in/" target="_blank"
+ 
+ Krishi Nivesh Portal 
+ 
+ 
+ 
+ Loan Application Process Video (English) 
+ 
+ 
+ 
+ Loan Application Process Video (Hindi) 
+ 
+ 
+ 
+ 
+
+ 
+ Download Krishi Mapper 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ | 
+ Support 
+ | 
+ FAQ 
+ | 
+ Sitemap 
+ | 
+ Website Policies 
+ | 
+ Web Information Manager 
+ 
+ 
+ 
+ 
+ This website belongs to and Website Content Managed by Department of Agriculture & Farmers Welfare
+ 
+ 
+ Visitor Counter :
+ Total Visitor : 3678201
+
+ 
+ | Today: 3010 
+ Last updated on 24,Oct,2026 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [].forEach.call(document.getElementsByClassName('mvc-grid'), function (element) {
+ new MvcGrid(element);
+ });
+ 
+
+ 
+ 
+ 
+ $(document).ready(function () {
+ homeInterestRate.init();
+ });
+ 
+
+ 
+ $(document).ready(function () {
+ document.getElementById("increase-font").addEventListener("click", () => adjustFontSize(2));
+ document.getElementById("decrease-font").addEventListener("click", () => adjustFontSize(-2));
+ document.getElementById("reset-font").addEventListener("click", resetFontSize);
+ function adjustFontSize(change) {
+ let root = document.documentElement;
+ let currentSize = parseInt(getComputedStyle(root).getPropertyValue('--font-size'));
+ let newSize = currentSize + change;
+ root.style.setProperty('--font-size', newSize + 'px');
+ }
+ function resetFontSize() {
+ document.documentElement.style.setProperty('--font-size', '16px');
+ }
+ });
+ 
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+ 
+##### FAQs
+ 
+ 
+ 
+ 
+ 
+ FAQs 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Update 
+ 
+ 
+ 
+ 
+ The Agriculture Infrastructure Fund (AIF) Scheme permits convergence with various Central and State Government schemes, including MIDH, PMFME, SMAM, GOBAR-Dhan, PMKSY, AMI, PACS as MSC, RKVY, PMEGP, and PM-KUSUM (Components A, B & C), for only eligible projects/assets and beneficiaries as per the AIF Scheme Guidelines.
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ भारत सरकार 
+ Government of India 
+ 
+ 
+ 
+ 
+ कृषि एवं किसान कल्याण मंत्रालय 
+ Agricultural & Farmers Welfare Department 
+ 
+
+
+ 
+
+ 
+ 
+ Skip to main content 
+ 
+ -A 
+ A 
+ +A 
+ 
+ 
+ 
+ 
+ 
+
+ .bhashini-plugin-container > div:nth-child(2)
+ Specificity: (0,2,1) {
+ display: inline !important;
+ }
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Agriculture Infrastructure Fund
+ 
+ कृषि अवसंरचना कोष 
+ 
+ 
+ 
+ 
+ <input type="text"
+ class=" form-control w-100 w-sm-25 w-md-50 w-lg-25 small border-info rounded-pill pe-1"
+ placeholder="Search" />
+ 
+ 
+ 
+ 
+ 
+ 
+ Monthly Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ Geo Tagged Dashboard 
+ 
+
+
+ 
+ 
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home (current) 
+ 
+ 
+ About Scheme 
+ 
+ Scheme Overview 
+ Scheme Objective 
+ Key Features 
+ Fund Allocation 
+ 
+ 
+ 
+ Eligibility 
+ 
+ Who Can Apply 
+ Eligible Project 
+ 
+ 
+ 
+ Beneficiary Corner 
+ 
+ Register as Beneficiary 
+ Recover Beneficiary ID 
+ Convergence with Other Schemes 
+ 
+ 
+ 
+ Lending Institutions 
+ 
+ Eligible Institutions 
+ Interest Rates 
+ Jurisdiction 
+ 
+ 
+ 
+ Scheme Monitoring 
+ 
+ Scheme Dashboard 
+ Sanctioned State And District Wise (MIS) 
+ Geo-Tagged Dashboard 
+ Geo-Tagged Progress (MIS) 
+ 
+ Monitoring Committees 
+ MIS Report 
+ Sanctioned Lending Institution Branch Wise (MIS) 
+ Sanctioned Lending Institution State Wise (MIS) 
+ Financial Year Wise (MIS) 
+ Claim Released by Ministry 
+ PM DDY State and District Wise Mis Report 
+
+
+
+
+
+ 
+ 
+ 
+ Resources 
+ 
+ Scheme SOP 
+ Circulars 
+ Document Checklists 
+
+ DPR Samples & Templates 
+ Presentations 
+ Video Tutorials 
+ Krishi Mapper App (Android) 
+ 
+ 
+ 
+ Assistance 
+ 
+ FAQs 
+ Help 
+ Support 
+ 
+ 
+
+ 
+ Benefit Calculator 
+ 
+
+
+ 
+ Announcement 
+ 
+ 
+ AIF FeedBack 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+ 
+ Login 
+ 
+ 
+ 
+
+
+
+
+ 
+ 
+
+ 
+ 
+ Twitter 
+ Facebook 
+ LinkedIn 
+ Instagram 
+ Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ Frequently asked questions 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 1. What are AIF benefits?
+ 
+ 
+ 
+ 
+ 
+ 
+For loans upto ₹2 Cr, AIF provides 3 % interest subvention with a cap of 9% on ROI ,credit guarantee support by way of payment of CGTMSE fee. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 2. Is there any capital subsidy/ margin subsidy available under AIF?
+ 
+ 
+ 
+ 
+ 
+ 
+There is no capital or margin subsidy available under Agri Infra Fund Scheme. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 3. What is interest subvention?
+ 
+ 
+ 
+ 
+ 
+ 
+In AIF, interest subvention means relief of 3% on interest rate charged by the lending institutions. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 4. Who can benefit from AIF?
+ 
+ 
+ 
+ 
+ 
+ 
+Agricultural Produce Market Committee / Agri-Entrepreneur / Central sponsored Public-Private Partnership Project / Farmer/ Farmer Producers Organization/ Federation of FPOs/ Joint Liability Groups/ Local Body sponsored Public-Private Partnership Project/ Marketing Cooperative Society/ Multipurpose Cooperative Society/ National Federations of Cooperatives/ Primary Agricultural Credit Society/ Self Help Group/ Federations of Self Help Groups/ Start-Up/ State Agencies/ State Federations of Cooperatives/ State sponsored Public-Private Partnership Project are eligible entities under the Scheme. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 5. Is my project eligible?
+ 
+ 
+ 
+ 
+ 
+ 
+Please refer to following for a detailed list of eligible activities. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 6. How can I apply to AIF?
+ 
+ 
+ 
+ 
+ 
+ 
+Application process is completely online. Go to the AIF portal . Register with mobile phone number and aadhar number to receive an OTP to generate your login credentials. Thereafter, you can apply for loan by filling an application form available on the portal and uploading a copy of Detailed Project Report (DPR). This application will be verified by Central PMU at Ministry and will then be automatically received by the lending institution opted by you on the portal.
+The lending institute will appraise the project and decide whether to sanction the loan or reject the application based on viability of project.
+After the disbursal of loan, interest subvention and credit guarantee fee will be released by GOI to the lending institution based on the claim submitted by them.
+(A detailed video demonstrating the entire application process is available on portal in English and Hindi) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 7. What is a DPR and how can I make one?
+ 
+ 
+ 
+ 
+ 
+ 
+ DPR is Detailed Project Report. It contains necessary information about the promoter and the project. You can either make a DPR yourself based on model DPRs given on AIF portal or you can avail the services of a Chartered Accountant/ Financial Expert who will prepare one for you. You can use any format for your DPR, provided it has all the necessary information required- 
+ 
+ 	Applicant's details 
+ 	Constitution of applicant e.g individual/ firm/ company/ FPO/ SHG/ cooperative society etc. 
+ 	Details of activity proposed with process flow chart, raw material, end product 
+ 	Project cost breakup 
+ 	Means of finance ( owner’s contribution, term loan, subsidy if any, unsecured loans) 
+ 	Revenue projections for next five years 
+ 	Plant and machinery details 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 8. What is the minimum owner’s contribution?
+ 
+ 
+ 
+ 
+ 
+ 
+Minimum owner's contribution required is 10% of fixed project cost. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 9. What is working capital? Is it eligible for loan?
+ 
+ 
+ 
+ 
+ 
+ 
+Working capital is the money required to perform day to day operations of your business. Loan for working capital is not eligible in AIF. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 10. What is the loan repayment period?
+ 
+ 
+ 
+ 
+ 
+ 
+7 years, including moratorium period of 6 months to a maximum of 2 years. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 11. What is the minimum and maximum loan amount that can be availed through AIF?
+ 
+ 
+ 
+ 
+ 
+ 
+The scheme does not have a minimum or maximum loan cap. However, an eligible beneficiary can avail benefits of AIF on loans upto ₹ 2 crores per project. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 12. What if my loan requirement is more than Rs 2cr?
+ 
+ 
+ 
+ 
+ 
+ 
+AIF benefits are restricted to an amount upto ₹2 crores, however the loan amount can be higher than ₹2 Crores. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 13. What is the lending rate for loans above ₹2 Cr?
+ 
+ 
+ 
+ 
+ 
+ 
+Banks may decide market driven interest rate beyond the subvention scheme amount. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 14. How many projects can I put up?
+ 
+ 
+ 
+ 
+ 
+ 
+An applicant can put up to 25 projects in different locations (different physical boundary of a village or town having a distinct LGD (Local Government Directory) code) and each of such projects will be eligible under the scheme for loan up-to ₹ 2 crore. Limitation of 25 projects is not applicable to state agencies, national and state federations of cooperatives, federations of FPOs and federation of SHGs. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 15. Is interest subvention and credit guarantee available for loans more than ₹2cr?
+ 
+ 
+ 
+ 
+ 
+ 
+The interest subvention is restricted up to the limit of ₹ 2 crores per project. The credit guarantee is restricted for the loans upto ₹ 2 crores per beneficiary. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 16. I am eligible in another centre/scheme. Can I still avail AIF benefits?
+ 
+ 
+ 
+ 
+ 
+ 
+AIF scheme can be converged with any other central/state capital subsidy or subvention scheme, thus you can avail benefits under both the schemes. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 17. What is the collateral requirement for loan?
+ 
+ 
+ 
+ 
+ 
+ 
+For loans upto ₹2 crores, Credit guarantee coverage will be available for eligible borrowers under Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) scheme, hence no collateral is required. The fee for this coverage will be paid by the Government for a maximum period of 7 Years. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 18. How do I receive the benefits?
+ 
+ 
+ 
+ 
+ 
+ 
+The lending institutions submit their interest subvention and CGTMSE fee claims to the Ministry on periodic Intervals. After receipt of the claimed amount from Ministry, the same is credited to your loan account by the banks. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 19. My bank is not aware of AIF scheme. What do I do?
+ 
+ 
+ 
+ 
+ 
+ 
+In such case please ask the bank to contact their nodal officer or call on AIF helpline number / email for Bank Officials provided on portal. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 20. I cannot find my preferred bank branch in the list.
+ 
+ 
+ 
+ 
+ 
+ 
+In such case please contact on AIF helpline numbers / email provided on portal . 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 21. How long would it take to sanction my loan?
+ 
+ 
+ 
+ 
+ 
+ 
+Provided everything goes smoothly, it should not take more than 60 days to sanction the loan. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 22. What do I do if my unit has both primary and secondary processing activities?
+ 
+ 
+ 
+ 
+ 
+ 
+After progressive expansion of AIF scheme, secondary processing units integrated with primary processing units are now eligible under AIF . This eligibility criteria applies to projects sanctioned on or after 29-August-2024 . However, standalone secondary processing units are still not eligible under AIF. For more details , visit https://agriinfra.dac.gov.in/Home/EligibleProjects 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 23. What does it mean when my application status says ‘pending information’?
+ 
+ 
+ 
+ 
+ 
+ 
+It means that either your application or DPR lacks certain information or has wrong information. Refer to the remark made by the PMU and then resubmit your application after making required changes. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 24. How do I change beneficiary details in my application?
+ 
+ 
+ 
+ 
+ 
+ 
+Beneficiary details, once submitted cannot be changed by you. If you do need to make any changes, send an email to support.agriinfra@gov.in . If your request is found reasonable, changes shall be made after review. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 25. What do I select in ‘project type’?
+ 
+ 
+ 
+ 
+ 
+ 
+Select the nature of your activity/project from the list provided. If your proposed activity is not in the list, select the closest activity type or select 'others' and provide the description. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 26. I registered but haven&#39;t received any details/OTP.
+ 
+ 
+ 
+ 
+ 
+ 
+In this case please contact on AIF helpline number/ email for applicants provided on portal and provide your registered mobile phone number, we will find out your beneficiary id which you can use to reset your password using ‘forgot password’ option. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 27. I submitted my application. What do I do next?
+ 
+ 
+ 
+ 
+ 
+ 
+After submission, next step is application verification by PMU. When your application is verified, you will receive an SMS notifying you of the same. Thereafter, you go to your bank and complete the necessary formalities with the bank. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 28. My application is verified. What do I do next?
+ 
+ 
+ 
+ 
+ 
+ 
+After verification, your application goes to your selected bank automatically. You contact your bank and complete the necessary formalities with the bank. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 29. Can I change my bank/bank branch after loan sanction?
+ 
+ 
+ 
+ 
+ 
+ 
+In case of change in bank, your current bank has to reject your application; afterwards you need to apply fresh for your preferred bank. In case you want to change the branch, contact your bank and proceed as instructed. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 30. Are Public Sector Undertaking (PSU) organizations eligible under AIF?
+ 
+ 
+ 
+ 
+ 
+ 
+PSUs are directly not eligible under the scheme, but projects sponsored by them under PPP are eligible. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 31. What are the criteria for selection of eligible borrowers?
+ 
+ 
+ 
+ 
+ 
+ 
+Participating lending institutions will decide criteria for selection of eligible borrower as per their own policy, keeping in mind the viability of the projects. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 32. My application is verified but bank is not taking any action. What should I do?
+ 
+ 
+ 
+ 
+ 
+ 
+If no action has been taken on your application post verification ,you will get an option to change your bank after 75 days. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Beneficiary Corner 
+ 
+ 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/registration.svg" />
+ Beneficiary 
+ Registration 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/circles.svg" />
+ Benefit Under Other 
+ Schemes 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/Audience.svg"
+ width="50%"
+ height="50%" />
+ Common Users 
+ DCCBs 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/mou.svg"
+ width="50%"
+ height="50%" />
+ MoU with 
+ Banks 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/guidelines.svg"
+ width="50%"
+ height="50%" />
+ Scheme 
+ Guidelines 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/intrestRates.svg" />
+ Interest 
+ Rates 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Related Links 
+ 
+ 
+ 
+ 
+ 
+ 
+ Krishi Katha 
+ 
+ <a class="link p-2" href="https://krishinivesh.gov.in/" target="_blank"
+ 
+ Krishi Nivesh Portal 
+ 
+ 
+ 
+ Loan Application Process Video (English) 
+ 
+ 
+ 
+ Loan Application Process Video (Hindi) 
+ 
+ 
+ 
+ 
+
+ 
+ Download Krishi Mapper 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ | 
+ Support 
+ | 
+ FAQ 
+ | 
+ Sitemap 
+ | 
+ Website Policies 
+ | 
+ Web Information Manager 
+ 
+ 
+ 
+ 
+ This website belongs to and Website Content Managed by Department of Agriculture & Farmers Welfare
+ 
+ 
+ Visitor Counter :
+ Total Visitor : 3678202
+
+ 
+ | Today: 3011 
+ Last updated on 24,Oct,2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [].forEach.call(document.getElementsByClassName('mvc-grid'), function (element) {
+ new MvcGrid(element);
+ });
+ 
+
+ 
+ 
+ $(document).ready(function () {
+ document.getElementById("increase-font").addEventListener("click", () => adjustFontSize(2));
+ document.getElementById("decrease-font").addEventListener("click", () => adjustFontSize(-2));
+ document.getElementById("reset-font").addEventListener("click", resetFontSize);
+ function adjustFontSize(change) {
+ let root = document.documentElement;
+ let currentSize = parseInt(getComputedStyle(root).getPropertyValue('--font-size'));
+ let newSize = currentSize + change;
+ root.style.setProperty('--font-size', newSize + 'px');
+ }
+ function resetFontSize() {
+ document.documentElement.style.setProperty('--font-size', '16px');
+ }
+ });
+ 
+ 
+ 
+ 
+ 
+##### Registration
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Update 
+ 
+ 
+ 
+ 
+ The Agriculture Infrastructure Fund (AIF) Scheme permits convergence with various Central and State Government schemes, including MIDH, PMFME, SMAM, GOBAR-Dhan, PMKSY, AMI, PACS as MSC, RKVY, PMEGP, and PM-KUSUM (Components A, B & C), for selected eligible projects/assets and beneficiaries as per the AIF Scheme Guidelines.
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ भारत सरकार 
+ Government of India 
+ 
+ 
+ 
+ 
+ कृषि एवं किसान कल्याण मंत्रालय 
+ Agricultural & Farmers Welfare Department 
+ 
+
+
+ 
+
+ 
+ 
+ Skip to main content 
+ 
+ -A 
+ A 
+ +A 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Agriculture Infrastructure Fund
+ 
+ कृषि अवसंरचना कोष 
+ 
+ 
+ 
+ 
+ <input type="text"
+ class=" form-control w-100 w-sm-25 w-md-50 w-lg-25 small border-info rounded-pill pe-1"
+ placeholder="Search" />
+ 
+ 
+ 
+ 
+ 
+ 
+ Monthly Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ Geo Tagged Dashboard 
+ 
+
+
+ 
+ 
+ 
+ 
+ Login 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home (current) 
+ 
+ 
+ About Scheme 
+ 
+ Scheme Overview 
+ Scheme Objective 
+ Key Features 
+ Fund Allocation 
+ 
+ 
+ 
+ Eligibility 
+ 
+ Who Can Apply 
+ Eligible Project 
+ 
+ 
+ 
+ Beneficiary Corner 
+ 
+ Register as Beneficiary 
+ Recover Beneficiary ID 
+ Convergence with Other Schemes 
+ 
+ 
+ 
+ Lending Institutions 
+ 
+ Eligible Institutions 
+ Interest Rates 
+ Jurisdiction 
+ 
+ 
+ 
+ Scheme Monitoring 
+ 
+ Scheme Dashboard 
+ Sanctioned State And District Wise (MIS) 
+ Geo-Tagged Dashboard 
+ Geo-Tagged Progress (MIS) 
+ Monitoring Committees 
+ MIS Report 
+ Sanctioned Lending Institution Branch Wise (MIS) 
+ Sanctioned Lending Institution State Wise (MIS) 
+ Financial Year Wise (MIS) 
+ Claim Released by Ministry 
+ PM DDY State and District Wise Mis Report 
+
+ 
+ 
+ 
+ Resources 
+ 
+ Scheme SOP 
+ Circulars 
+ Document Checklists 
+
+ DPR Samples & Templates 
+ Presentations 
+ Video Tutorials 
+ Krishi Mapper App (Android) 
+ 
+ 
+ 
+ Assistance 
+ 
+ FAQs 
+ Help 
+ Support 
+ 
+ 
+ 
+ Benefit Calculator 
+ 
+
+
+ 
+ Announcement 
+ 
+ 
+ AIF FeedBack 
+ 
+ 
+ Contact Us 
+ 
+
+
+ 
+ Login 
+ 
+ 
+ 
+
+
+
+
+ 
+ 
+
+ 
+ 
+ Twitter 
+ Facebook 
+ LinkedIn 
+ Instagram 
+ Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ Aadhaar e-KYC 
+ Click the button below to start Aadhaar authentication. 
+
+ 
+ 
+ 
+ Start e-KYC 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Related Links 
+ 
+ 
+ 
+ 
+ 
+ 
+ Krishi Katha 
+ 
+ <a class="link p-2" href="https://krishinivesh.gov.in/" target="_blank"
+ 
+ Krishi Nivesh Portal 
+ 
+ 
+ 
+ Loan Application Process Video (English) 
+ 
+ 
+ 
+ Loan Application Process Video (Hindi) 
+ 
+ 
+ 
+ 
+
+ 
+ Download Krishi Mapper 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ | 
+ Support 
+ | 
+ FAQ 
+ | 
+ Sitemap 
+ | 
+ Website Policies 
+ | 
+ Web Information Manager 
+ 
+ 
+ 
+ 
+ This website belongs to and Website Content Managed by Department of Agriculture & Farmers Welfare
+ 
+ 
+ Visitor Counter :
+ Total Visitor : 3678203
+
+ 
+ | Today: 3012 
+ Last updated on 24,Oct,2026 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [].forEach.call(document.getElementsByClassName('mvc-grid'), function (element) {
+ new MvcGrid(element);
+ });
+ 
+
+ 
+ 
+ $(document).ready(function () {
+ $("#ekycForm").on("submit", function () {
+ var button = $("#btnStartEKYC");
+ button.prop("disabled", true);
+ $("#ekycButtonText").text("Opening e-KYC...");
+
+ // Re-enable button after 5 seconds since gateway opens in a new tab
+ setTimeout(function () {
+ button.prop("disabled", false);
+ $("#ekycButtonText").text("Start e-KYC");
+ }, 5000);
+ });
+ });
+ 
+
+ 
+ $(document).ready(function () {
+ document.getElementById("increase-font").addEventListener("click", () => adjustFontSize(2));
+ document.getElementById("decrease-font").addEventListener("click", () => adjustFontSize(-2));
+ document.getElementById("reset-font").addEventListener("click", resetFontSize);
+ function adjustFontSize(change) {
+ let root = document.documentElement;
+ let currentSize = parseInt(getComputedStyle(root).getPropertyValue('--font-size'));
+ let newSize = currentSize + change;
+ root.style.setProperty('--font-size', newSize + 'px');
+ }
+ function resetFontSize() {
+ document.documentElement.style.setProperty('--font-size', '16px');
+ }
+ });
+ 
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+ 
+##### CheckList
+ 
+ 
+ 
+ 
+ 
+ Checklist of Documents 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Update 
+ 
+ 
+ 
+ 
+ The Agriculture Infrastructure Fund (AIF) Scheme permits convergence with various Central and State Government schemes, including MIDH, PMFME, SMAM, GOBAR-Dhan, PMKSY, AMI, PACS as MSC, RKVY, PMEGP, and PM-KUSUM (Components A, B & C), for only eligible projects/assets and beneficiaries as per the AIF Scheme Guidelines.
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ भारत सरकार 
+ Government of India 
+ 
+ 
+ 
+ 
+ कृषि एवं किसान कल्याण मंत्रालय 
+ Agricultural & Farmers Welfare Department 
+ 
+
+
+ 
+
+ 
+ 
+ Skip to main content 
+ 
+ -A 
+ A 
+ +A 
+ 
+ 
+ 
+ 
+ 
+
+ .bhashini-plugin-container > div:nth-child(2)
+ Specificity: (0,2,1) {
+ display: inline !important;
+ }
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Agriculture Infrastructure Fund
+ 
+ कृषि अवसंरचना कोष 
+ 
+ 
+ 
+ 
+ <input type="text"
+ class=" form-control w-100 w-sm-25 w-md-50 w-lg-25 small border-info rounded-pill pe-1"
+ placeholder="Search" />
+ 
+ 
+ 
+ 
+ 
+ 
+ Monthly Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ Geo Tagged Dashboard 
+ 
+
+
+ 
+ 
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home (current) 
+ 
+ 
+ About Scheme 
+ 
+ Scheme Overview 
+ Scheme Objective 
+ Key Features 
+ Fund Allocation 
+ 
+ 
+ 
+ Eligibility 
+ 
+ Who Can Apply 
+ Eligible Project 
+ 
+ 
+ 
+ Beneficiary Corner 
+ 
+ Register as Beneficiary 
+ Recover Beneficiary ID 
+ Convergence with Other Schemes 
+ 
+ 
+ 
+ Lending Institutions 
+ 
+ Eligible Institutions 
+ Interest Rates 
+ Jurisdiction 
+ 
+ 
+ 
+ Scheme Monitoring 
+ 
+ Scheme Dashboard 
+ Sanctioned State And District Wise (MIS) 
+ Geo-Tagged Dashboard 
+ Geo-Tagged Progress (MIS) 
+ 
+ Monitoring Committees 
+ MIS Report 
+ Sanctioned Lending Institution Branch Wise (MIS) 
+ Sanctioned Lending Institution State Wise (MIS) 
+ Financial Year Wise (MIS) 
+ Claim Released by Ministry 
+ PM DDY State and District Wise Mis Report 
+
+
+
+
+
+ 
+ 
+ 
+ Resources 
+ 
+ Scheme SOP 
+ Circulars 
+ Document Checklists 
+
+ DPR Samples & Templates 
+ Presentations 
+ Video Tutorials 
+ Krishi Mapper App (Android) 
+ 
+ 
+ 
+ Assistance 
+ 
+ FAQs 
+ Help 
+ Support 
+ 
+ 
+
+ 
+ Benefit Calculator 
+ 
+
+
+ 
+ Announcement 
+ 
+ 
+ AIF FeedBack 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+ 
+ Login 
+ 
+ 
+ 
+
+
+
+
+ 
+ 
+
+ 
+ 
+ Twitter 
+ Facebook 
+ LinkedIn 
+ Instagram 
+ Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+ 
+ 
+ 
+ Checklist of Documents 
+ 
+ 
+ 
+ 
+ 
+ 
+ Bank’s loan application form / Customer Request Letter for AIF Loan duly filled and signed 
+ Passport size photographs of the promoter/partners/director 
+ Identity proof – Voter ID card/PAN card/Aadhaar card/Driving license 
+ 
+ Address Proof :
+ 
+ Residence: Voter ID card/Passport/Aadhaar card/Driving license/Electricity Bill/Latest property Tax Bill 
+ Business Office/Registered Office: Electricity Bill/Latest Property Tax Receipt/Certificate of Incorporation in case of Companies/Certificate of Registration in ca of partnership Firms 
+ 
+ 
+ 
+ Proof of Registration:
+ 
+ In case of Company : Article of Association 
+ In case of Partnership : Certificate of Registration of Firm with Registrar of Firm 
+ In case of MSMEs : Certificate of Registration with District Industries Centre (DIC)/Udyog Aadhar Copy 
+ Others: as applicable 
+ 
+ 
+ Income Tax Return for last three years, If available. 
+ Audited Balance Sheet of last 3 Years, If available. 
+ GST Certificate, if applicable. 
+ Land ownership / lease records. 
+ ROC Search Report of the Company 
+ KYC documents of the promoter/firm/company 
+ Copy of Bank Statement for last one year (If available) 
+ Repayment track record of existing loans (Loan Statement) 
+ Net Worth Statements of promoter 
+ Detailed Project Report 
+ As applicable - Local authority permissions, Layout plans/estimates, Building sanction 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Related Links 
+ 
+ 
+ 
+ 
+ 
+ 
+ Krishi Katha 
+ 
+ <a class="link p-2" href="https://krishinivesh.gov.in/" target="_blank"
+ 
+ Krishi Nivesh Portal 
+ 
+ 
+ 
+ Loan Application Process Video (English) 
+ 
+ 
+ 
+ Loan Application Process Video (Hindi) 
+ 
+ 
+ 
+ 
+
+ 
+ Download Krishi Mapper 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ | 
+ Support 
+ | 
+ FAQ 
+ | 
+ Sitemap 
+ | 
+ Website Policies 
+ | 
+ Web Information Manager 
+ 
+ 
+ 
+ 
+ This website belongs to and Website Content Managed by Department of Agriculture & Farmers Welfare
+ 
+ 
+ Visitor Counter :
+ Total Visitor : 3678204
+
+ 
+ | Today: 3013 
+ Last updated on 24,Oct,2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [].forEach.call(document.getElementsByClassName('mvc-grid'), function (element) {
+ new MvcGrid(element);
+ });
+ 
+
+ 
+ 
+ $(document).ready(function () {
+ document.getElementById("increase-font").addEventListener("click", () => adjustFontSize(2));
+ document.getElementById("decrease-font").addEventListener("click", () => adjustFontSize(-2));
+ document.getElementById("reset-font").addEventListener("click", resetFontSize);
+ function adjustFontSize(change) {
+ let root = document.documentElement;
+ let currentSize = parseInt(getComputedStyle(root).getPropertyValue('--font-size'));
+ let newSize = currentSize + change;
+ root.style.setProperty('--font-size', newSize + 'px');
+ }
+ function resetFontSize() {
+ document.documentElement.style.setProperty('--font-size', '16px');
+ }
+ });
+ 
+ 
+ 
+ 
+ 
+##### SchemeOverview
+ 
+ 
+ 
+ 
+ 
+ Scheme Overview 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ Update 
+ 
+ 
+ 
+ 
+ The Agriculture Infrastructure Fund (AIF) Scheme permits convergence with various Central and State Government schemes, including MIDH, PMFME, SMAM, GOBAR-Dhan, PMKSY, AMI, PACS as MSC, RKVY, PMEGP, and PM-KUSUM (Components A, B & C), for only eligible projects/assets and beneficiaries as per the AIF Scheme Guidelines.
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ भारत सरकार 
+ Government of India 
+ 
+ 
+ 
+ 
+ कृषि एवं किसान कल्याण मंत्रालय 
+ Agricultural & Farmers Welfare Department 
+ 
+
+
+ 
+
+ 
+ 
+ Skip to main content 
+ 
+ -A 
+ A 
+ +A 
+ 
+ 
+ 
+ 
+ 
+
+ .bhashini-plugin-container > div:nth-child(2)
+ Specificity: (0,2,1) {
+ display: inline !important;
+ }
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ Agriculture Infrastructure Fund
+ 
+ कृषि अवसंरचना कोष 
+ 
+ 
+ 
+ 
+ <input type="text"
+ class=" form-control w-100 w-sm-25 w-md-50 w-lg-25 small border-info rounded-pill pe-1"
+ placeholder="Search" />
+ 
+ 
+ 
+ 
+ 
+ 
+ Monthly Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ Geo Tagged Dashboard 
+ 
+
+
+ 
+ 
+ 
+ 
+ Login 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ Home (current) 
+ 
+ 
+ About Scheme 
+ 
+ Scheme Overview 
+ Scheme Objective 
+ Key Features 
+ Fund Allocation 
+ 
+ 
+ 
+ Eligibility 
+ 
+ Who Can Apply 
+ Eligible Project 
+ 
+ 
+ 
+ Beneficiary Corner 
+ 
+ Register as Beneficiary 
+ Recover Beneficiary ID 
+ Convergence with Other Schemes 
+ 
+ 
+ 
+ Lending Institutions 
+ 
+ Eligible Institutions 
+ Interest Rates 
+ Jurisdiction 
+ 
+ 
+ 
+ Scheme Monitoring 
+ 
+ Scheme Dashboard 
+ Sanctioned State And District Wise (MIS) 
+ Geo-Tagged Dashboard 
+ Geo-Tagged Progress (MIS) 
+ 
+ Monitoring Committees 
+ MIS Report 
+ Sanctioned Lending Institution Branch Wise (MIS) 
+ Sanctioned Lending Institution State Wise (MIS) 
+ Financial Year Wise (MIS) 
+ Claim Released by Ministry 
+ PM DDY State and District Wise Mis Report 
+
+
+
+
+
+ 
+ 
+ 
+ Resources 
+ 
+ Scheme SOP 
+ Circulars 
+ Document Checklists 
+
+ DPR Samples & Templates 
+ Presentations 
+ Video Tutorials 
+ Krishi Mapper App (Android) 
+ 
+ 
+ 
+ Assistance 
+ 
+ FAQs 
+ Help 
+ Support 
+ 
+ 
+
+ 
+ Benefit Calculator 
+ 
+
+
+ 
+ Announcement 
+ 
+ 
+ AIF FeedBack 
+ 
+
+ 
+ Contact Us 
+ 
+ 
+ 
+ Login 
+ 
+ 
+ 
+
+
+
+
+ 
+ 
+
+ 
+ 
+ Twitter 
+ Facebook 
+ LinkedIn 
+ Instagram 
+ Publication 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ Scheme Overview 
+ 
+ 
+ 
+ The role of infrastructure is crucial for agriculture development and for taking the production dynamics to the next level. It is only through the development of infrastructure, especially at the post harvest stage that the produce can be optimally utilized with opportunity for value addition and fair deal for the farmers. Development of such infrastructure shall also address the vagaries of nature, the regional disparities, development of human resource and realization of full potential of our limited land resource.
+ 
+ 
+ In view of above, the Hon’ble Finance Minister announced on 15.05.2020, 1 lakh crore Agri Infrastructure Fund for farm-gate infrastructure for farmers. Financing facility of Rs. 1,00,000 crore will be provided for funding Agriculture Infrastructure Projects at farm-gate &amp; aggregation points (Primary Agricultural Cooperative Societies, Farmers Producer Organizations, Agriculture entrepreneurs, Start-ups, etc.). Impetus for development of farm gate &amp; aggregation point, affordable and financially viable Post Harvest Management infrastructure.
+ 
+ 
+ Accordingly, DA&amp;FW has formulated the Central Sector Scheme to mobilize a medium - long term debt financing facility for investment in viable projects relating to postharvest management Infrastructure and community farming assets through incentives and financial support.
+ 
+ 
+ Subsequently, in the budget announcement made on 01.02.2021, it was decided to extend the benefit of the scheme to APMCs. Accordingly, modifications in the scheme were carried out with the approval of Cabinet to make it more inclusive.
+ 
+ 
+ Credit guarantee coverage will be available for eligible borrowers from this financing facility under Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE) scheme for loans up to ₹ 2 crore. The fee for this coverage will be paid by the Government. In case of FPOs the credit guarantee may be availed from the facility created under FPO promotion scheme of DA&amp;FW.
+ 
+ 
+ All loans under this financing facility will have interest subvention of 3% per annum up to a limit of ₹ 2 crore. This subvention will be available for a maximum period of 7 years. In case of loans beyond ₹ 2 crore, then interest subvention will be limited up to ₹ 2 crore. The extent and percentage of funding to private entrepreneurs out of the total financing facility may be fixed by the National Monitoring Committee.
+ 
+ 
+ The Scheme will be operational from 2020-21 to 2032-33. Loan disbursement under the scheme will complete in six years.
+ 
+
+ 
+ Loan Application Process Video (English) 
+ Loan Application Process Video (Hindi) 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ Beneficiary Corner 
+ 
+ 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/registration.svg" />
+ Beneficiary 
+ Registration 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/circles.svg" />
+ Benefit Under Other 
+ Schemes 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/Audience.svg"
+ width="50%"
+ height="50%" />
+ Common Users 
+ DCCBs 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/mou.svg"
+ width="50%"
+ height="50%" />
+ MoU with 
+ Banks 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/guidelines.svg"
+ width="50%"
+ height="50%" />
+ Scheme 
+ Guidelines 
+ 
+ 
+ <img class="card-image"
+ src="/Content/images/intrestRates.svg" />
+ Interest 
+ Rates 
+ 
+ 
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Related Links 
+ 
+ 
+ 
+ 
+ 
+ 
+ Krishi Katha 
+ 
+ <a class="link p-2" href="https://krishinivesh.gov.in/" target="_blank"
+ 
+ Krishi Nivesh Portal 
+ 
+ 
+ 
+ Loan Application Process Video (English) 
+ 
+ 
+ 
+ Loan Application Process Video (Hindi) 
+ 
+ 
+ 
+ 
+
+ 
+ Download Krishi Mapper 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ | 
+ Support 
+ | 
+ FAQ 
+ | 
+ Sitemap 
+ | 
+ Website Policies 
+ | 
+ Web Information Manager 
+ 
+ 
+ 
+ 
+ This website belongs to and Website Content Managed by Department of Agriculture & Farmers Welfare
+ 
+ 
+ Visitor Counter :
+ Total Visitor : 3678205
+
+ 
+ | Today: 3014 
+ Last updated on 24,Oct,2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ [].forEach.call(document.getElementsByClassName('mvc-grid'), function (element) {
+ new MvcGrid(element);
+ });
+ 
+
+ 
+ 
+ $(document).ready(function () {
+ document.getElementById("increase-font").addEventListener("click", () => adjustFontSize(2));
+ document.getElementById("decrease-font").addEventListener("click", () => adjustFontSize(-2));
+ document.getElementById("reset-font").addEventListener("click", resetFontSize);
+ function adjustFontSize(change) {
+ let root = document.documentElement;
+ let currentSize = parseInt(getComputedStyle(root).getPropertyValue('--font-size'));
+ let newSize = currentSize + change;
+ root.style.setProperty('--font-size', newSize + 'px');
+ }
+ function resetFontSize() {
+ document.documentElement.style.setProperty('--font-size', '16px');
+ }
+ });
+ 
+ 
+ 
+ 
+ 

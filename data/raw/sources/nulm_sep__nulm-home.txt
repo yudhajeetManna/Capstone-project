@@ -1,0 +1,899 @@
+
+
+ 
+ 
+ 
+	DAY-NULM
+ 
+ 
+
+ 
+.fa {
+ padding: 22px;
+ font-size: 30px;
+ width: 29px;
+ text-align: center;
+ text-decoration: none;
+ margin: 3px 1px;
+ border-radius: 46%;
+ font:normal normal normal 18px/0 FontAwesome !important;
+}
+
+ /*a:focus, a:hover {
+ color:yellow !important;
+ }
+
+ .fa:hover {
+ opacity: 4.7 !important;
+ }*/
+
+.fa-facebook {
+ background: #3B5998;
+ color: white;
+}
+
+.fa-twitter {
+ background: #55ACEE;
+ color: white;
+}
+
+.fa-google {
+ background: #dd4b39;
+ color: white;
+}
+
+.fa-linkedin {
+ background: #007bb5;
+ color: white;
+}
+
+.fa-youtube {
+ background: #bb0000;
+ color: white;
+}
+
+.fa-instagram {
+ background: #125688;
+ color: white;
+}
+
+.fa-pinterest {
+ background: #cb2027;
+ color: white;
+}
+
+.fa-snapchat-ghost {
+ background: #fffc00;
+ color: white;
+ text-shadow: -1px 0 black, 0 1px black, 1px 0 black, 0 -1px black;
+}
+
+.fa-skype {
+ background: #00aff0;
+ color: white;
+}
+
+.fa-android {
+ background: #a4c639;
+ color: white;
+}
+
+.fa-dribbble {
+ background: #ea4c89;
+ color: white;
+}
+
+.fa-vimeo {
+ background: #45bbff;
+ color: white;
+}
+
+.fa-tumblr {
+ background: #2c4762;
+ color: white;
+}
+
+.fa-vine {
+ background: #00b489;
+ color: white;
+}
+
+.fa-foursquare {
+ background: #45bbff;
+ color: white;
+}
+
+.fa-stumbleupon {
+ background: #eb4924;
+ color: white;
+}
+
+.fa-flickr {
+ background: #f40083;
+ color: white;
+}
+
+.fa-yahoo {
+ background: #430297;
+ color: white;
+}
+
+.fa-soundcloud {
+ background: #ff5500;
+ color: white;
+}
+
+.fa-reddit {
+ background: #ff5700;
+ color: white;
+}
+
+.fa-rss {
+ background: #ff6600;
+ color: white;
+}
+ 
+
+ 
+ 
+ 
+ 
+
+
+
+
+ 
+ 
+ 
+ 
+ 
+ <!-- AdminLTE Skins. Choose a skin from the css/skins
+ folder instead of downloading all of them to reduce the load. -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ .container {
+ width: 1440px !important;
+ }
+ 
+
+
+ 
+ .labltext {
+ font-weight: 700;
+ }
+ 
+
+
+
+ 
+ .ui-dialog {
+ width: 1135px !important;
+ left: 206px !important;
+ top: 365px !important;
+ }
+
+ .ui-widget-header {
+ background: Orange url(../images/ui-bg_highlight-soft_15_cc0000_1x100.png) 50% 50% repeat-x !important;
+ }
+
+ .ui-button-text-only .ui-button-text {
+ color: white !important;
+ background-color: red !important;
+ height: 24px !important;
+ width: 54px !important;
+ padding: 0px !important;
+ }
+
+ .ui-resizable-handle {
+ position: unset !important;
+ }
+
+ .ui-dialog .ui-dialog-content {
+ overflow: hidden !important;
+ }
+
+ .ui-dialog .ui-dialog-content {
+ height: 137px !important;
+ }
+
+ .content {
+ padding-left: 191px !important;
+ }
+
+ .navbar-static-top {
+ z-index: unset !important;
+ }
+
+ .skin-blue .wrapper, .skin-blue .main-sidebar, .skin-blue .left-side {
+ background: unset !important;
+ }
+ #nav
+ {
+ border-radius:0px !important;
+ }
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ .modalBackground
+ {
+ background-color: Gray;
+ filter: alpha(opacity=70);
+ opacity: 0.7;
+ }
+ .maindiv
+ {
+ width:1170px !important;
+ }
+ .tempdiv
+ {
+ width:1171px !important;
+ height:751px !important;
+ }
+ #nav
+ {
+ margin:-6px auto !important;
+ display:-webkit-inline-box !important;
+ }
+ .divcentre
+ {
+ margin-top:10px;
+ }
+ .divimg
+ {
+ width:856px !important;
+ }
+ .divcentre
+ {
+ width:1169px !important;
+ }
+ .divleft
+ {
+ width:858px !important;
+ }
+ .nulmmatterdiv
+ {
+ width:845px !important; 
+ }
+ .divfooter
+ {
+ width:1164px !important;
+ }
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+//<![CDATA[
+var theForm = document.forms['Form1'];
+if (!theForm) {
+ theForm = document.Form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+ if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+ theForm.__EVENTTARGET.value = eventTarget;
+ theForm.__EVENTARGUMENT.value = eventArgument;
+ theForm.submit();
+ }
+}
+//]]>
+ 
+
+
+
+
+ 
+
+	 
+	 
+	 
+ 
+
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ DAY-NULM 
+ 
+ &nbsp;&nbsp;Deendayal Antyodaya Yojana-National 
+ 
+ Urban Livelihoods Mission 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+
+ 
+
+
+
+
+ 
+ 
+
+
+
+ 
+ 
+
+ 
+ Mission Document 
+ 
+ Component Guidelines 
+ 
+ SEP Amendment Guidelines 2020 
+ ESTP including Amendments 
+
+
+ SMID 
+ 
+ CBT 
+ SEP 
+ SUH 
+ SUSV 
+ 
+ ISP 
+ NULM - SBM Convergence Guideline 
+ Training Module 
+ 
+ SMID Module 
+ SEP Module 
+ ESTP Module 
+ 
+ 
+		 SEP-Amendment 2018 
+ Resource Materials 
+ PMFME Scheme 
+ PMFME SOP 
+ Guidelines of MoF on release of funds under CSS 
+ 
+ 
+ User Manual 
+ 
+ User Manual(All
+ Component) 
+ ESTP User Manual 
+ 
+ SEP User Manual 
+ 
+ SMID User Manual 
+ 
+ SUH User Manual 
+ 
+ SUSV User Manual 
+ 
+ CBT User Manual 
+ 
+ Boimetric
+ User Manual 
+ 
+ 
+ 
+ FAQs 
+ Office Memorandum 
+ 
+ Proposals 
+ Letters 
+ 
+ 
+ SPARK 
+
+ 
+ SPARK FY-2019-20 
+ 
+ ESTP 
+ SEP 
+ SMID-CLC 
+ SHG 
+ SUH-CBT-Financial 
+ SUSV 
+ NULM 
+ SPARK Parameters FY 2019-20 
+ 
+ SPARK FY-2020-21 
+ 
+ SPARK FY 2023-24 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+	 Bank 
+ 
+ Bank Status 
+ 
+ 
+ 
+ 
+
+ 
+
+ Shelters 
+ 
+ SUH City/Shelter Details 
+		 SUH Shelter Component wise Details 
+ SUH City/Shelter Proposal Type Wise Details 
+ SUH Shelters Category Type State Wise Report 
+ All Committee Detail Report 
+ Supreme Court Reoprts & Affidavits 
+ 
+ Interim Report 
+ Final Report 
+ Affidavit 
+ 
+ 
+ 
+ State Level Shelter Monitoring Committee Details 
+ Supreme Court Order 
+		 Guidelines for Chairman SLSMC 
+ 
+ 
+ Others 
+ 
+ UIDAI Error Codes 
+ 
+ Regional workshop 
+ 
+ Important Links 
+ 
+ Download Adobe Reader 
+ Download Winzip 
+ Download Documents 
+ Download
+ Driver for Biometric Device 
+ Download
+ Setup for Biometric Device 
+ Download
+ MIS Workshop Presentation 
+
+ Download
+ PPT for Street Vendors 
+
+ 
+ 
+ Citizen 
+ 
+ 
+ 
+ 
+ SUSV TVC Member Details 
+ 
+ 
+ 
+ 
+ Media 
+ 
+ NewsLetters 
+ SEP E-Bulletin 
+ Compendium 
+ 
+ 
+ 
+
+ 
+
+
+ PM SVANidhi 
+ 
+ Guidelines 
+ 
+ FAQ 
+
+ Guidelines Hindi 
+
+ FAQ Hindi 
+
+ 
+ IEC Download Videos 
+ Creatives for PMSVANidhi 
+ 
+ Hoarding 1 
+ Hoarding 2 
+ Standee 1 
+ Standee 2 
+ 
+ 
+ 
+ 
+ Contact Us 
+ 
+ Contact Details 
+ 
+ Organization Chart 
+ 
+ 
+ 
+ Resources 
+ 
+ Compendium of Case Studies for DAY NULM 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+
+
+ 
+ <legend style="text-align: left; font-size: 18px; font-weight: bold; color: #C35197; font-family: 'Trebuchet MS';"
+ class="boldtxt">Login 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ U-Learn portal link 
+ 
+ 
+ 
+ 
+ 
+ 
+ <legend style="text-align: left; font-size: 18px; font-weight: bold; color: #5Fbb88; font-family: 'Trebuchet MS';"
+ class="boldtxt">What's New 
+ 
+ 
+ 
+ <a href="PDF/Office_Memorandum_pdf/MoF_guidelines_23-03-2031.pdf" class="whatsnewtext"
+ target="_blank"> Guidelines of MoF on release of funds under CSS &nbsp; 
+ 
+				 <a href="PDF/Office_Memorandum_pdf/210621_Letter_to_States_for_Convergence_with_PMFME.pdf" class="whatsnewtext"
+ target="_blank"> Letter to States for Convergence with PMFME &nbsp; 
+ 
+ <a href="PDF/Office_Memorandum_pdf/Postponement_of_SSU_2020.pdf" class="whatsnewtext"
+ target="_blank"> Postponement of Shehri Samriddhi Utsav (SSU-2020) scheduled to be held from 28th March, 2020 to 12th April, 2020. &nbsp; 
+ 
+ <a href="PDF/Office_Memorandum_pdf/Signed_MoU_with_Amazon.pdf" class="whatsnewtext"
+ target="_blank"> MoU with Amazon. &nbsp; 
+ 
+ <a href="PDF/Office_Memorandum_pdf/Advisory_Amazon_MoU.pdf" class="whatsnewtext"
+ target="_blank"> MoU-Advisory to all States and UTs on Amazon. &nbsp; 
+ 
+ <a href="PDF/Office_Memorandum_pdf/MoU_with_IPSC.pdf" class="whatsnewtext"
+ target="_blank"> MoU with IPSC for training of plumbers under special initiative. &nbsp; 
+ 
+ <a href="PDF/Office_Memorandum_pdf/IPSC_MoU_annexure.pdf" class="whatsnewtext"
+ target="_blank"> MoU with IPSC-Annexure. &nbsp; 
+ 
+ <a href="PDF/Office_Memorandum_pdf/MoU_with_Flipkart.pdf" class="whatsnewtext"
+ target="_blank"> MoU with FlipKart for On-boarding of SHG products. &nbsp; 
+ 
+ <a href="https://www.u-learn.in/" class="whatsnewtext"
+ target="_blank"> U-Learn portal link. 
+ 
+ <a href="PDF/User_Manual/nulm-user-manual-new.pdf" class="whatsnewtext"
+ target="_blank"> DAY-NULM MIS User Manual 
+ 
+ 
+ <a href="PDF/NULM_MIS_PPT/NULM_MIS_PPT.zip" class="whatsnewtext"
+ target="_blank"> DAY-NULM MIS PPTs 
+ 
+ <a href="PDF/NULM_MIS_PPT/ProcessFlowOfNULM.zip" class="whatsnewtext"
+ target="_blank"> DAY-NULM Process Flow PPTs 
+ 
+ 
+ <a href="FAQs.aspx" class="whatsnewtext"
+ target="_blank"> DAY-NULM MIS FAQs 
+ 
+
+ <a href="PDF/NULM_MIS_PPT/Roadmap_for_Skill_Development.zip" class="whatsnewtext"
+ target="_blank"> Stakeholder Consultation on Roadmap for Skill Development of the Construction Workforce 
+ 
+ <a href="PDF/Office_Memorandum_pdf/EOI_NMMU_28_05_14.pdf" class="whatsnewtext"
+ target="_blank"> Expression of Interest (EOI) for shortlisting agencies
+ for Operating a National Mission Management Unit (NMMU) for Deendayal Upadhyay Antyodaya Yojana National Urban Livelihood Mission (DAY-NULM) of Ministry of Housing and Urban Affairs. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ jssor_slider1_starter = function (containerId) {
+
+ var _SlideshowTransitions = [
+ //Fade in L
+{ $Duration: 1200, $During: { $Left: [0.3, 0.7] }, $FlyDirection: 1, $Easing: { $Left: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleHorizontal: 0.3, $Opacity: 2 }
+ //Fade out R
+, { $Duration: 1200, $SlideOut: true, $FlyDirection: 2, $Easing: { $Left: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleHorizontal: 0.3, $Opacity: 2 }
+ //Fade in R
+, { $Duration: 1200, $During: { $Left: [0.3, 0.7] }, $FlyDirection: 2, $Easing: { $Left: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleHorizontal: 0.3, $Opacity: 2 }
+ //Fade out L
+, { $Duration: 1200, $SlideOut: true, $FlyDirection: 1, $Easing: { $Left: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleHorizontal: 0.3, $Opacity: 2 }
+
+ //Fade in T
+, { $Duration: 1200, $During: { $Top: [0.3, 0.7] }, $FlyDirection: 4, $Easing: { $Top: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleVertical: 0.3, $Opacity: 2 }
+ //Fade out B
+, { $Duration: 1200, $SlideOut: true, $FlyDirection: 8, $Easing: { $Top: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleVertical: 0.3, $Opacity: 2 }
+ //Fade in B
+, { $Duration: 1200, $During: { $Top: [0.3, 0.7] }, $FlyDirection: 8, $Easing: { $Top: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleVertical: 0.3, $Opacity: 2 }
+ //Fade out T
+, { $Duration: 1200, $SlideOut: true, $FlyDirection: 4, $Easing: { $Top: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleVertical: 0.3, $Opacity: 2 }
+
+ //Fade in LR
+, { $Duration: 1200, $Cols: 2, $During: { $Left: [0.3, 0.7] }, $FlyDirection: 1, $ChessMode: { $Column: 3 }, $Easing: { $Left: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleHorizontal: 0.3, $Opacity: 2 }
+ //Fade out LR
+, { $Duration: 1200, $Cols: 2, $SlideOut: true, $FlyDirection: 1, $ChessMode: { $Column: 3 }, $Easing: { $Left: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleHorizontal: 0.3, $Opacity: 2 }
+ //Fade in TB
+, { $Duration: 1200, $Rows: 2, $During: { $Top: [0.3, 0.7] }, $FlyDirection: 4, $ChessMode: { $Row: 12 }, $Easing: { $Top: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleVertical: 0.3, $Opacity: 2 }
+ //Fade out TB
+, { $Duration: 1200, $Rows: 2, $SlideOut: true, $FlyDirection: 4, $ChessMode: { $Row: 12 }, $Easing: { $Top: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleVertical: 0.3, $Opacity: 2 }
+
+ //Fade in LR Chess
+, { $Duration: 1200, $Cols: 2, $During: { $Top: [0.3, 0.7] }, $FlyDirection: 4, $ChessMode: { $Column: 12 }, $Easing: { $Top: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleVertical: 0.3, $Opacity: 2 }
+ //Fade out LR Chess
+, { $Duration: 1200, $Cols: 2, $SlideOut: true, $FlyDirection: 8, $ChessMode: { $Column: 12 }, $Easing: { $Top: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleVertical: 0.3, $Opacity: 2 }
+ //Fade in TB Chess
+, { $Duration: 1200, $Rows: 2, $During: { $Left: [0.3, 0.7] }, $FlyDirection: 1, $ChessMode: { $Row: 3 }, $Easing: { $Left: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleHorizontal: 0.3, $Opacity: 2 }
+ //Fade out TB Chess
+, { $Duration: 1200, $Rows: 2, $SlideOut: true, $FlyDirection: 2, $ChessMode: { $Row: 3 }, $Easing: { $Left: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleHorizontal: 0.3, $Opacity: 2 }
+
+ //Fade in Corners
+, { $Duration: 1200, $Cols: 2, $Rows: 2, $During: { $Left: [0.3, 0.7], $Top: [0.3, 0.7] }, $FlyDirection: 5, $ChessMode: { $Column: 3, $Row: 12 }, $Easing: { $Left: $JssorEasing$.$EaseInCubic, $Top: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleHorizontal: 0.3, $ScaleVertical: 0.3, $Opacity: 2 }
+ //Fade out Corners
+, { $Duration: 1200, $Cols: 2, $Rows: 2, $During: { $Left: [0.3, 0.7], $Top: [0.3, 0.7] }, $SlideOut: true, $FlyDirection: 5, $ChessMode: { $Column: 3, $Row: 12 }, $Easing: { $Left: $JssorEasing$.$EaseInCubic, $Top: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $ScaleHorizontal: 0.3, $ScaleVertical: 0.3, $Opacity: 2 }
+
+ //Fade Clip in H
+, { $Duration: 1200, $Delay: 20, $Clip: 3, $Assembly: 260, $Easing: { $Clip: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $Opacity: 2 }
+ //Fade Clip out H
+, { $Duration: 1200, $Delay: 20, $Clip: 3, $SlideOut: true, $Assembly: 260, $Easing: { $Clip: $JssorEasing$.$EaseOutCubic, $Opacity: $JssorEasing$.$EaseLinear }, $Opacity: 2 }
+ //Fade Clip in V
+, { $Duration: 1200, $Delay: 20, $Clip: 12, $Assembly: 260, $Easing: { $Clip: $JssorEasing$.$EaseInCubic, $Opacity: $JssorEasing$.$EaseLinear }, $Opacity: 2 }
+ //Fade Clip out V
+, { $Duration: 1200, $Delay: 20, $Clip: 12, $SlideOut: true, $Assembly: 260, $Easing: { $Clip: $JssorEasing$.$EaseOutCubic, $Opacity: $JssorEasing$.$EaseLinear }, $Opacity: 2 }
+ ];
+
+ var options = {
+ $AutoPlay: true, //[Optional] Whether to auto play, to enable slideshow, this option must be set to true, default value is false
+ $AutoPlayInterval: 1500, //[Optional] Interval (in milliseconds) to go for next slide since the previous stopped if the slider is auto playing, default value is 3000
+ $PauseOnHover: 1, //[Optional] Whether to pause when mouse over if a slider is auto playing, 0 no pause, 1 pause for desktop, 2 pause for touch device, 3 pause for desktop and touch device, default value is 1
+
+ $DragOrientation: 3, //[Optional] Orientation to drag slide, 0 no drag, 1 horizental, 2 vertical, 3 either, default value is 1 (Note that the $DragOrientation should be the same as $PlayOrientation when $DisplayPieces is greater than 1, or parking position is not 0)
+ $ArrowKeyNavigation: true, 			 //[Optional] Allows keyboard (arrow key) navigation or not, default value is false
+ $SlideDuration: 800, //Specifies default duration (swipe) for slide in milliseconds
+
+ $SlideshowOptions: { //[Optional] Options to specify and enable slideshow or not
+ $Class: $JssorSlideshowRunner$, //[Required] Class to create instance of slideshow
+ $Transitions: _SlideshowTransitions, //[Required] An array of slideshow transitions to play slideshow
+ $TransitionsOrder: 1, //[Optional] The way to choose transition to play slide, 1 Sequence, 0 Random
+ $ShowLink: true //[Optional] Whether to bring slide link on top of the slider when slideshow is running, default value is false
+ },
+
+ $ArrowNavigatorOptions: { //[Optional] Options to specify and enable arrow navigator or not
+ $Class: $JssorArrowNavigator$, //[Requried] Class to create arrow navigator instance
+ $ChanceToShow: 1 //[Required] 0 Never, 1 Mouse Over, 2 Always
+ },
+
+
+ };
+
+ var jssor_slider1 = new $JssorSlider$(containerId, options);
+ //responsive code begin
+ //you can remove responsive code if you don't want the slider scales while window resizes
+ function ScaleSlider() {
+ var parentWidth = jssor_slider1.$Elmt.parentNode.clientWidth;
+ if (parentWidth)
+ jssor_slider1.$SetScaleWidth(Math.max(Math.min(parentWidth, 800), 300));
+ else
+ $JssorUtils$.$Delay(ScaleSlider, 30);
+ }
+
+ ScaleSlider();
+ $JssorUtils$.$AddEvent(window, "load", ScaleSlider);
+
+
+ if (!navigator.userAgent.match(/(iPhone|iPod|iPad|BlackBerry|IEMobile)/)) {
+ $JssorUtils$.$OnWindowResize(window, ScaleSlider);
+ }
+
+ //if (navigator.userAgent.match(/(iPhone|iPod|iPad)/)) {
+ // $JssorUtils$.$AddEvent(window, "orientationchange", ScaleSlider);
+ //}
+ //responsive code end
+ };
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ html slider 
+ 
+ 
+ jssor_slider1_starter('slider1_container');
+ 
+ 
+ 
+ 
+ 
+ Deendayal Antyodaya Yojana-National Urban Livelihoods Mission
+ (DAY-NULM): 
+ 
+ 
+ 
+ 
+ 
+ &nbsp;&nbsp;&nbsp; To reduce poverty and vulnerability of the urban
+ poor households by enabling them to access gainful self employment and skilled wage
+ employment opportunities,resulting in an appreciable improvement in their livelihoods
+ on a sustainable basis,through building strong grassroots level institutions of
+ the poor.The mission would aim at providing shelters equipped with essential services
+ to the urban homeless in a phased manner.In addition,the mission would also address
+ livelihood concerns of the urban street vendors by facilitating access to suitable
+ spaces,institutional credit,social security and skills to the urban street vendors
+ for accessing emerging market opportunities... 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Contents of the Site are Owned, Maintained by Ministry of Housing
+ and Urban Affairs. 
+ 
+ 
+ Designed,Developed and Maintained by NIC, GOI. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+ 
+
+ 
+ 
+ 
+ 
+ 

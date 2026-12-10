@@ -1,0 +1,216 @@
+# DC-MSME (https://dcmsme.gov.in/) navigation menu, 'Scheme/Guidelines' section and related links, extracted 2026-12-10
+# Format: link text | href (relative hrefs are relative to https://dcmsme.gov.in/)
+
+About the DC(MSME) | about_us.aspx
+2022-2023 | https://dcmsme.gov.in/MSMEANNUALREPORT2022-23ENGLISH.pdf
+Archive | Archive_AR.aspx
+Budget | 
+Budget | Budget.aspx
+Budget Allocation for MSMEDFOs/Br.DFOS/TCs | Budget_Allocation.aspx
+Contact of DC(MSME) HQ | Contact_HQ.aspx
+Contact of Field Offices | Contact_of_Field_Offices.aspx
+Former Development Commissioners(MSME) | List_DC.aspx
+Organisation | Organisation.aspx
+Right to Information Act English | https://cic.gov.in/sites/default/files/RTI-Act_English.pdf
+Right to Information Act hindi | https://cic.gov.in/sites/default/files/rti-actinhindi.pdf
+RTI Order | RTI.aspx
+RTI Disclosure | RTI_Disclosure.aspx
+RTI Fees | RTI_Fees.aspx
+Work Allocation | about-us/work-allocation.html
+Acts | https://www.indiacode.nic.in/simple-search?query=Micro&sort_by=score&order=desc&rpp=10&etal=0&filtername=ministry&filterquery=Micro%2C+Small+and+Medium+Enterprises&filtertype=equals
+Advisory Committee | Advisory_Committee.aspx
+National Board for MSMEs | National_Board.aspx
+Adhoc Norms | act-rules/adhoc-norms.html
+Minutes of Meetings | minutes-meetings.html
+Orders passed by RAs/SEZs | ra-adjudication-appellate-passed.html
+Orders passed by DGFT | hq-appellate-order-review-order-passed-by-hq.html
+Citizen's Charter (English) | https://dcmsme.gov.in/Citizens-Charter-02.06.2025.pdf
+Citizen's Charter (Hindi) | https://dcmsme.gov.in/नागरिक-charter-02.06.2025.pdf
+Export / Import Related | Export_Import_Related.aspx
+DPR on IMPORT SUBSTITUTION | https://dcmsme.gov.in/Import-Substitution.pdf
+Export Analysis & Export Vision Punjab 2021-26 | https://dcmsme.gov.in/Export_Analysis_and_Exports_Vision_2021-26_Punjab_18.06.21.pdf
+MSMEs to Champions | https://dcmsme.gov.in/MSMEs to Champions.pdf
+COVID-19 Financial stress testing for SMEs | https://dcmsme.gov.in/COVID-19 _Financial stress testing for SMEs.pdf
+eBRC FAQ/PN etc | service/e-brc/ebrc-faqpn-etc.html
+IEC Help | https://dgft.gov.in/sites/default/files/FAQ07082018.pdf
+Other important Order | employee-corner/dgft-transfer-policy.html
+Forms | Form.aspx
+Indian Enterprise Development Service(IEDS) | IEDS.aspx
+Office Order | Office_Order.aspx
+Other Important Order | MISC_Order.aspx
+O&M Parliament | OM_Instructions.aspx
+Training Circular Order | https://dcmsme.gov.in/Training_Circular_Order.aspx
+Nomination | https://dcmsme.gov.in/nominations.aspx
+Training sanction Order | https://dcmsme.gov.in/trainings.aspx
+Recruitment rules | Recruitment_rules.aspx
+Seniority List | Seniority_List.aspx
+Transfer/Promotion Order | Transfer_order.aspx
+Other important Order | employee-corner/sparrow-instructions.html
+ACRs/APARs of FTDO(Non-CSS) | employee-corner/acrsapars-ftdonon-css.html
+Appointments On Compassionate Ground | appointments-on-compassionate-ground.html
+Integrity Pledge | employee-corner/integrity-pledge.html
+Advertisement | Advertisements.aspx
+Awareness on Corona Virus | Awareness_corona.aspx
+Laghu Udyog Samachar | Laghu_Udyog_Samachar.aspx
+Newsletter | Newsletter.aspx
+News & Events | News_Events_Photo.aspx
+Press Release | Press Release.aspx
+Publication | publication.aspx
+Udyam Aadhar publication | publication.aspx
+Udyam Registration Publication | udyam_reg_publication.aspx
+ITS(draft) | indian-trade-service/itsdraft.html
+Who's who | contacts/contacts-dgft-hq.html
+Organisation | basiccontent/contacts-regional-offices.html
+Services | contacts/help-desk.html
+State Government | policies/foreign-trade-statement.html
+Foreign Trade Policy | policies/foreign-trade-policy.html
+Foreign Trade Procedures | policies/foreign-trade-procedures.html
+Notifications | policies/notifications.html
+Public Notices | policies/public-notices.html
+Circulars | policies/circulars.html
+Trade Notices | policies/trade-notices.html
+E- Book | https://www.dcmsme.gov.in/ebook/MSMESchemebooklet2025-26.pdf
+MSME Innovative Scheme Guidelines | https://dcmsme.gov.in/CLCS_TUS_Scheme/MSME Innovative Scheme Guidelines.pdf
+Circular Order | /CLCS_TUS_Scheme/Incubator_Scheme/Circular_Order.aspx
+Minutes | /CLCS_TUS_Scheme/Incubator_Scheme/Minutes.aspx
+MSME Innovative-Incubation Portal | https://my.msme.gov.in/inc/
+Sanction Order | /CLCS_TUS_Scheme/Incubator_Scheme/Sanction_Order.aspx
+Circular Order | /CLCS_TUS_Scheme/Design_Scheme/Circular_Order.aspx
+Minutes | /CLCS_TUS_Scheme/Design_Scheme/Minutes.aspx
+MSME Innovative- Design Portal | https://innovative.msme.gov.in/Home/AboutUs
+Sanction Order | /CLCS_TUS_Scheme/Design_Scheme/Sanction_Order.aspx
+Circular Order | /CLCS_TUS_Scheme/IPFC/Circular_Order.aspx
+Minutes | /CLCS_TUS_Scheme/IPFC/Minutes.aspx
+MSME Innovative-IPR Portal | https://innovative.msme.gov.in/Home/IprIndex
+Sanction Order | /CLCS_TUS_Scheme/IPFC/Sanction_Order.aspx
+MSME SCIP Guideline | /CLCS_TUS_Scheme/IPFC/Guideline SCIP MSME INNOVATIVE IPR SCheme 19.12.2023.pdf
+Circular Order | /CLCS_TUS_Scheme/Digital_MSME_Scheme/Circular_Order.aspx
+Minutes | /CLCS_TUS_Scheme/Digital_MSME_Scheme/Minutes.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/Digital_MSME_Scheme/Scheme_Guidelines.aspx
+Sanction Order | /CLCS_TUS_Scheme/Digital_MSME_Scheme/Sanction_Order.aspx
+Circular Order | /CLCS_TUS_Scheme/Lean_Manufacturing/Circular_Order.aspx
+Minutes | /CLCS_TUS_Scheme/Lean_Manufacturing/Minutes.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/Lean_Manufacturing/Scheme_Guidelines.aspx
+Sanction Order | /CLCS_TUS_Scheme/Lean_Manufacturing/Sanction_Order.aspx
+Circular Order | /CLCS_TUS_Scheme/ZED_Scheme/Circular_Order.aspx
+Minutes | /CLCS_TUS_Scheme/ZED_Scheme/Minutes.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/ZED_Scheme/Scheme_Guidelines.aspx
+Sanction Order | /CLCS_TUS_Scheme/ZED_Scheme/Sanction_Order.aspx
+Brochure | /CLCS_TUS_Scheme/GIFT/BROCHURE.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/GIFT/SCHEME_OPERATION.aspx
+List Of Technologies | /CLCS_TUS_Scheme/GIFT/LIST_OF_TECHNOLOGIES.aspx
+Brochure | /CLCS_TUS_Scheme/SPICE/BROCHURE.aspx
+Circular | /CLCS_TUS_Scheme/SPICE/SCHEME_OPERATION.aspx
+Circular Order | /CLCS_TUS_Scheme/CLCS/Circular_Order.aspx
+Minutes | /CLCS_TUS_Scheme/CLCS/Minutes.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/CLCS/Scheme_Guidelines.aspx
+Sanction Order | /CLCS_TUS_Scheme/CLCS/Sanction_Order.aspx
+Circular Order | /CLCS_TUS_Scheme/Credit_Guarantee_Scheme/Circular_Order.aspx
+Minutes | /CLCS_TUS_Scheme/Credit_Guarantee_Scheme/Minutes.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/Credit_Guarantee_Scheme/Scheme_Guidelines.aspx
+Sanction Order | /CLCS_TUS_Scheme/Credit_Guarantee_Scheme/Sanction_Order.aspx
+Circular Order | #
+Minutes | #
+Scheme/Guidelines | /CLCS_TUS_Scheme/SRI_Fund/Scheme_Guidelines.aspx
+Sanction Order | #
+Success Stories | Success_Stories.aspx
+Circular Order | /CLCS_TUS_Scheme/Other/Circular_Order.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/Other/Scheme_Guidelines.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/Capital-Outlay/Scheme_Guidelines.aspx
+Progress at a Glance | /CLCS_TUS_Scheme/Cluster-Development-Programme/progress-glance.aspx
+Circular Order | /CLCS_TUS_Scheme/Cluster-Development-Programme/Circular_Order.aspx
+Minutes/Agenda | /CLCS_TUS_Scheme/Cluster-Development-Programme/Minutes.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/Cluster-Development-Programme/Scheme_Guideline.aspx
+Sanction Order | /CLCS_TUS_Scheme/Cluster-Development-Programme/Sanction_Order.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/Support-to-MSME -TCs-TSs-DIs-Workshops/Scheme_Guidelines.aspx
+Sanction Order | /CLCS_TUS_Scheme/Support-to-MSME -TCs-TSs-DIs-Workshops/Sanction_Order.aspx
+Guidelines of Scheme | /CLCS_TUS_Scheme/NER-Sikiim-Scheme/Scheme_Guidelines.aspx
+Minutes of PAMC | /CLCS_TUS_Scheme/NER-Sikiim-Scheme/Minutes.aspx
+How to apply | https://ner-promotion.msme.gov.in
+Scheme/Guidelines | /CLCS_TUS_Scheme/new-Technology-Centers/Scheme_Guidelines.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/TCSP/Scheme_Guidelines.aspx
+Details of TCs | /CLCS_TUS_Scheme/TCSP/new_tcs.aspx
+Circular Order | /CLCS_TUS_Scheme/PMS/Circular_Order.aspx
+Minutes | /CLCS_TUS_Scheme/PMS/Minutes.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/PMS/Scheme_Guidelines.aspx
+Sanction Order | /CLCS_TUS_Scheme/PMS/Sanction_Order.aspx
+Circular Order | /CLCS_TUS_Scheme/DC_(MSME)Library/Circular_Order.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/DC_(MSME)Library/Scheme_Guidelines.aspx
+Sanction Order | /CLCS_TUS_Scheme/DC_(MSME)Library/Sanction_Order.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/Senet/Scheme_Guidelines.aspx
+Sanction Order | /CLCS_TUS_Scheme/Senet/Sanction_Order.aspx
+ESDP Training Calendar | https://msmedi.dcmsme.gov.in/CalendarEvent.aspx
+Circular Order | /CLCS_TUS_Scheme/ESDP/Circular_Order.aspx
+Minutes | /CLCS_TUS_Scheme/ESDP/minutes.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/ESDP/Scheme_Guidelines.aspx
+Sanction Order | /CLCS_TUS_Scheme/ESDP/Sanction_Order.aspx
+Circular Order | /CLCS_TUS_Scheme/FoF/Circular_Order.aspx
+Scheme/Guidelines | #
+Scheme/Guidelines | /CLCS_TUS_Scheme/MSME_DIs_TCs_TS/Scheme_Guidelines.aspx
+Sanction Order | /CLCS_TUS_Scheme/MSME_DIs_TCs_TS/Sanction_Order.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/Advertising_Publicity_Division/Scheme_Guidelines.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/MSME_Data_Base/Scheme_Guidelines.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/National-Award/Scheme_Guidelines.aspx
+Sanction Order | /CLCS_TUS_Scheme/National-Award/Sanction_Order.aspx
+Scheme/Guidelines | /CLCS_TUS_Scheme/Tool_Room_Tech_Institutions/Scheme_Guidelines.aspx
+Annual Reports | /CLCS_TUS_Scheme/Tool_Room_Tech_Institutions/Scheme_Guidelines.aspx
+Circular | #
+Scheme/Guidelines | 
+SCOMET - Strategic Export Control in India | scomet.html
+Harmonised MEIS as per ITC(HS) 2017 | policies/harmonised-meis-itchs-2017.html
+SION | links/sion.html
+Appendices 2015-2020 | appendices.html
+Aayat Niryat Form 2015-2020 | aayat-niryat-form.html
+Compilation of Act ,Rules and Orders | compilation-of-act-rules-and-orders-for-reference.html
+Refer Updated FTP/HBP 2015-20 | basiccontent/information-about-changes-development-policyprocedures.html
+Address of MSME DFOs | All_MSME_DIs_TCs.aspx
+Website | MSME_DIS.aspx
+Project Profiles | ProjectProfile_DIs.aspx
+Expenditure Status | ExpenditureStatus.aspx
+Address of TC/TS | TCs.aspx
+Website | Tcs_Website.aspx
+Testing Centre Booklet | https://dcmsme.gov.in/MSME-TESTING-CENTRE.pdf
+Technology Centres Booklet | https://dcmsme.gov.in/MSME-TECHNOLOGY-CENTERS.pdf
+Common Testing Charges | https://dcmsme.gov.in/common-testing-charges.pdf
+FAQs | https://champions.gov.in/Ministry-of-MSME/skills,loan,credit_guarantee,PM-atmnirbhar-Economic-Package,eligibility_criteria,guidelines_Schemes/query_questions_FAQs.htm
+Aspirational District Visit | https://my.msme.gov.in/MyMsme/LdapLogin.aspx
+Coir Board | https://coirboard.gov.in/
+KVIC | https://www.kviconline.gov.in/
+NSIC | https://www.nsic.co.in/
+NIMSME | https://www.nimsme.org/
+NSWS Portal | https://www.nsws.gov.in/
+MGIRI | https://www.mgiri.org/
+MSME databank | https://www.msmedatabank.in
+MOU with NID and CSIR & IISc | MOU_NID_CSIR_IISc.aspx
+Press Information Bureau | https://pib.gov.in
+SIDBI | https://sidbi.in/index.html
+TDF Scheme | https://tdf.drdo.gov.in/
+UNIDO GEF-5 | https://msme.eeslindia.org
+Technology Toolkit | https://eecalculator.eeslindia.org/
+POSH ACT 2013 | https://dcmsme.gov.in/POSHACT2013.aspx
+Old DC(MSME) Web Site | https://dcmsme.gov.in/old/
+Udyam Registration | https://udyamregistration.gov.in/
+MSE-CDP Cluster | http://cluster.dcmsme.gov.in
+National MSME Awards | https://dashboard.msme.gov.in/na/Ent_NA_Admin/Ent_index.aspx
+What's New | whats-new.html
+Application for fairs/exhibitions | https://my.msme.gov.in/MyMsme/Reg/COM_ViewEvent.aspx
+Application for Adoption of Bar Code | https://www.gs1india.org/content/get-a-barcode/
+Application for Adoption of E-Commerce | https://msmemart.com/
+MPR MSME-DFOs | https://mpr.dcmsme.gov.in/mprpms/
+Champions | https://champions.gov.in/
+MyMSME | http://my.msme.gov.in/MyMsme/Reg/Home.aspx
+Ministry of MSME | https://msme.gov.in/
+MSME Dashboard | https://dashboard.msme.gov.in/dashboard.aspx
+MSME Samadhaan | https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_Welcome.aspx
+MSME Sambandh | https://sambandh.msme.gov.in/PPP_Index.aspx
+MSME DFOs | https://dcmsme.gov.in/MSME_DIS.aspx
+Testing Centre | https://dcmsme.gov.in/Tcs_Website.aspx
+Udyam Shakti | https://udyamshakti.msme.gov.in/
+Data & Statistics | Data_Statistics.aspx
+Districts Industrial Profiles | https://dcmsme.gov.in/page-under-construction.jpg
+Entrepreneur's Corner | Entrepreneur's_Corner.aspx
+Knowledge | Knowledge.aspx
+List Of Beneficiaries | Beneficiaries.aspx
+Monthly Progress Report - Autonomous Bodies | MPR-AB.aspx
+MSME Policy Consultation | MSME_Policy_Consultation_page.aspx
+PPP Policy MSE-2012 | pppm.htm.aspx

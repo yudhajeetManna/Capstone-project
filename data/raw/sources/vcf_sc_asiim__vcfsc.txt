@@ -1,0 +1,644 @@
+##### https://www.vcfsc.in/index.html
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ Home | VENTURE CAPITAL FUND FOR BACKWARD CLASSES 
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+ body {
+ background: #a2c2bf;
+ }
+
+ .modal-dialog1 {
+ width: 100%;
+ }
+
+ #myModal1 {
+ width: 75%;
+ margin: 5% 5% 10% 12%;
+ }
+
+ #myModal1 h1 {
+ font-size: 21px;
+ font-family: roboto;
+ }
+
+ #myModal1 ul {
+ list-style: none;
+ display: flex;
+ justify-content: space-between;
+ flex-wrap: wrap;
+ }
+
+ #myModal1 {
+ font-family: roboto;
+ }
+
+ #myModal1 ul li img {
+ width: 100%;
+ }
+
+ .modal-body {
+ background: rgb(206, 159, 18);
+ }
+
+ .close,
+ .close:focus,
+ .close:hover {
+ opacity: 1;
+ }
+
+ .modal-body.text-center {
+ background: none;
+ box-shadow: none;
+ width: 100%;
+ }
+
+ .modal-content {
+ border: none;
+ background: transparent;
+ box-shadow: none;
+ }
+
+ #myModal1 {
+ width: 80%;
+ margin: 0 auto;
+ margin-top: 0;
+ }
+
+ /* Skip link styling */
+.skip-link {
+	position: absolute;
+	top: 0;
+	left: 0;
+	background: #000;
+	color: #fff;
+	padding: 8px 16px;
+	z-index: 100;
+	text-decoration: none;
+}
+
+ .skip-link:focus {
+ top: 0;
+ }
+	.modal-body.text-center ul {
+	display: flex;
+	justify-content: space-around;
+	list-style: none;
+}
+ 
+
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ Skip to main content 
+
+ 
+
+ 
+ Supporting Ideas and Ventures 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ $(document).ready(function () {
+ if (localStorage.getItem('popState') !== 'shown') {
+ $('#myModal1').modal('show');
+ localStorage.setItem('popState', 'shown');
+ }
+ });
+ 
+
+ 
+ 
+ 
+ 
+ 
+##### https://www.vcfsc.in/asiim/index.html
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Ambedkar Social Innovation Incubation Mission (ASIIM)| VCFSC 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+	 		 
+ 
+ 
+ 
+ 
+ .navbar-nav > li {float: left;}	.header {z-index: 999;}	/*.modal-dialog {width: 700px;}	#myModal {background: #0000004f}	#myModal h1 {font-size: 21px; font-family: roboto;}	#myModal ul li {display: inline-block; font-family: roboto; width:50%;}	#myModal ul {list-style: none;display: flex;justify-content: space-between;flex-wrap: wrap; margin-left: -45px;}	#myModal{font-family: roboto;}	#myModal ul li img {width: 100%;}	.modal-body{background:#9be815;}	.close, .close:focus, .close:hover{opacity:1;}	#myModal {font-family: roboto;top: 50%;left: 50%;-ms-transform: translateX(-50%) translateY(-50%);-webkit-transform: translate(-50%,-50%);transform: translate(-50%,-50%);background: transparent;height: 400px;width: 100%;}	.modal-body.text-center{background:#9be815;}*/	.dropdown:hover .dropdown-menu {
+	display: block;
+}.navbar-nav > li > .dropdown-menu {
+	margin-top: 0px !important;
+	margin: 0px;
+	padding: 0px;
+	min-width: 280px;
+} 
+ 
+	$(document).ready(function(){
+		$("#myModal").modal('show');
+	});
+ 
+ 
+	.close {
+ float: right;
+ font-size: 1.5rem;
+ font-weight: 700;
+ line-height: 1;
+ color: #fff;
+ text-shadow: 0 1px 0 #fff;
+ opacity: 1;
+ position: absolute;
+ right: -10px;
+ width: 40px;
+ height: 40px;
+ background: #f00!important;
+ z-index: 999;
+ border-radius: 50%;
+ top: -10px;
+}
+.modal-open .modal {
+ overflow-x: hidden;
+ overflow-y: auto;
+ z-index: 9999;
+}
+.modal-dialog {
+ width: 800px;
+ margin: 30px auto;
+}
+	 
+ 
+ 
+ 
+ 
+ Skip to Main Content 
+ 
+ 
+ 
+ 
+ HOME 
+ CONTACT US 
+ BLOGS 
+ FEEDBACK 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ VENTURE CAPITAL FUND FOR SCHEDULED CASTES 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ VCFSC 
+ VCFBC 
+ 
+ 
+ 
+ 
+ function googleTranslateElementInit() {
+ new google.translate.TranslateElement({
+ pageLanguage: 'en',
+ includedLanguages: 'en,hi',
+ layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+ }, 'google_translate_element');
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Home 
+ Objective 
+ ASIIM initiative 
+ Eligibility 
+ 
+ Search process 
+ 
+ Search process 
+ Selection process 
+ 
+ 
+ 
+ Beneficiary Companies 
+ 
+ Beneficiary Companies 
+ Present Status 
+ 
+ 
+ Provision of Equity support 
+ Budgeting 
+ 
+ Apply Online 
+ 
+ Apply Online -->
+ Apply Online 
+ FAQ 
+ 
+ 
+ 
+ Gallery 
+ 
+ Gallery 
+ Event & News 
+ Advertisements Published 
+ 
+ 
+ Grievance Redressal 
+ Contact Us 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ With a view to promoting innovation and enterprise in SC students studying in higher educational institution, Government of India is launching the Ambedkar Social Innovation and Incubation Mission (ASIIM) on 30th September 2020. Under ASIIM initiative, 1,000 SC youth would be identified in the next 4 years with start-up ideas through the Technology Business Incubators (TBIs) in various higher educational institutions. They will be funded @ Rs. 30 lakhs in 3 years as equity funding so that they can translate their start-up ideas into commercial ventures. Successful ventures would further qualify for venture funding of up to Rs.15 Cr from the Venture Capital Fund for Scheduled Castes. 
+ 
+ The ASIIM initiative will be implemented by the Venture Capital Fund for Scheduled Castes (VCF-SC) which was set up in 2015 with the Fund size of Rs. 500 Cr. Since its inception, VCF-SC has sanctioned financial assistance to 118 companies to the tune of Rs. 444.14 crore. In order to further motivate and encourage Innovative entrepreneurial Startups, MoSJ&E, GOI has modified the Venture Capital for Scheduled Castes (VCF-SC) guidelines to keep focused attention in providing equity support to entities/companies of young SC entrepreneurs working on innovative and technology-based ideas.
+ 		 
+ Under this initiative VCF-SC shall target SC students / young entrepreneurs working in Technology Business Incubators (TBIs) supported by Department of Science and Technology (DST) in higher education and technology institution including Business / Management schools. The VCF-SC shall extend all support in the form of hand-holding, guidance, mentoring, besides providing equity support up to Rs 30 lakh over a period of three (3) years to each entity of young SC students / entrepreneurs.
+			
+ 	
+			
+ This initiative under VCF-SC will promote innovation in the SC youth and would help them to become job-givers from job-seekers; and would further give fillip to the ‘Stand Up India’ initiative of Hon’ble PM Shri Narendra Modi.
+ 
+			
+ 
+ 
+ 
+ Download Brochure of "Venture Capital Fund For Scheduled Castes - (ASIIM)" 
+ Download ASIIM Brochure in English (PDF) 
+ Download in Hindi -->
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ From Aspiration to Achievement: 
+ 
+ 
+ 
+ 
+ 
+ 
+ Success Stories of Beneficiaries under VCF-SC, VCF-BC and ASIIM
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ .pdfc {
+ text-align: center;
+ }
+ .pdfc .pdf-link {
+ text-decoration: none;
+ display: inline-block;
+ }
+ .pdfc p {
+ display: inline-flex;
+ align-items: center;
+ justify-content: center;
+ gap: 10px;
+ font-size: 20px;
+ font-weight: 600;
+ margin: 0;
+ animation: multicolorBlink 1s infinite;
+ }
+ .pdfc .pdf-icon {
+ font-size: 28px;
+ }
+ @keyframes multicolorBlink {
+ 0% { color: #ff0000; opacity: 1; } /* red */
+ 20% { color: #ff9800; opacity: 0.7; } /* orange */
+ 40% { color: #4caf50; opacity: 1; } /* green */
+ 60% { color: #2196f3; opacity: 0.7; } /* blue */
+ 80% { color: #9c27b0; opacity: 1; } /* purple */
+ 100% { color: #ff0000; opacity: 0.7; } /* back to red */
+ }
+ 
+ 
+ 
+ Learner stories from around the country
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Aptinnov Labs Pvt. Ltd. 
+ Changanacherry, Kottayam , Kerala 
+ 
+ 
+ 
+ 
+ Through Ambedkar Social Innovation Incubation Mission (ASIIM), ALPL had given wings to our dreams and strengthened our future. This initiative is truly a societal changemaker that brings prosperity to the economically weaker section and young start-ups floated by SC entrepreneurs. Empowering us with abundant funding and incubation support for our dream project. Now, with this funding support, we are able to convert our innovation a fruitful one that adds value to our society. 
+ 
+ 
+ 
+ 
+ 
+ 
+				
+ 
+ 
+ 
+ 
+ 
+ 
+ Aether Innovations Pvt. Ltd. 
+ Cuttack , Odisha 
+ 
+ 
+ 
+ 
+ Ambedkar social innovation incubation mission , is giving a fare chance to entrepreneurs who live in tire-3cities , in transforming their INNOVATION in to Impactful BUSINESS.
+ 
+ 
+ 
+ 
+ 
+ 
+				
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Advance Design & Analysis Solution Pvt. Ltd. 
+ Bhubaneswar , Odisha 
+ 
+ 
+ 
+ 
+ Through Ambedkar Social Innovation Incubation Mission (ASIIM) initiative, it has positively supported AD&ASPL in the direction of financial growth to achieve its dream project and to practice experimentation, carry out research and formulate a unique solution to make crockery, sanitaryware and pavement molded bricks using young waste plastic and fly-ash. With this kind of incubation funding, it will boost entrepreneurship among young SC entrepreneurs to think innovatively and convert their innovative ideas into prototype.
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Social Media 
+ 
+ 
+ <a href="https://www.facebook.com/IFCIVCF/posts/pfbid02gN45btNNVczAeLsfuA7H9fiQRUDcCQvY2hBAngdj9tzJ85DBLUt3yxntV8dZAzbzl"
+ target="_blank" rel="noopener noreferrer">
+ 
+ 
+ 
+ 
+ <a href="https://twitter.com/ifcivcf/status/1783100235163607045"
+ target="_blank" rel="noopener noreferrer">
+ 
+ 
+ 
+ 
+ <a href="https://www.linkedin.com/feed/update/urn:li:activity:7188865826286977024/"
+ target="_blank" rel="noopener noreferrer">
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ &nbsp;&nbsp;&nbsp;&nbsp;
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ &nbsp;&nbsp;&nbsp;&nbsp;
+ 
+ 
+ 
+ 
+ <img src="https://hitwebcounter.com/counter/counter.php?page=7695774&style=0002&nbdigits=5&type=page&initCount=0"
+ title="Total Website Hits" alt="Website Hit Counter"
+ style="width:88px; display:inline-block;" border="0">
+ 
+ 
+ 
+ 
+ Link Info 
+ 
+ Home 
+ Objective 
+ ASIIM initiative 
+ Eligibility 
+ Search process 
+ Selection process 
+ Provision of Equity support 
+ Budgeting 
+ Contact Us 
+ 
+ 
+ 
+ 
+ Contact Us 
+ 
+ 16th Floor, IFCI Tower, 61, Nehru Place, New Delhi – 110019 
+ Phone: 011 - 4173 2518 / 09 / 67 / 76 / 70 / 81 / 90 / 82 / 07, 011 - 26453359
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ &copy; 2020 ASIIM 
+ 
+ 
+ 
+ Newsletter 
+ Disclaimer 
+ Sitemap 
+ RTI 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
